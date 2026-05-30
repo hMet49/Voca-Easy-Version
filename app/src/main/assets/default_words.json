@@ -1,0 +1,10342 @@
+[
+  {
+    "english": "a, an",
+    "turkish": "(herhangi) bir"
+  },
+  {
+    "english": "about",
+    "turkish": "hakkında"
+  },
+  {
+    "english": "above",
+    "turkish": "üzerinde, üstünde"
+  },
+  {
+    "english": "across",
+    "turkish": "karşıda"
+  },
+  {
+    "english": "action",
+    "turkish": "çalışma, davranış, aksiyon"
+  },
+  {
+    "english": "activity",
+    "turkish": "etkinlik, faaliyet, hareketlilik"
+  },
+  {
+    "english": "actor",
+    "turkish": "erkek oyuncu, aktör, fail"
+  },
+  {
+    "english": "actress",
+    "turkish": "kadın oyuncu, aktris"
+  },
+  {
+    "english": "add",
+    "turkish": "toplamak, eklemek, ilave etmek"
+  },
+  {
+    "english": "address",
+    "turkish": "adres"
+  },
+  {
+    "english": "adult",
+    "turkish": "yetişkin, olgun, erişkin"
+  },
+  {
+    "english": "advice",
+    "turkish": "tavsiye, nasihat öğüt"
+  },
+  {
+    "english": "afraid",
+    "turkish": "korkmuş, korkan, kaygılı"
+  },
+  {
+    "english": "after",
+    "turkish": "sonra, ardından, peşinden"
+  },
+  {
+    "english": "afternoon",
+    "turkish": "öğleden sonra"
+  },
+  {
+    "english": "again",
+    "turkish": "tekrar, daha, bir daha"
+  },
+  {
+    "english": "age",
+    "turkish": "yaş, çağ, devir"
+  },
+  {
+    "english": "ago",
+    "turkish": "evvel, önce"
+  },
+  {
+    "english": "agree",
+    "turkish": "hemfikir olmak, anlaşmak, uyuşmak"
+  },
+  {
+    "english": "air",
+    "turkish": "hava, yayın"
+  },
+  {
+    "english": "airport",
+    "turkish": "havaalanı, havalimanı"
+  },
+  {
+    "english": "all",
+    "turkish": "hepsi"
+  },
+  {
+    "english": "also",
+    "turkish": "ayrıca, yine, -da"
+  },
+  {
+    "english": "always",
+    "turkish": "her zaman, daima, hep"
+  },
+  {
+    "english": "amazing",
+    "turkish": "harika, şaşırtıcı, inanılmaz"
+  },
+  {
+    "english": "and",
+    "turkish": "ve, ile, de"
+  },
+  {
+    "english": "angry",
+    "turkish": "kızgın, öfkeli, hiddetli"
+  },
+  {
+    "english": "animal",
+    "turkish": "hayvan, hayvansal, hayvanlarla ilgili"
+  },
+  {
+    "english": "another",
+    "turkish": "bir tane daha, başka bir, farklı bir"
+  },
+  {
+    "english": "another",
+    "turkish": "bir tane daha, başka biri, farklı olanı"
+  },
+  {
+    "english": "answer",
+    "turkish": "cevap, yanıt"
+  },
+  {
+    "english": "any",
+    "turkish": "her, hiçbir, herhangi"
+  },
+  {
+    "english": "anyone",
+    "turkish": "kimse, hiç kimse, herhangi biri"
+  },
+  {
+    "english": "anything",
+    "turkish": "hiçbir şey, bir şey, herhangi bir şey"
+  },
+  {
+    "english": "apartment",
+    "turkish": "apartman dairesi, daire, apartman katı"
+  },
+  {
+    "english": "apple",
+    "turkish": "elma"
+  },
+  {
+    "english": "April",
+    "turkish": "Nisan"
+  },
+  {
+    "english": "area",
+    "turkish": "bölge, alan, yer"
+  },
+  {
+    "english": "arm",
+    "turkish": "kol, silah,dal"
+  },
+  {
+    "english": "around",
+    "turkish": "yaklaşık"
+  },
+  {
+    "english": "around",
+    "turkish": "etrafında, çevresinde"
+  },
+  {
+    "english": "arrive",
+    "turkish": "varmak, gelmek, ulaşmak"
+  },
+  {
+    "english": "art",
+    "turkish": "sanat, hüner"
+  },
+  {
+    "english": "article",
+    "turkish": "makalae, yazı, madde"
+  },
+  {
+    "english": "artist",
+    "turkish": "sanatçı, sanatkâr"
+  },
+  {
+    "english": "as",
+    "turkish": "olarak, gibi"
+  },
+  {
+    "english": "ask",
+    "turkish": "sormak, istemek"
+  },
+  {
+    "english": "at",
+    "turkish": "-de,-da"
+  },
+  {
+    "english": "August",
+    "turkish": "Ağustos"
+  },
+  {
+    "english": "aunt",
+    "turkish": "teyze, hala"
+  },
+  {
+    "english": "autumn",
+    "turkish": "sonbahar, güz"
+  },
+  {
+    "english": "away",
+    "turkish": "uzakta, uzak"
+  },
+  {
+    "english": "baby",
+    "turkish": "bebek, yavru"
+  },
+  {
+    "english": "back",
+    "turkish": "geri, sırt, bel"
+  },
+  {
+    "english": "bad",
+    "turkish": "kötü, bozuk, fena"
+  },
+  {
+    "english": "bag",
+    "turkish": "çanta, poşet, torba"
+  },
+  {
+    "english": "ball",
+    "turkish": "top, balo, küre"
+  },
+  {
+    "english": "banana",
+    "turkish": "muz"
+  },
+  {
+    "english": "band",
+    "turkish": "bant, müzik grubu, şerit"
+  },
+  {
+    "english": "bank",
+    "turkish": "banka"
+  },
+  {
+    "english": "bath",
+    "turkish": "banyo, yıkanma, küvet"
+  },
+  {
+    "english": "bathroom",
+    "turkish": "tuvalet, banyo, banyo odası"
+  },
+  {
+    "english": "be",
+    "turkish": "yardımcı fiil (am, is, are, was, were)"
+  },
+  {
+    "english": "be",
+    "turkish": "bulunmak, olmak, var olmak"
+  },
+  {
+    "english": "beach",
+    "turkish": "sahil, plaj, kumsal"
+  },
+  {
+    "english": "beautiful",
+    "turkish": "güzel, hoş, çekici"
+  },
+  {
+    "english": "because",
+    "turkish": "çünkü, nedeniyle, yüzünden"
+  },
+  {
+    "english": "become",
+    "turkish": "olmak, haline gelmek, dönüşmek"
+  },
+  {
+    "english": "bed",
+    "turkish": "yatak, döşek, katman"
+  },
+  {
+    "english": "bedroom",
+    "turkish": "yatak odası"
+  },
+  {
+    "english": "beer",
+    "turkish": "bira"
+  },
+  {
+    "english": "before",
+    "turkish": "önce, evvel, -den önce"
+  },
+  {
+    "english": "begin",
+    "turkish": "başlamak, başlatmak, koyulmak"
+  },
+  {
+    "english": "beginning",
+    "turkish": "başlangıç, baş, ilk"
+  },
+  {
+    "english": "behind",
+    "turkish": "arkasında, geride, arkada"
+  },
+  {
+    "english": "believe",
+    "turkish": "inanmak, güvenmek, sanmak"
+  },
+  {
+    "english": "below",
+    "turkish": "altında, aşağıda, daha düşük"
+  },
+  {
+    "english": "best",
+    "turkish": "en iyi, en uygun, en güzel"
+  },
+  {
+    "english": "better",
+    "turkish": "daha iyi, daha güzel, daha uygun"
+  },
+  {
+    "english": "between",
+    "turkish": "arasında, arası, arada"
+  },
+  {
+    "english": "bicycle",
+    "turkish": "bisiklet"
+  },
+  {
+    "english": "big",
+    "turkish": "büyük, iri, önemli"
+  },
+  {
+    "english": "bike",
+    "turkish": "bisiklet"
+  },
+  {
+    "english": "bill",
+    "turkish": "fatura, hesap, senet"
+  },
+  {
+    "english": "bird",
+    "turkish": "kuş, piliç"
+  },
+  {
+    "english": "birthday",
+    "turkish": "doğum günü, yaş günü"
+  },
+  {
+    "english": "black",
+    "turkish": "siyah, kara"
+  },
+  {
+    "english": "blog",
+    "turkish": "blog, internet günlüğü"
+  },
+  {
+    "english": "blonde",
+    "turkish": "sarışın, sarışın kadın"
+  },
+  {
+    "english": "blue",
+    "turkish": "mavi, morarmış, hüzünlü"
+  },
+  {
+    "english": "boat",
+    "turkish": "tekne, bot"
+  },
+  {
+    "english": "body",
+    "turkish": "vücut, beden"
+  },
+  {
+    "english": "book",
+    "turkish": "kitap"
+  },
+  {
+    "english": "boot",
+    "turkish": "bot, çizme"
+  },
+  {
+    "english": "bored",
+    "turkish": "sıkılmış, bıkkın, sıkkın"
+  },
+  {
+    "english": "boring",
+    "turkish": "sıkıcı, can sıkıcı, bıktırıcı"
+  },
+  {
+    "english": "born",
+    "turkish": "doğmak"
+  },
+  {
+    "english": "both",
+    "turkish": "her ikisi de, her iki"
+  },
+  {
+    "english": "bottle",
+    "turkish": "şişe, biberon"
+  },
+  {
+    "english": "box",
+    "turkish": "kutu, sandık, kasa"
+  },
+  {
+    "english": "boy",
+    "turkish": "oğlan, erkek çocuk, oğul"
+  },
+  {
+    "english": "boyfriend",
+    "turkish": "erkek arkadaş, sevgili"
+  },
+  {
+    "english": "bread",
+    "turkish": "ekmek, geçim"
+  },
+  {
+    "english": "break",
+    "turkish": "kırmak, mola, ara"
+  },
+  {
+    "english": "breakfast",
+    "turkish": "kahvaltı"
+  },
+  {
+    "english": "bring",
+    "turkish": "getirmek, kazandırmak"
+  },
+  {
+    "english": "brother",
+    "turkish": "erkek kardeş, abi"
+  },
+  {
+    "english": "brown",
+    "turkish": "kahverengi"
+  },
+  {
+    "english": "build",
+    "turkish": "inşa etmek, kurmak"
+  },
+  {
+    "english": "building",
+    "turkish": "inşaat, bina"
+  },
+  {
+    "english": "bus",
+    "turkish": "otobüs"
+  },
+  {
+    "english": "business",
+    "turkish": "işletme, iş, işyeri"
+  },
+  {
+    "english": "busy",
+    "turkish": "meşgul, işlek, yoğun"
+  },
+  {
+    "english": "but",
+    "turkish": "ama, fakat"
+  },
+  {
+    "english": "butter",
+    "turkish": "tereyağı"
+  },
+  {
+    "english": "buy",
+    "turkish": "satın almak, almak"
+  },
+  {
+    "english": "by",
+    "turkish": "yanında, ile"
+  },
+  {
+    "english": "bye",
+    "turkish": "hoşça kal"
+  },
+  {
+    "english": "cafe",
+    "turkish": "kafe"
+  },
+  {
+    "english": "cake",
+    "turkish": "pasta, kek"
+  },
+  {
+    "english": "call",
+    "turkish": "aramak, çağırmak, arama"
+  },
+  {
+    "english": "camera",
+    "turkish": "kamera"
+  },
+  {
+    "english": "can",
+    "turkish": "-abilmek/-ebilmek, -abilir/-ebilir"
+  },
+  {
+    "english": "cannot",
+    "turkish": "edememek, yapamamak"
+  },
+  {
+    "english": "capital",
+    "turkish": "başkent, büyük harf"
+  },
+  {
+    "english": "car",
+    "turkish": "araba, otomobil"
+  },
+  {
+    "english": "card",
+    "turkish": "kart, kartvizit"
+  },
+  {
+    "english": "career",
+    "turkish": "kariyer, meslek"
+  },
+  {
+    "english": "carrot",
+    "turkish": "havuç"
+  },
+  {
+    "english": "carry",
+    "turkish": "taşımak, götürmek, getirmek"
+  },
+  {
+    "english": "cat",
+    "turkish": "kedi"
+  },
+  {
+    "english": "CD",
+    "turkish": "CD, disk"
+  },
+  {
+    "english": "cent",
+    "turkish": "sent, kuruş"
+  },
+  {
+    "english": "centre",
+    "turkish": "merkez, orta"
+  },
+  {
+    "english": "century",
+    "turkish": "yüzyıl, asır"
+  },
+  {
+    "english": "chair",
+    "turkish": "sandalye, koltuk"
+  },
+  {
+    "english": "change",
+    "turkish": "değişiklik, değiştirmek"
+  },
+  {
+    "english": "chart",
+    "turkish": "çizelgr, grafik"
+  },
+  {
+    "english": "cheap",
+    "turkish": "ucuz, değersiz"
+  },
+  {
+    "english": "check",
+    "turkish": "kontrol etmek, denetlemek"
+  },
+  {
+    "english": "cheese",
+    "turkish": "peynir"
+  },
+  {
+    "english": "chicken",
+    "turkish": "tavuk, piliç"
+  },
+  {
+    "english": "child",
+    "turkish": "çocuk, evlat"
+  },
+  {
+    "english": "chocolate",
+    "turkish": "çikolata"
+  },
+  {
+    "english": "choose",
+    "turkish": "seçmek, tercih etmek"
+  },
+  {
+    "english": "cinema",
+    "turkish": "sinema, film"
+  },
+  {
+    "english": "city",
+    "turkish": "şehir, kent"
+  },
+  {
+    "english": "class",
+    "turkish": "sınıf, ders"
+  },
+  {
+    "english": "classroom",
+    "turkish": "sınıf, derslik"
+  },
+  {
+    "english": "clean",
+    "turkish": "temiz, temizlemek"
+  },
+  {
+    "english": "climb",
+    "turkish": "tırmanmak, çıkmak"
+  },
+  {
+    "english": "clock",
+    "turkish": "duvar saati, saat"
+  },
+  {
+    "english": "close",
+    "turkish": "kapamak, kapatmak"
+  },
+  {
+    "english": "clothes",
+    "turkish": "kıyafet, giysi"
+  },
+  {
+    "english": "club",
+    "turkish": "kulüp, dernek"
+  },
+  {
+    "english": "coat",
+    "turkish": "mont, ceket"
+  },
+  {
+    "english": "coffee",
+    "turkish": "kahve"
+  },
+  {
+    "english": "cold",
+    "turkish": "soğuk, üşüme"
+  },
+  {
+    "english": "college",
+    "turkish": "üniversite, yüksekokul, kolej"
+  },
+  {
+    "english": "colour",
+    "turkish": "renk"
+  },
+  {
+    "english": "come",
+    "turkish": "gelmek, ulaşmak"
+  },
+  {
+    "english": "common",
+    "turkish": "yaygın, ortak"
+  },
+  {
+    "english": "company",
+    "turkish": "şirket, firma"
+  },
+  {
+    "english": "compare",
+    "turkish": "karşılaştırmak, kıyaslamak"
+  },
+  {
+    "english": "complete",
+    "turkish": "tam, tamamlamak"
+  },
+  {
+    "english": "computer",
+    "turkish": "bilgisayar"
+  },
+  {
+    "english": "concert",
+    "turkish": "konser"
+  },
+  {
+    "english": "conversation",
+    "turkish": "konuşma, sohbet"
+  },
+  {
+    "english": "cook",
+    "turkish": "pişirmek, yemek yapmak"
+  },
+  {
+    "english": "cooking",
+    "turkish": "yemek pişirme, aşçılık"
+  },
+  {
+    "english": "cool",
+    "turkish": "serin, havalı"
+  },
+  {
+    "english": "correct",
+    "turkish": "doğru, düzeltmek"
+  },
+  {
+    "english": "cost",
+    "turkish": "maliyet, tutar"
+  },
+  {
+    "english": "could",
+    "turkish": "-e bilmek"
+  },
+  {
+    "english": "country",
+    "turkish": "ülke, memleket"
+  },
+  {
+    "english": "course",
+    "turkish": "kurs, ders"
+  },
+  {
+    "english": "cousin",
+    "turkish": "kuzen"
+  },
+  {
+    "english": "cow",
+    "turkish": "inek"
+  },
+  {
+    "english": "cream",
+    "turkish": "krema, kaymak"
+  },
+  {
+    "english": "create",
+    "turkish": "yaratmak, oluşturmak"
+  },
+  {
+    "english": "culture",
+    "turkish": "kültür, medeniyet"
+  },
+  {
+    "english": "cup",
+    "turkish": "fincan, kupa"
+  },
+  {
+    "english": "customer",
+    "turkish": "müşteri, alıcı"
+  },
+  {
+    "english": "cut",
+    "turkish": "kesmek, biçmek"
+  },
+  {
+    "english": "dad",
+    "turkish": "baba"
+  },
+  {
+    "english": "dance",
+    "turkish": "dans, dans etmek"
+  },
+  {
+    "english": "dancer",
+    "turkish": "dansçı"
+  },
+  {
+    "english": "dancing",
+    "turkish": "dans etme, dans"
+  },
+  {
+    "english": "dangerous",
+    "turkish": "tehlikeli, riskli"
+  },
+  {
+    "english": "dark",
+    "turkish": "karanlık, koyu"
+  },
+  {
+    "english": "date",
+    "turkish": "tarih, randevu"
+  },
+  {
+    "english": "daughter",
+    "turkish": "kız evlat"
+  },
+  {
+    "english": "day",
+    "turkish": "gün"
+  },
+  {
+    "english": "dear",
+    "turkish": "sevgili, değerli"
+  },
+  {
+    "english": "December",
+    "turkish": "Aralık ayı"
+  },
+  {
+    "english": "decide",
+    "turkish": "karar vermek, belirlemek"
+  },
+  {
+    "english": "delicious",
+    "turkish": "lezzetli, nefis"
+  },
+  {
+    "english": "describe",
+    "turkish": "tanımlamak, tarif etmek"
+  },
+  {
+    "english": "description",
+    "turkish": "tanım, açıklama"
+  },
+  {
+    "english": "design",
+    "turkish": "tasarım, tasarlamak"
+  },
+  {
+    "english": "desk",
+    "turkish": "çalışma masası, sıra"
+  },
+  {
+    "english": "detail",
+    "turkish": "detay, ayrıntı"
+  },
+  {
+    "english": "dialogue",
+    "turkish": "diyalog, konuşma"
+  },
+  {
+    "english": "dictionary",
+    "turkish": "sözlük, lügat"
+  },
+  {
+    "english": "die",
+    "turkish": "ölmek, vefat etmek"
+  },
+  {
+    "english": "diet",
+    "turkish": "diyet, beslenme"
+  },
+  {
+    "english": "difference",
+    "turkish": "fark, ayrım"
+  },
+  {
+    "english": "different",
+    "turkish": "farklı, değişik"
+  },
+  {
+    "english": "difficult",
+    "turkish": "zor, güç"
+  },
+  {
+    "english": "dinner",
+    "turkish": "akşam yemeği"
+  },
+  {
+    "english": "dirty",
+    "turkish": "kirli, pis"
+  },
+  {
+    "english": "discuss",
+    "turkish": "tartışmak, görüşmek"
+  },
+  {
+    "english": "dish",
+    "turkish": "tabak, yemek"
+  },
+  {
+    "english": "do",
+    "turkish": "yapmak, etmek, (auxiliary) geniş zaman yardımcı fiili"
+  },
+  {
+    "english": "doctor",
+    "turkish": "doktor, hekim"
+  },
+  {
+    "english": "dog",
+    "turkish": "köpek, it"
+  },
+  {
+    "english": "dollar",
+    "turkish": "dolar"
+  },
+  {
+    "english": "door",
+    "turkish": "kapı"
+  },
+  {
+    "english": "down",
+    "turkish": "aşağı, alt"
+  },
+  {
+    "english": "downstairs",
+    "turkish": "alt katta, aşağıda, alt kattaki"
+  },
+  {
+    "english": "draw",
+    "turkish": "çizmek, çekmek. düzenlemek"
+  },
+  {
+    "english": "dress",
+    "turkish": "elbise, kıyafet, giyinmek, süslenmek"
+  },
+  {
+    "english": "drink",
+    "turkish": "içecek, meşrubat, içmek"
+  },
+  {
+    "english": "drive",
+    "turkish": "sürmek, araba kullanmak, çalıştırmak"
+  },
+  {
+    "english": "driver",
+    "turkish": "sürücü, şoför, makinist"
+  },
+  {
+    "english": "during",
+    "turkish": "boyunca, süresince, sırasında"
+  },
+  {
+    "english": "DVD",
+    "turkish": "DVD"
+  },
+  {
+    "english": "each",
+    "turkish": "her biri, her"
+  },
+  {
+    "english": "ear",
+    "turkish": "kulak, duyma yeteneği"
+  },
+  {
+    "english": "early",
+    "turkish": "erken, ilk, erkenden"
+  },
+  {
+    "english": "east",
+    "turkish": "doğu, doğudaki, doğuya doğru"
+  },
+  {
+    "english": "easy",
+    "turkish": "kolay, basit, zahmetsiz"
+  },
+  {
+    "english": "eat",
+    "turkish": "yemek yemek, tüketmek"
+  },
+  {
+    "english": "egg",
+    "turkish": "yumurta"
+  },
+  {
+    "english": "eight",
+    "turkish": "sekiz"
+  },
+  {
+    "english": "eighteen",
+    "turkish": "on sekiz"
+  },
+  {
+    "english": "eighty",
+    "turkish": "seksen"
+  },
+  {
+    "english": "elephant",
+    "turkish": "fil"
+  },
+  {
+    "english": "eleven",
+    "turkish": "on bir"
+  },
+  {
+    "english": "else",
+    "turkish": "başka, yoksa, aksi halde"
+  },
+  {
+    "english": "email",
+    "turkish": "e-posta, e-posta göndermek"
+  },
+  {
+    "english": "end",
+    "turkish": "son, uç, bitirmek, son vermek"
+  },
+  {
+    "english": "enjoy",
+    "turkish": "zevk almak, tadını çıkarmak, hoşlanmak"
+  },
+  {
+    "english": "enough",
+    "turkish": "yeterli, yeterince, yeteri kadar, kâfi"
+  },
+  {
+    "english": "euro",
+    "turkish": "euro"
+  },
+  {
+    "english": "even",
+    "turkish": "hatta, bile, dahi"
+  },
+  {
+    "english": "evening",
+    "turkish": "akşam"
+  },
+  {
+    "english": "event",
+    "turkish": "etkinlik, olay, durum"
+  },
+  {
+    "english": "ever",
+    "turkish": "hiç, asla, her zaman"
+  },
+  {
+    "english": "every",
+    "turkish": "her, her bir, her türlü"
+  },
+  {
+    "english": "everybody",
+    "turkish": "herkes"
+  },
+  {
+    "english": "everyone",
+    "turkish": "herkes, her biri"
+  },
+  {
+    "english": "everything",
+    "turkish": "her şey"
+  },
+  {
+    "english": "exam",
+    "turkish": "sınav, imtihan, muayene"
+  },
+  {
+    "english": "example",
+    "turkish": "örnek, misal, ibret"
+  },
+  {
+    "english": "excited",
+    "turkish": "heyecanlı, heyecanlanmış"
+  },
+  {
+    "english": "exciting",
+    "turkish": "heyecan verici, heyecanlandırıcı"
+  },
+  {
+    "english": "exercise",
+    "turkish": "egzersiz, egzersiz yapmak"
+  },
+  {
+    "english": "expensive",
+    "turkish": "pahalı, masraflı"
+  },
+  {
+    "english": "explain",
+    "turkish": "açıklamak, izah etmek, anlatmak"
+  },
+  {
+    "english": "extra",
+    "turkish": "ekstra, ilave, ek"
+  },
+  {
+    "english": "eye",
+    "turkish": "göz, görüş, bakış"
+  },
+  {
+    "english": "face",
+    "turkish": "yüz, surat, yüzey"
+  },
+  {
+    "english": "fact",
+    "turkish": "hakikat, durum, olgu"
+  },
+  {
+    "english": "fall",
+    "turkish": "düşmek, yıkılmak, dökülmek"
+  },
+  {
+    "english": "false",
+    "turkish": "yanlış, sahte"
+  },
+  {
+    "english": "family",
+    "turkish": "aile, ailevi, soy"
+  },
+  {
+    "english": "famous",
+    "turkish": "ünlü, meşhur, tanınmış"
+  },
+  {
+    "english": "fantastic",
+    "turkish": "fantastik, harika, inanılmaz"
+  },
+  {
+    "english": "far",
+    "turkish": "uzak, uzkta, uzağa"
+  },
+  {
+    "english": "farm",
+    "turkish": "çiftlik, çiftlik evi"
+  },
+  {
+    "english": "farmer",
+    "turkish": "çiftçi, yetiştirici, çiftlik sahibi"
+  },
+  {
+    "english": "fast",
+    "turkish": "hızlı, çabucak, çabuk, oruç"
+  },
+  {
+    "english": "fat",
+    "turkish": "şişman, yağlı, tombul"
+  },
+  {
+    "english": "father",
+    "turkish": "baba, peder, ata"
+  },
+  {
+    "english": "favourite",
+    "turkish": "favori, en sevilen"
+  },
+  {
+    "english": "February",
+    "turkish": "Şubat ayı"
+  },
+  {
+    "english": "feel",
+    "turkish": "hissetmek, duymak, dokunmak"
+  },
+  {
+    "english": "feeling",
+    "turkish": "his, duygu, algı"
+  },
+  {
+    "english": "festival",
+    "turkish": "festival, şenlik, bayram"
+  },
+  {
+    "english": "few",
+    "turkish": "bir kaç, az, azıcık"
+  },
+  {
+    "english": "fifteen",
+    "turkish": "on beş"
+  },
+  {
+    "english": "fifth",
+    "turkish": "beşinci"
+  },
+  {
+    "english": "fifty",
+    "turkish": "elli"
+  },
+  {
+    "english": "fill",
+    "turkish": "doldurmak, doyurmak, şişirmek"
+  },
+  {
+    "english": "film",
+    "turkish": "film"
+  },
+  {
+    "english": "final",
+    "turkish": "son, final, nihai"
+  },
+  {
+    "english": "find",
+    "turkish": "bulmak, rastlamak, keşfetmek"
+  },
+  {
+    "english": "fine",
+    "turkish": "iyi, hoş, güzel"
+  },
+  {
+    "english": "finish",
+    "turkish": "sona ermek, bitirmek, tamamlamak"
+  },
+  {
+    "english": "fire",
+    "turkish": "ateş, yangın, alev"
+  },
+  {
+    "english": "first",
+    "turkish": "birinci, ilk, önce"
+  },
+  {
+    "english": "fish",
+    "turkish": "balık"
+  },
+  {
+    "english": "five",
+    "turkish": "beş"
+  },
+  {
+    "english": "flat",
+    "turkish": "daire, düzlük"
+  },
+  {
+    "english": "flight",
+    "turkish": "uçuş, uçma, kaçış"
+  },
+  {
+    "english": "floor",
+    "turkish": "zemin, kat, taban"
+  },
+  {
+    "english": "flower",
+    "turkish": "çicek, çiçek açma, süs"
+  },
+  {
+    "english": "fly",
+    "turkish": "uçmak, uçurmak, uçuşmak"
+  },
+  {
+    "english": "follow",
+    "turkish": "takip etmek, uymak, sürdürmek"
+  },
+  {
+    "english": "food",
+    "turkish": "yemek, yiyecek, gıda"
+  },
+  {
+    "english": "foot",
+    "turkish": "ayak, adım"
+  },
+  {
+    "english": "football",
+    "turkish": "futbol"
+  },
+  {
+    "english": "for",
+    "turkish": "için, nedeniyle, amacıyla"
+  },
+  {
+    "english": "forget",
+    "turkish": "unutmak, ihmal etmek"
+  },
+  {
+    "english": "form",
+    "turkish": "biçim, şekil, oluşturmak"
+  },
+  {
+    "english": "forty",
+    "turkish": "kırk"
+  },
+  {
+    "english": "four",
+    "turkish": "dört"
+  },
+  {
+    "english": "fourteen",
+    "turkish": "on dört"
+  },
+  {
+    "english": "fourth",
+    "turkish": "dördüncü"
+  },
+  {
+    "english": "free",
+    "turkish": "özgür, ücretsiz, serbest"
+  },
+  {
+    "english": "Friday",
+    "turkish": "Cuma"
+  },
+  {
+    "english": "friend",
+    "turkish": "arkadaş"
+  },
+  {
+    "english": "friendly",
+    "turkish": "arkadaşça, samimi, dostça"
+  },
+  {
+    "english": "from",
+    "turkish": "itibaren, -dan, -den, beri"
+  },
+  {
+    "english": "front",
+    "turkish": "ön, cephe, öndeki"
+  },
+  {
+    "english": "fruit",
+    "turkish": "meyve, ürün"
+  },
+  {
+    "english": "full",
+    "turkish": "tam dolu, dolu, geniş"
+  },
+  {
+    "english": "fun",
+    "turkish": "eğlence, alay, şaka"
+  },
+  {
+    "english": "funny",
+    "turkish": "eğlenceli, komik, tuhaf"
+  },
+  {
+    "english": "future",
+    "turkish": "gelecek, gelecek zaman"
+  },
+  {
+    "english": "game",
+    "turkish": "oyun, maç"
+  },
+  {
+    "english": "garden",
+    "turkish": "bahçe, park"
+  },
+  {
+    "english": "geography",
+    "turkish": "coğrafya"
+  },
+  {
+    "english": "get",
+    "turkish": "elde etmek, almak, edinmek, getirmek"
+  },
+  {
+    "english": "girl",
+    "turkish": "kız"
+  },
+  {
+    "english": "girlfriend",
+    "turkish": "kız arkadaş"
+  },
+  {
+    "english": "give",
+    "turkish": "vermek, ödemek"
+  },
+  {
+    "english": "glass",
+    "turkish": "bardak, cam, kadeh"
+  },
+  {
+    "english": "go",
+    "turkish": "gitmek, geçmek, girmek"
+  },
+  {
+    "english": "good",
+    "turkish": "iyi, güzel, yararlı"
+  },
+  {
+    "english": "goodbye",
+    "turkish": "veda, hoşça kal, güle güle"
+  },
+  {
+    "english": "grandfather",
+    "turkish": "büyükbaba, dede"
+  },
+  {
+    "english": "grandmother",
+    "turkish": "büyükanne, nine"
+  },
+  {
+    "english": "grandparent",
+    "turkish": "büyük ebeveyn, büyükbaba veya büyükanne"
+  },
+  {
+    "english": "great",
+    "turkish": "harika, büyük, mükemmel"
+  },
+  {
+    "english": "green",
+    "turkish": "yeşil, taze, yeşillik, yeşil alan"
+  },
+  {
+    "english": "grey",
+    "turkish": "gri"
+  },
+  {
+    "english": "group",
+    "turkish": "grup, topluluk, küme"
+  },
+  {
+    "english": "grow",
+    "turkish": "büyümek, yetişmek, büyütmek, yetiştirmek"
+  },
+  {
+    "english": "guess",
+    "turkish": "tahmin etmek, tahmin, varsayımda bulunmak, varsayım"
+  },
+  {
+    "english": "guitar",
+    "turkish": "gitar"
+  },
+  {
+    "english": "gym",
+    "turkish": "spor salonu"
+  },
+  {
+    "english": "hair",
+    "turkish": "saç, kıl, saçlar, tüy"
+  },
+  {
+    "english": "half",
+    "turkish": "yarım, buçuk, yarı"
+  },
+  {
+    "english": "hand",
+    "turkish": "el, yardım, taraf"
+  },
+  {
+    "english": "happen",
+    "turkish": "olmak, meydana gelmek, rastlamak"
+  },
+  {
+    "english": "happy",
+    "turkish": "mutlu, memnun, kutlu"
+  },
+  {
+    "english": "hard",
+    "turkish": "zor, sert, sıkı"
+  },
+  {
+    "english": "hat",
+    "turkish": "şapka"
+  },
+  {
+    "english": "hate",
+    "turkish": "nefret etmek, sevmemek, iğrenmek"
+  },
+  {
+    "english": "have",
+    "turkish": "zorunda, zorunda olmak"
+  },
+  {
+    "english": "have",
+    "turkish": "sahip olmak, olmak, yapmak, etmek"
+  },
+  {
+    "english": "he",
+    "turkish": "o (erkek)"
+  },
+  {
+    "english": "head",
+    "turkish": "kafa, baş, müdür"
+  },
+  {
+    "english": "health",
+    "turkish": "sağlık, sağlık durumu, sıhhat"
+  },
+  {
+    "english": "healthy",
+    "turkish": "sağlıklı, sağlam, sağlığa yararlı"
+  },
+  {
+    "english": "hear",
+    "turkish": "duymak, dinlemek, işitmek"
+  },
+  {
+    "english": "hello",
+    "turkish": "merhaba"
+  },
+  {
+    "english": "help",
+    "turkish": "yardım etmek, yardım, yardımcı, imdat"
+  },
+  {
+    "english": "her",
+    "turkish": "o, onu, ona, onun, kendisi"
+  },
+  {
+    "english": "here",
+    "turkish": "burada, buraya"
+  },
+  {
+    "english": "hey",
+    "turkish": "selam"
+  },
+  {
+    "english": "hi",
+    "turkish": "merhaba, selam"
+  },
+  {
+    "english": "high",
+    "turkish": "yüksek, üst"
+  },
+  {
+    "english": "him",
+    "turkish": "onu, kendine"
+  },
+  {
+    "english": "his",
+    "turkish": "onun"
+  },
+  {
+    "english": "history",
+    "turkish": "tarih, geçmiş, hikaye"
+  },
+  {
+    "english": "hobby",
+    "turkish": "hobi, merak"
+  },
+  {
+    "english": "holiday",
+    "turkish": "tatil, bayram, izin"
+  },
+  {
+    "english": "home",
+    "turkish": "ev, evdeki, eve"
+  },
+  {
+    "english": "homework",
+    "turkish": "ev ödevi, ödev"
+  },
+  {
+    "english": "hope",
+    "turkish": "umut etmek, ummak"
+  },
+  {
+    "english": "horse",
+    "turkish": "at, beygir, aygır"
+  },
+  {
+    "english": "hospital",
+    "turkish": "hastane"
+  },
+  {
+    "english": "hot",
+    "turkish": "sıcak, ateşli, kızgın"
+  },
+  {
+    "english": "hotel",
+    "turkish": "otel"
+  },
+  {
+    "english": "hour",
+    "turkish": "saat"
+  },
+  {
+    "english": "house",
+    "turkish": "ev, konut, hane"
+  },
+  {
+    "english": "how",
+    "turkish": "nasıl, ne kadar"
+  },
+  {
+    "english": "however",
+    "turkish": "yine de, her nasılsa, her halükarda"
+  },
+  {
+    "english": "hundred",
+    "turkish": "yüz (sayı)"
+  },
+  {
+    "english": "hungry",
+    "turkish": "aç, acıkmış, karnı aç"
+  },
+  {
+    "english": "husband",
+    "turkish": "koca, eş"
+  },
+  {
+    "english": "I",
+    "turkish": "ben"
+  },
+  {
+    "english": "ice",
+    "turkish": "buz, dondurma"
+  },
+  {
+    "english": "ice cream",
+    "turkish": "dondurma"
+  },
+  {
+    "english": "idea",
+    "turkish": "fikir, düşünce, amaç"
+  },
+  {
+    "english": "if",
+    "turkish": "eğer, ise, ama"
+  },
+  {
+    "english": "imagine",
+    "turkish": "hayal etmek, düşünmek, düşlemek"
+  },
+  {
+    "english": "important",
+    "turkish": "önemli, mühim, ciddi"
+  },
+  {
+    "english": "improve",
+    "turkish": "geliştirmek, artırmak, iyileştirmek"
+  },
+  {
+    "english": "in",
+    "turkish": "içinde, -de,-da, içine"
+  },
+  {
+    "english": "include",
+    "turkish": "katmak, içermek, kapsamak"
+  },
+  {
+    "english": "information",
+    "turkish": "bilgi, danuşma, haber"
+  },
+  {
+    "english": "interest",
+    "turkish": "ilgi, faiz, çıkar, ilgisini çekmek"
+  },
+  {
+    "english": "interested",
+    "turkish": "ilgili, meraklı"
+  },
+  {
+    "english": "interesting",
+    "turkish": "ilginç, ilgi çekici, enteresan"
+  },
+  {
+    "english": "internet",
+    "turkish": "internet"
+  },
+  {
+    "english": "interview",
+    "turkish": "röportaj, görüşme, görüşmek, röportaj yapmak"
+  },
+  {
+    "english": "into",
+    "turkish": "içine, haline, -e, -ye"
+  },
+  {
+    "english": "introduce",
+    "turkish": "tanıtmak, tanıştırmak, sunmak"
+  },
+  {
+    "english": "island",
+    "turkish": "ada"
+  },
+  {
+    "english": "it",
+    "turkish": "onu, o"
+  },
+  {
+    "english": "its",
+    "turkish": "onun, kendi, onunki"
+  },
+  {
+    "english": "jacket",
+    "turkish": "ceket, kap"
+  },
+  {
+    "english": "January",
+    "turkish": "Ocak ayı"
+  },
+  {
+    "english": "jeans",
+    "turkish": "kot, kot pantalon"
+  },
+  {
+    "english": "job",
+    "turkish": "iş, meslek, görev"
+  },
+  {
+    "english": "join",
+    "turkish": "katılmak, birleştirmek, katmak"
+  },
+  {
+    "english": "journey",
+    "turkish": "seyahat, yolculuk, gezi"
+  },
+  {
+    "english": "juice",
+    "turkish": "meyve suyu"
+  },
+  {
+    "english": "July",
+    "turkish": "Temmuz ayı"
+  },
+  {
+    "english": "June",
+    "turkish": "Haziran ayı"
+  },
+  {
+    "english": "just",
+    "turkish": "sadece, yalnızca, az önce"
+  },
+  {
+    "english": "keep",
+    "turkish": "tutmak, korumak, sağlamak"
+  },
+  {
+    "english": "key",
+    "turkish": "anahtar, kilit, tuş"
+  },
+  {
+    "english": "kilometre",
+    "turkish": "kilometre"
+  },
+  {
+    "english": "kind",
+    "turkish": "tür, çeşit, cins"
+  },
+  {
+    "english": "kitchen",
+    "turkish": "mutfak"
+  },
+  {
+    "english": "know",
+    "turkish": "bilmek, tanımak, ayırt etmek"
+  },
+  {
+    "english": "land",
+    "turkish": "kara, arazi, toprak"
+  },
+  {
+    "english": "language",
+    "turkish": "dil, lisan"
+  },
+  {
+    "english": "large",
+    "turkish": "büyük, iri"
+  },
+  {
+    "english": "last",
+    "turkish": "son, geçen, en son"
+  },
+  {
+    "english": "late",
+    "turkish": "geç, son, gecikmiş"
+  },
+  {
+    "english": "later",
+    "turkish": "daha sonra, sonra, sonradan"
+  },
+  {
+    "english": "laugh",
+    "turkish": "gülmek, kahkaha, gülüş"
+  },
+  {
+    "english": "learn",
+    "turkish": "öğrenmek, haber almak"
+  },
+  {
+    "english": "leave",
+    "turkish": "ayrılmak, bırakmak, terketmek"
+  },
+  {
+    "english": "left",
+    "turkish": "sol, sola, soldaki"
+  },
+  {
+    "english": "leg",
+    "turkish": "bacak, but"
+  },
+  {
+    "english": "lesson",
+    "turkish": "ders, ibret"
+  },
+  {
+    "english": "let",
+    "turkish": "izin vermek, bırakmak, kiraya vermek"
+  },
+  {
+    "english": "letter",
+    "turkish": "mektup"
+  },
+  {
+    "english": "library",
+    "turkish": "kütüphane, kitaplık"
+  },
+  {
+    "english": "lie",
+    "turkish": "yalan söylemek, yatmak, uzanmak"
+  },
+  {
+    "english": "life",
+    "turkish": "hayat, yaşam, ömür"
+  },
+  {
+    "english": "light",
+    "turkish": "ışık, aydınlık, nur"
+  },
+  {
+    "english": "like",
+    "turkish": "gibi, benzer, aynı"
+  },
+  {
+    "english": "like",
+    "turkish": "beğenmek, hoşlanmak, sevmek"
+  },
+  {
+    "english": "line",
+    "turkish": "çizgi, satır, astar, kuyruk"
+  },
+  {
+    "english": "lion",
+    "turkish": "aslan"
+  },
+  {
+    "english": "list",
+    "turkish": "liste, listelemek, listeye yazmak"
+  },
+  {
+    "english": "listen",
+    "turkish": "dinlemek, kulak asmak"
+  },
+  {
+    "english": "little",
+    "turkish": "biraz, küçük, az"
+  },
+  {
+    "english": "live",
+    "turkish": "yaşamak, hayatta kalmak"
+  },
+  {
+    "english": "local",
+    "turkish": "yerel, lokal, yerli, bölgesel"
+  },
+  {
+    "english": "long",
+    "turkish": "uzun, uzun zamandır, çoktan"
+  },
+  {
+    "english": "look",
+    "turkish": "bakmak, görünmek"
+  },
+  {
+    "english": "lose",
+    "turkish": "kaybetmek, kaçırmak, kaybolmak"
+  },
+  {
+    "english": "lot",
+    "turkish": "çok, bir sürü"
+  },
+  {
+    "english": "love",
+    "turkish": "aşk, sevgi, sevmek"
+  },
+  {
+    "english": "lunch",
+    "turkish": "öğle yemeği"
+  },
+  {
+    "english": "machine",
+    "turkish": "makine"
+  },
+  {
+    "english": "magazine",
+    "turkish": "magazin, dergi"
+  },
+  {
+    "english": "main",
+    "turkish": "ana, başlıca, esas"
+  },
+  {
+    "english": "make",
+    "turkish": "yapmak, sağlamak, yaptırmak"
+  },
+  {
+    "english": "man",
+    "turkish": "adam, erkek, insan"
+  },
+  {
+    "english": "many",
+    "turkish": "çok, bir çoğu, bir yığın"
+  },
+  {
+    "english": "map",
+    "turkish": "harita, plan"
+  },
+  {
+    "english": "March",
+    "turkish": "mart ayı"
+  },
+  {
+    "english": "market",
+    "turkish": "market, pazar, piyasa"
+  },
+  {
+    "english": "married",
+    "turkish": "evli"
+  },
+  {
+    "english": "match",
+    "turkish": "maç,karşılaşma, eşleştirmek, karşılaştırmak"
+  },
+  {
+    "english": "May",
+    "turkish": "mayıs ayı"
+  },
+  {
+    "english": "maybe",
+    "turkish": "belki, olabilir"
+  },
+  {
+    "english": "me",
+    "turkish": "ben, beni, bana"
+  },
+  {
+    "english": "meal",
+    "turkish": "öğün, yemek"
+  },
+  {
+    "english": "mean",
+    "turkish": "kastetmek, anlamına gelen, ifade etmek"
+  },
+  {
+    "english": "meaning",
+    "turkish": "anlam, kasıt, manâ"
+  },
+  {
+    "english": "meat",
+    "turkish": "et, zevk, öz"
+  },
+  {
+    "english": "meet",
+    "turkish": "tanışmak, karşılamak, görüşmek, buluşmak"
+  },
+  {
+    "english": "meeting",
+    "turkish": "toplantı, buluşma, görüşme"
+  },
+  {
+    "english": "member",
+    "turkish": "üye, taraf"
+  },
+  {
+    "english": "menu",
+    "turkish": "menü, yemek listesi"
+  },
+  {
+    "english": "message",
+    "turkish": "mesaj, haber"
+  },
+  {
+    "english": "metre",
+    "turkish": "metre"
+  },
+  {
+    "english": "midnight",
+    "turkish": "gece yarısı"
+  },
+  {
+    "english": "mile",
+    "turkish": "kilometre"
+  },
+  {
+    "english": "milk",
+    "turkish": "süt"
+  },
+  {
+    "english": "million",
+    "turkish": "milyon"
+  },
+  {
+    "english": "minute",
+    "turkish": "dakika, an"
+  },
+  {
+    "english": "miss",
+    "turkish": "özlemek, kaçırmak, eksik olmak"
+  },
+  {
+    "english": "mistake",
+    "turkish": "yanlış, hata, yanılgı"
+  },
+  {
+    "english": "model",
+    "turkish": "model, örnek, manken"
+  },
+  {
+    "english": "modern",
+    "turkish": "modern, çağdaş, bugünkü"
+  },
+  {
+    "english": "moment",
+    "turkish": "an"
+  },
+  {
+    "english": "Monday",
+    "turkish": "pazartesi"
+  },
+  {
+    "english": "money",
+    "turkish": "para, nakit"
+  },
+  {
+    "english": "month",
+    "turkish": "ay"
+  },
+  {
+    "english": "more",
+    "turkish": "daha, daha fazla, daha çok"
+  },
+  {
+    "english": "morning",
+    "turkish": "sabah"
+  },
+  {
+    "english": "most",
+    "turkish": "en, en çok, çoğu"
+  },
+  {
+    "english": "mother",
+    "turkish": "anne, valide"
+  },
+  {
+    "english": "mountain",
+    "turkish": "dağ"
+  },
+  {
+    "english": "mouse",
+    "turkish": "fare, sıçan"
+  },
+  {
+    "english": "mouth",
+    "turkish": "ağız"
+  },
+  {
+    "english": "move",
+    "turkish": "taşınmak, hareket etmek, ilerlemek"
+  },
+  {
+    "english": "movie",
+    "turkish": "film, sinema"
+  },
+  {
+    "english": "much",
+    "turkish": "fazla, çok, çok şey"
+  },
+  {
+    "english": "mum",
+    "turkish": "anne"
+  },
+  {
+    "english": "museum",
+    "turkish": "müze"
+  },
+  {
+    "english": "music",
+    "turkish": "müzik"
+  },
+  {
+    "english": "must",
+    "turkish": "-malı/-meli (gereklilik belirten yardımcı fiil)"
+  },
+  {
+    "english": "my",
+    "turkish": "benim"
+  },
+  {
+    "english": "name",
+    "turkish": "isim, ad, isim koymak"
+  },
+  {
+    "english": "natural",
+    "turkish": "doğal, natürel, doğuştan"
+  },
+  {
+    "english": "near",
+    "turkish": "yakın, yakında, hemen hemen"
+  },
+  {
+    "english": "need",
+    "turkish": "gerekmek, ihtiyacı olmak"
+  },
+  {
+    "english": "negative",
+    "turkish": "negatif, olumsuz"
+  },
+  {
+    "english": "neighbour",
+    "turkish": "komşu"
+  },
+  {
+    "english": "never",
+    "turkish": "hiç, asla, katiyen, hiçbir zaman"
+  },
+  {
+    "english": "new",
+    "turkish": "yeni, taze, modern, acemi, keşfedilmemiş"
+  },
+  {
+    "english": "news",
+    "turkish": "haber, haberler, havadis"
+  },
+  {
+    "english": "newspaper",
+    "turkish": "gazete"
+  },
+  {
+    "english": "next",
+    "turkish": "yanında, neredeyse"
+  },
+  {
+    "english": "next",
+    "turkish": "sonraki, ertesi, daha sonra"
+  },
+  {
+    "english": "nice",
+    "turkish": "sevimli, hoş, güzel"
+  },
+  {
+    "english": "night",
+    "turkish": "gece, akşam"
+  },
+  {
+    "english": "nine",
+    "turkish": "dokuz"
+  },
+  {
+    "english": "nineteen",
+    "turkish": "on dokuz"
+  },
+  {
+    "english": "ninety",
+    "turkish": "doksan"
+  },
+  {
+    "english": "no",
+    "turkish": "hayır, yok, değil"
+  },
+  {
+    "english": "no one",
+    "turkish": "kimse, hiç kimse, hiçbiri"
+  },
+  {
+    "english": "nobody",
+    "turkish": "kimse, hiç kimse"
+  },
+  {
+    "english": "north",
+    "turkish": "kuzey, kuzey bölge, kuzeye doğru"
+  },
+  {
+    "english": "nose",
+    "turkish": "burun, uçak burnu"
+  },
+  {
+    "english": "not",
+    "turkish": "değil, yok"
+  },
+  {
+    "english": "note",
+    "turkish": "not, dikkat, nota"
+  },
+  {
+    "english": "nothing",
+    "turkish": "hiçbir şey, hiç"
+  },
+  {
+    "english": "November",
+    "turkish": "kasım ayı"
+  },
+  {
+    "english": "now",
+    "turkish": "şimdi, hemen, şu anda, derhal"
+  },
+  {
+    "english": "number",
+    "turkish": "sayı, rakam, numara, miktar"
+  },
+  {
+    "english": "nurse",
+    "turkish": "hemşire, dadı, bakıcı, hastabakıcı"
+  },
+  {
+    "english": "object",
+    "turkish": "nesne, cisim, obje, amaç, hedef"
+  },
+  {
+    "english": "o’clock",
+    "turkish": "saat geçmek"
+  },
+  {
+    "english": "October",
+    "turkish": "ekim ayı"
+  },
+  {
+    "english": "of",
+    "turkish": "olan, hakkında, -den, -nin"
+  },
+  {
+    "english": "off",
+    "turkish": "kapalı, izinli, uzağa, dışında"
+  },
+  {
+    "english": "office",
+    "turkish": "ofis, büro, makam"
+  },
+  {
+    "english": "often",
+    "turkish": "sık sık, sıkça, çoğu kez"
+  },
+  {
+    "english": "oh",
+    "turkish": "aman, ay, of"
+  },
+  {
+    "english": "OK",
+    "turkish": "tamam, olur, iyi"
+  },
+  {
+    "english": "old",
+    "turkish": "eski, eskimiş, yaşlı"
+  },
+  {
+    "english": "on",
+    "turkish": "üzerinde, üstünde"
+  },
+  {
+    "english": "once",
+    "turkish": "bir kez, bir kere, bir defa"
+  },
+  {
+    "english": "one",
+    "turkish": "bir"
+  },
+  {
+    "english": "onion",
+    "turkish": "soğan"
+  },
+  {
+    "english": "online",
+    "turkish": "çevrimiçi, online olarak"
+  },
+  {
+    "english": "only",
+    "turkish": "sadece, yalnızca"
+  },
+  {
+    "english": "open",
+    "turkish": "açık, açmak"
+  },
+  {
+    "english": "opinion",
+    "turkish": "fikir, görüş"
+  },
+  {
+    "english": "opposite",
+    "turkish": "zıt, karşısında, ters"
+  },
+  {
+    "english": "or",
+    "turkish": "veya, ya da"
+  },
+  {
+    "english": "orange",
+    "turkish": "portakal, turuncu"
+  },
+  {
+    "english": "order",
+    "turkish": "sipariş, sipariş vermek, düzen, emir"
+  },
+  {
+    "english": "other",
+    "turkish": "diğer, başka"
+  },
+  {
+    "english": "our",
+    "turkish": "bizim"
+  },
+  {
+    "english": "out",
+    "turkish": "dışarı, dışarıya"
+  },
+  {
+    "english": "outside",
+    "turkish": "dışarıda, dışarıya"
+  },
+  {
+    "english": "over",
+    "turkish": "üzerinde, üzerinden, bitmiş, sonra"
+  },
+  {
+    "english": "own",
+    "turkish": "kendi, sahip olmak"
+  },
+  {
+    "english": "page",
+    "turkish": "sayfa, içoğlanı"
+  },
+  {
+    "english": "paint",
+    "turkish": "boyamak, resim yapmak, boya"
+  },
+  {
+    "english": "painting",
+    "turkish": "tablo, resim, ressamlık"
+  },
+  {
+    "english": "pair",
+    "turkish": "çift, eş, iki parça"
+  },
+  {
+    "english": "paper",
+    "turkish": "kağıt, gazete, evrak"
+  },
+  {
+    "english": "paragraph",
+    "turkish": "paragraf, fıkra"
+  },
+  {
+    "english": "parent",
+    "turkish": "ebeveyn, anne-baba"
+  },
+  {
+    "english": "park",
+    "turkish": "park, otopark, parketmek"
+  },
+  {
+    "english": "part",
+    "turkish": "kısım, parça, bölüm, rol"
+  },
+  {
+    "english": "partner",
+    "turkish": "ortak, partner, eş"
+  },
+  {
+    "english": "party",
+    "turkish": "parti, eğlence, taraf"
+  },
+  {
+    "english": "passport",
+    "turkish": "pasaport, giriş izni"
+  },
+  {
+    "english": "past",
+    "turkish": "geçmiş, mazi, ötesinde, geçe"
+  },
+  {
+    "english": "pay",
+    "turkish": "ödemek, para vermek, karşılığını vermek"
+  },
+  {
+    "english": "pen",
+    "turkish": "tükenmez kalem, kalem"
+  },
+  {
+    "english": "pencil",
+    "turkish": "kurşun kalem"
+  },
+  {
+    "english": "people",
+    "turkish": "insanlar, halk, millet"
+  },
+  {
+    "english": "pepper",
+    "turkish": "biber"
+  },
+  {
+    "english": "perfect",
+    "turkish": "mükemmel, kusursuz, eksiksiz"
+  },
+  {
+    "english": "period",
+    "turkish": "dönem, süre, nokta"
+  },
+  {
+    "english": "person",
+    "turkish": "kişi, insan, şahıs"
+  },
+  {
+    "english": "personal",
+    "turkish": "kişisel, özel, şahsi"
+  },
+  {
+    "english": "phone",
+    "turkish": "telefon, aramak"
+  },
+  {
+    "english": "photo",
+    "turkish": "fotoğraf, resim"
+  },
+  {
+    "english": "photograph",
+    "turkish": "fotoğraf"
+  },
+  {
+    "english": "phrase",
+    "turkish": "ifade, tabir, sözcük grubu"
+  },
+  {
+    "english": "piano",
+    "turkish": "piyano"
+  },
+  {
+    "english": "picture",
+    "turkish": "resim, görüntü tasvir"
+  },
+  {
+    "english": "piece",
+    "turkish": "parça, bölüm, eser"
+  },
+  {
+    "english": "pig",
+    "turkish": "domuz, pisboğaz tip"
+  },
+  {
+    "english": "pink",
+    "turkish": "pembe, karanfil"
+  },
+  {
+    "english": "place",
+    "turkish": "yer, mekân, statü"
+  },
+  {
+    "english": "plan",
+    "turkish": "plan, kroki, planlamak, plan yapmak"
+  },
+  {
+    "english": "plane",
+    "turkish": "uçak"
+  },
+  {
+    "english": "plant",
+    "turkish": "bitki, fidan, fabrika"
+  },
+  {
+    "english": "play",
+    "turkish": "oynamak, çalmak, oyun, tiyatro"
+  },
+  {
+    "english": "player",
+    "turkish": "oyuncu, çalan kimse, kumarbaz"
+  },
+  {
+    "english": "please",
+    "turkish": "lütfen"
+  },
+  {
+    "english": "point",
+    "turkish": "nokta, puan, amaç, husus"
+  },
+  {
+    "english": "police",
+    "turkish": "polis, zabıta"
+  },
+  {
+    "english": "policeman",
+    "turkish": "polis memuru"
+  },
+  {
+    "english": "pool",
+    "turkish": "havuz, bilardo, birlik"
+  },
+  {
+    "english": "poor",
+    "turkish": "fakir, zayıf, kötü"
+  },
+  {
+    "english": "popular",
+    "turkish": "popüler, sevilen"
+  },
+  {
+    "english": "positive",
+    "turkish": "pozitif, olumlu"
+  },
+  {
+    "english": "possible",
+    "turkish": "mümkün, olası"
+  },
+  {
+    "english": "post",
+    "turkish": "posta, gönderi, postalamak, göndermek"
+  },
+  {
+    "english": "potato",
+    "turkish": "patates"
+  },
+  {
+    "english": "pound",
+    "turkish": "sterlin, pound (ağırlık birimi)"
+  },
+  {
+    "english": "practice",
+    "turkish": "alıştırma, pratik, tatbikat"
+  },
+  {
+    "english": "practise",
+    "turkish": "alıştırma yapmak, pratik yapmak"
+  },
+  {
+    "english": "prefer",
+    "turkish": "tercih etmek, yeğlemek"
+  },
+  {
+    "english": "prepare",
+    "turkish": "hazırlamak, hazırlanmak"
+  },
+  {
+    "english": "present",
+    "turkish": "mevcut, halihazırdaki, hediye"
+  },
+  {
+    "english": "pretty",
+    "turkish": "güzel, hoş, oldukça, epeyce"
+  },
+  {
+    "english": "price",
+    "turkish": "fiyat, bedel, paha"
+  },
+  {
+    "english": "probably",
+    "turkish": "muhtemelen, galiba, olasılıkla"
+  },
+  {
+    "english": "problem",
+    "turkish": "problem, sorun, mesele"
+  },
+  {
+    "english": "product",
+    "turkish": "ürün, mahsul"
+  },
+  {
+    "english": "programme",
+    "turkish": "program, dizi"
+  },
+  {
+    "english": "project",
+    "turkish": "proje, tasarı"
+  },
+  {
+    "english": "purple",
+    "turkish": "mor"
+  },
+  {
+    "english": "put",
+    "turkish": "koymak, yerleştirmek, sokmak"
+  },
+  {
+    "english": "quarter",
+    "turkish": "çeyrek"
+  },
+  {
+    "english": "question",
+    "turkish": "soru, sorgu, şüphe"
+  },
+  {
+    "english": "quick",
+    "turkish": "hızlı, çabuk, seri"
+  },
+  {
+    "english": "quickly",
+    "turkish": "hızlıca, çabucak, seri bir şekilde"
+  },
+  {
+    "english": "quiet",
+    "turkish": "sessiz, sakin, huzurlu"
+  },
+  {
+    "english": "quite",
+    "turkish": "tamamen, oldukça, epey"
+  },
+  {
+    "english": "radio",
+    "turkish": "radyo, telsiz"
+  },
+  {
+    "english": "rain",
+    "turkish": "yağmur, yağmak"
+  },
+  {
+    "english": "read",
+    "turkish": "okumak, okunmak, yorumlamak"
+  },
+  {
+    "english": "reader",
+    "turkish": "okuyucu, okur, eleştirmen"
+  },
+  {
+    "english": "reading",
+    "turkish": "okuma, okumuşluk, bilgililik"
+  },
+  {
+    "english": "ready",
+    "turkish": "hazır, istekli, razı"
+  },
+  {
+    "english": "real",
+    "turkish": "gerçek, asıl, hakiki"
+  },
+  {
+    "english": "really",
+    "turkish": "gerçekten, cidden, aslında"
+  },
+  {
+    "english": "reason",
+    "turkish": "sebep, neden, akıl, gerekçe"
+  },
+  {
+    "english": "red",
+    "turkish": "kırmızı, kızıl, kızarmış"
+  },
+  {
+    "english": "relax",
+    "turkish": "rahatlamak, dinlenmek, gevşemek"
+  },
+  {
+    "english": "remember",
+    "turkish": "hatırlamak, anımsamak, yâadetmek"
+  },
+  {
+    "english": "repeat",
+    "turkish": "tekrar etmek, yinelemek"
+  },
+  {
+    "english": "report",
+    "turkish": "rapor, haber, tutanak"
+  },
+  {
+    "english": "restaurant",
+    "turkish": "restoran, lokanta"
+  },
+  {
+    "english": "result",
+    "turkish": "sonuç, netice"
+  },
+  {
+    "english": "return",
+    "turkish": "geri dönmek, geri vermek, dönüş"
+  },
+  {
+    "english": "rice",
+    "turkish": "pirinç, pilav"
+  },
+  {
+    "english": "rich",
+    "turkish": "zengin, bol, varlıklı"
+  },
+  {
+    "english": "ride",
+    "turkish": "binmek, sürmek"
+  },
+  {
+    "english": "right",
+    "turkish": "doğru, tam, sağ, hak"
+  },
+  {
+    "english": "river",
+    "turkish": "nehir, ırmak"
+  },
+  {
+    "english": "road",
+    "turkish": "yol, karayolu, cadde"
+  },
+  {
+    "english": "room",
+    "turkish": "oda, yer, boş yer"
+  },
+  {
+    "english": "routine",
+    "turkish": "rutin, yordam, sıradan işler"
+  },
+  {
+    "english": "rule",
+    "turkish": "kural, hüküm, idare"
+  },
+  {
+    "english": "run",
+    "turkish": "koşmak, çalıştırmak"
+  },
+  {
+    "english": "sad",
+    "turkish": "üzgün, hüzünlü, acı, hazin"
+  },
+  {
+    "english": "salad",
+    "turkish": "salata"
+  },
+  {
+    "english": "salt",
+    "turkish": "tuz, tuzluk"
+  },
+  {
+    "english": "same",
+    "turkish": "aynı, benzer, tıpkı"
+  },
+  {
+    "english": "sandwich",
+    "turkish": "sandviç"
+  },
+  {
+    "english": "Saturday",
+    "turkish": "Cumartesi"
+  },
+  {
+    "english": "say",
+    "turkish": "söylemek, farzetmek"
+  },
+  {
+    "english": "school",
+    "turkish": "okul, mektep"
+  },
+  {
+    "english": "science",
+    "turkish": "bilim, fen, teknik"
+  },
+  {
+    "english": "scientist",
+    "turkish": "bilim insanı, bilgin"
+  },
+  {
+    "english": "sea",
+    "turkish": "deniz, derya"
+  },
+  {
+    "english": "second",
+    "turkish": "saniye"
+  },
+  {
+    "english": "second",
+    "turkish": "ikinci"
+  },
+  {
+    "english": "section",
+    "turkish": "bölüm, kısım, kesit"
+  },
+  {
+    "english": "see",
+    "turkish": "görmek, anlamak, bakmak"
+  },
+  {
+    "english": "sell",
+    "turkish": "satmak, satılmak"
+  },
+  {
+    "english": "send",
+    "turkish": "göndermek, yollamak, atmak"
+  },
+  {
+    "english": "sentence",
+    "turkish": "cümle, hüküm, karar"
+  },
+  {
+    "english": "September",
+    "turkish": "eylül ayı"
+  },
+  {
+    "english": "seven",
+    "turkish": "yedi"
+  },
+  {
+    "english": "seventeen",
+    "turkish": "on yedi"
+  },
+  {
+    "english": "seventy",
+    "turkish": "yetmiş"
+  },
+  {
+    "english": "share",
+    "turkish": "paylaşmak, bölüşmek, ortak kullanmak"
+  },
+  {
+    "english": "she",
+    "turkish": "o (kadın için)"
+  },
+  {
+    "english": "sheep",
+    "turkish": "koyun"
+  },
+  {
+    "english": "shirt",
+    "turkish": "gömlek, bluz"
+  },
+  {
+    "english": "shoe",
+    "turkish": "ayakkabı, pabuç, nal"
+  },
+  {
+    "english": "shop",
+    "turkish": "dükkan, alışveriş yapmak"
+  },
+  {
+    "english": "shopping",
+    "turkish": "alışveriş"
+  },
+  {
+    "english": "short",
+    "turkish": "kısa, az, yetersiz, eksik"
+  },
+  {
+    "english": "should",
+    "turkish": "-meli,-malı"
+  },
+  {
+    "english": "show",
+    "turkish": "göstermek, sergilemek, gösteri, şov"
+  },
+  {
+    "english": "shower",
+    "turkish": "duş, hafif yağmur, sağanak"
+  },
+  {
+    "english": "sick",
+    "turkish": "hasta, rahatsız, iğrenç"
+  },
+  {
+    "english": "similar",
+    "turkish": "benzer, benzeyen, eş"
+  },
+  {
+    "english": "sing",
+    "turkish": "şarkı söylemek, şakımak, ötmek"
+  },
+  {
+    "english": "singer",
+    "turkish": "şarkıcı"
+  },
+  {
+    "english": "sister",
+    "turkish": "kız kardeş, abla, rahibe"
+  },
+  {
+    "english": "sit",
+    "turkish": "oturmak, oturtmak, kuluçkaya yatmak"
+  },
+  {
+    "english": "situation",
+    "turkish": "durum, yer, hal"
+  },
+  {
+    "english": "six",
+    "turkish": "altı"
+  },
+  {
+    "english": "sixteen",
+    "turkish": "on altı"
+  },
+  {
+    "english": "sixty",
+    "turkish": "altmış"
+  },
+  {
+    "english": "skill",
+    "turkish": "beceri, yetenek, kabiliyet"
+  },
+  {
+    "english": "skirt",
+    "turkish": "etek, kenar mahalle"
+  },
+  {
+    "english": "sleep",
+    "turkish": "uyumak, uyuklamak"
+  },
+  {
+    "english": "slow",
+    "turkish": "yavaş, ağır, geç anlayan"
+  },
+  {
+    "english": "small",
+    "turkish": "küçük, ufak, minik, önemsiz"
+  },
+  {
+    "english": "snake",
+    "turkish": "yılan"
+  },
+  {
+    "english": "snow",
+    "turkish": "kar, kar yağmak, abartılı konuşarak etkilemek"
+  },
+  {
+    "english": "so",
+    "turkish": "bu yüzden, çok, yani, için"
+  },
+  {
+    "english": "some",
+    "turkish": "bazı, bazıları, biraz"
+  },
+  {
+    "english": "somebody",
+    "turkish": "biri, birisi, bazısı"
+  },
+  {
+    "english": "someone",
+    "turkish": "biri, birisi, şahsiyet"
+  },
+  {
+    "english": "something",
+    "turkish": "bir şey"
+  },
+  {
+    "english": "sometimes",
+    "turkish": "bazen, arada sırada"
+  },
+  {
+    "english": "son",
+    "turkish": "oğul, erkek evlat"
+  },
+  {
+    "english": "song",
+    "turkish": "şarkı, türkü, ötüş"
+  },
+  {
+    "english": "soon",
+    "turkish": "yakında, hemen, erken, çok geçmeden"
+  },
+  {
+    "english": "sorry",
+    "turkish": "üzgün, pişman, özür dilerim, üzgünüm"
+  },
+  {
+    "english": "sound",
+    "turkish": "ses, sapasağlam, ses çıkarmak, ses vermek"
+  },
+  {
+    "english": "soup",
+    "turkish": "çorba, et suyu, motor gücü"
+  },
+  {
+    "english": "south",
+    "turkish": "güney, lodos, güneyden esen, güneyden"
+  },
+  {
+    "english": "space",
+    "turkish": "alan, uzay, boşluk"
+  },
+  {
+    "english": "speak",
+    "turkish": "konuşmak, söylemek, ses çıkarmak"
+  },
+  {
+    "english": "special",
+    "turkish": "özel, has, ayrıcalıklı"
+  },
+  {
+    "english": "spell",
+    "turkish": "hecelemek, büyülemek, etkilemek"
+  },
+  {
+    "english": "spelling",
+    "turkish": "yazım, imla, heceleme"
+  },
+  {
+    "english": "spend",
+    "turkish": "harcamak, zaman geçirmek"
+  },
+  {
+    "english": "sport",
+    "turkish": "spor, oyun, örnek insan"
+  },
+  {
+    "english": "spring",
+    "turkish": "ilkbahar, pınar, sıçrama, yay"
+  },
+  {
+    "english": "stand",
+    "turkish": "ayakta durmak, dikilmek, bulunmak"
+  },
+  {
+    "english": "star",
+    "turkish": "yıldız, şans, star"
+  },
+  {
+    "english": "start",
+    "turkish": "başlamak, başlatmak, çalıştırmak"
+  },
+  {
+    "english": "statement",
+    "turkish": "ifade, beyan, açıklama"
+  },
+  {
+    "english": "station",
+    "turkish": "istasyon, gar, durak, terminal"
+  },
+  {
+    "english": "stay",
+    "turkish": "kalmak, durmak, ikamet etmek"
+  },
+  {
+    "english": "still",
+    "turkish": "hala, yine, buna rağmen"
+  },
+  {
+    "english": "stop",
+    "turkish": "durmak, durdurmak, dur, durak"
+  },
+  {
+    "english": "story",
+    "turkish": "hikaye, öykü, söylenti"
+  },
+  {
+    "english": "street",
+    "turkish": "sokak, cadde"
+  },
+  {
+    "english": "strong",
+    "turkish": "güçlü, kuvvetli, sağlam"
+  },
+  {
+    "english": "student",
+    "turkish": "öğrenci, araştırıcı"
+  },
+  {
+    "english": "study",
+    "turkish": "çalışma, öğrenim, çalışmak, incelemek"
+  },
+  {
+    "english": "style",
+    "turkish": "stil, tarz, biçim, şıklık"
+  },
+  {
+    "english": "subject",
+    "turkish": "konu, ders, özne, branş"
+  },
+  {
+    "english": "success",
+    "turkish": "başarı, başarılı kimse"
+  },
+  {
+    "english": "sugar",
+    "turkish": "şeker, tatlım, şekerim"
+  },
+  {
+    "english": "summer",
+    "turkish": "yaz, gençlik çağı, refah dönemi"
+  },
+  {
+    "english": "sun",
+    "turkish": "güneş"
+  },
+  {
+    "english": "Sunday",
+    "turkish": "Pazar"
+  },
+  {
+    "english": "supermarket",
+    "turkish": "süpermarket"
+  },
+  {
+    "english": "sure",
+    "turkish": "emin, elbette, kesin, muhakkak"
+  },
+  {
+    "english": "sweater",
+    "turkish": "kazak, süveter"
+  },
+  {
+    "english": "swim",
+    "turkish": "yüzmek, yüzdürmek"
+  },
+  {
+    "english": "swimming",
+    "turkish": "yüzme, yüzüş, yüzücülük"
+  },
+  {
+    "english": "table",
+    "turkish": "masa, tablo, çizelge"
+  },
+  {
+    "english": "take",
+    "turkish": "almak, götürmek, çekmek"
+  },
+  {
+    "english": "talk",
+    "turkish": "konuşmak, görüşmek"
+  },
+  {
+    "english": "tall",
+    "turkish": "uzun, uzun boylu, yüksek"
+  },
+  {
+    "english": "taxi",
+    "turkish": "taksi"
+  },
+  {
+    "english": "tea",
+    "turkish": "çay"
+  },
+  {
+    "english": "teach",
+    "turkish": "öğretmek, eğitmek, öğretmenlik yapmak"
+  },
+  {
+    "english": "teacher",
+    "turkish": "öğretmen, hoca"
+  },
+  {
+    "english": "team",
+    "turkish": "takım, ekip, tim"
+  },
+  {
+    "english": "teenager",
+    "turkish": "genç, ergen, delikanlı"
+  },
+  {
+    "english": "telephone",
+    "turkish": "telefon, telefon etmek, aramak"
+  },
+  {
+    "english": "television",
+    "turkish": "televizyon"
+  },
+  {
+    "english": "tell",
+    "turkish": "söylemek, anlatmak"
+  },
+  {
+    "english": "ten",
+    "turkish": "on (10)"
+  },
+  {
+    "english": "tennis",
+    "turkish": "tenis"
+  },
+  {
+    "english": "terrible",
+    "turkish": "korkunç, berbat, çok kötü"
+  },
+  {
+    "english": "test",
+    "turkish": "sınav, test etmek, sınamak"
+  },
+  {
+    "english": "text",
+    "turkish": "metin, konu"
+  },
+  {
+    "english": "than",
+    "turkish": "-den / -dan, göre, hariç"
+  },
+  {
+    "english": "thank",
+    "turkish": "teşekkür etmek, şükretmek"
+  },
+  {
+    "english": "thanks",
+    "turkish": "teşekkürler"
+  },
+  {
+    "english": "that",
+    "turkish": "o, öteki, şu, diye"
+  },
+  {
+    "english": "the",
+    "turkish": "belirli tanımlık"
+  },
+  {
+    "english": "theatre",
+    "turkish": "tiyatro"
+  },
+  {
+    "english": "their",
+    "turkish": "onların"
+  },
+  {
+    "english": "them",
+    "turkish": "onları, onlara, onlar"
+  },
+  {
+    "english": "then",
+    "turkish": "o zaman, sonra, daha sonra"
+  },
+  {
+    "english": "there",
+    "turkish": "orası, orada, oraya"
+  },
+  {
+    "english": "they",
+    "turkish": "onlar"
+  },
+  {
+    "english": "thing",
+    "turkish": "şey, eşya, yaratık"
+  },
+  {
+    "english": "think",
+    "turkish": "düşünmek, sanmak, anmak"
+  },
+  {
+    "english": "third",
+    "turkish": "üçüncü"
+  },
+  {
+    "english": "thirsty",
+    "turkish": "susamış, susuz"
+  },
+  {
+    "english": "thirteen",
+    "turkish": "on üç"
+  },
+  {
+    "english": "thirty",
+    "turkish": "otuz"
+  },
+  {
+    "english": "this",
+    "turkish": "bu, böyle"
+  },
+  {
+    "english": "thousand",
+    "turkish": "bin"
+  },
+  {
+    "english": "three",
+    "turkish": "üç"
+  },
+  {
+    "english": "through",
+    "turkish": "-den geçerek, vasıtasıyla, sayesinde"
+  },
+  {
+    "english": "Thursday",
+    "turkish": "Perşembe"
+  },
+  {
+    "english": "ticket",
+    "turkish": "bilet, trafik cezası"
+  },
+  {
+    "english": "time",
+    "turkish": "zaman, süre, çağ, vade"
+  },
+  {
+    "english": "tired",
+    "turkish": "yorgun, bitkin, bıkkın"
+  },
+  {
+    "english": "title",
+    "turkish": "başlık, ünvan"
+  },
+  {
+    "english": "to",
+    "turkish": "-e, -a, -mek, -mak"
+  },
+  {
+    "english": "today",
+    "turkish": "bugün, günümüzde"
+  },
+  {
+    "english": "together",
+    "turkish": "birlikte, beraber, hep birden"
+  },
+  {
+    "english": "toilet",
+    "turkish": "tuvalet"
+  },
+  {
+    "english": "tomato",
+    "turkish": "domates"
+  },
+  {
+    "english": "tomorrow",
+    "turkish": "yarın"
+  },
+  {
+    "english": "tonight",
+    "turkish": "bu gece, bu akşam"
+  },
+  {
+    "english": "too",
+    "turkish": "de, da, çok fazla"
+  },
+  {
+    "english": "tooth",
+    "turkish": "diş, pütür, sert yüzey"
+  },
+  {
+    "english": "topic",
+    "turkish": "konu, tema, başlık"
+  },
+  {
+    "english": "tourist",
+    "turkish": "turist"
+  },
+  {
+    "english": "town",
+    "turkish": "kasaba, şehir, kent"
+  },
+  {
+    "english": "traffic",
+    "turkish": "trafik, gidiş geliş"
+  },
+  {
+    "english": "train",
+    "turkish": "tren, kafile, kervan"
+  },
+  {
+    "english": "travel",
+    "turkish": "seyahat etmek, gezmek, seyahat, yolculuk"
+  },
+  {
+    "english": "tree",
+    "turkish": "ağaç"
+  },
+  {
+    "english": "trip",
+    "turkish": "yolculuk, gezi, seyahat"
+  },
+  {
+    "english": "trousers",
+    "turkish": "pantolon, pantolonlar"
+  },
+  {
+    "english": "true",
+    "turkish": "doğru, gerçek, hakiki"
+  },
+  {
+    "english": "try",
+    "turkish": "denemek, gayret etmek"
+  },
+  {
+    "english": "T-shirt",
+    "turkish": "tişört"
+  },
+  {
+    "english": "Tuesday",
+    "turkish": "Salı"
+  },
+  {
+    "english": "turn",
+    "turkish": "dönmek, dönüştürmek, sıra, dönüm"
+  },
+  {
+    "english": "TV",
+    "turkish": "televizyon"
+  },
+  {
+    "english": "twelve",
+    "turkish": "on iki"
+  },
+  {
+    "english": "twenty",
+    "turkish": "yirmi"
+  },
+  {
+    "english": "twice",
+    "turkish": "iki defa, iki kere"
+  },
+  {
+    "english": "two",
+    "turkish": "iki"
+  },
+  {
+    "english": "type",
+    "turkish": "tür, tip, model, cins"
+  },
+  {
+    "english": "umbrella",
+    "turkish": "şemsiye, koruyucu"
+  },
+  {
+    "english": "uncle",
+    "turkish": "amca, dayı"
+  },
+  {
+    "english": "under",
+    "turkish": "altında, bağlı, altına, aşağıda"
+  },
+  {
+    "english": "understand",
+    "turkish": "anlamak, kavramak, anlayışlı olmak"
+  },
+  {
+    "english": "university",
+    "turkish": "üniversite"
+  },
+  {
+    "english": "until",
+    "turkish": "-e kadar, dek, -inceye kadar"
+  },
+  {
+    "english": "up",
+    "turkish": "yukarı, yukarıya"
+  },
+  {
+    "english": "upstairs",
+    "turkish": "üst katta, yukarıda"
+  },
+  {
+    "english": "us",
+    "turkish": "bizi, bize"
+  },
+  {
+    "english": "use",
+    "turkish": "kullanmak, yararlanmak, faydalanmak"
+  },
+  {
+    "english": "useful",
+    "turkish": "kullanışlı, yararlı, faydalı"
+  },
+  {
+    "english": "usually",
+    "turkish": "genellikle, çoğunlukla"
+  },
+  {
+    "english": "vacation",
+    "turkish": "tatil, izin"
+  },
+  {
+    "english": "vegetable",
+    "turkish": "sebze"
+  },
+  {
+    "english": "very",
+    "turkish": "çok, en, pek"
+  },
+  {
+    "english": "video",
+    "turkish": "video"
+  },
+  {
+    "english": "village",
+    "turkish": "köy"
+  },
+  {
+    "english": "visit",
+    "turkish": "ziyaret etmek, ziyaret"
+  },
+  {
+    "english": "visitor",
+    "turkish": "ziyaretçi, misafir, konuk"
+  },
+  {
+    "english": "wait",
+    "turkish": "beklemek, bekletmek"
+  },
+  {
+    "english": "waiter",
+    "turkish": "erkek garson"
+  },
+  {
+    "english": "wake",
+    "turkish": "uyanmak, uyandırmak, canlanmak"
+  },
+  {
+    "english": "walk",
+    "turkish": "yürümek, yürüyüş, yürüme"
+  },
+  {
+    "english": "wall",
+    "turkish": "duvar, zar, sur"
+  },
+  {
+    "english": "want",
+    "turkish": "istemek, arzulamak, talep etmek"
+  },
+  {
+    "english": "warm",
+    "turkish": "ılık, sıcak, samimi"
+  },
+  {
+    "english": "wash",
+    "turkish": "yıkamak, yıkanmak"
+  },
+  {
+    "english": "watch",
+    "turkish": "izlemek, seyretmek, kol saati"
+  },
+  {
+    "english": "water",
+    "turkish": "su"
+  },
+  {
+    "english": "way",
+    "turkish": "yol, yön, yöntem"
+  },
+  {
+    "english": "we",
+    "turkish": "biz"
+  },
+  {
+    "english": "wear",
+    "turkish": "giymek, takmak"
+  },
+  {
+    "english": "weather",
+    "turkish": "hava durumu, hava"
+  },
+  {
+    "english": "website",
+    "turkish": "web sitesi"
+  },
+  {
+    "english": "Wednesday",
+    "turkish": "Çarşamba"
+  },
+  {
+    "english": "week",
+    "turkish": "hafta"
+  },
+  {
+    "english": "weekend",
+    "turkish": "hafta sonu"
+  },
+  {
+    "english": "welcome",
+    "turkish": "hoş geldiniz, karşılamak, hoş karşılanan"
+  },
+  {
+    "english": "well",
+    "turkish": "iyi, sağlıklı, peki"
+  },
+  {
+    "english": "west",
+    "turkish": "batı, batıdaki, batıya doğru"
+  },
+  {
+    "english": "what",
+    "turkish": "ne, hangi"
+  },
+  {
+    "english": "when",
+    "turkish": "ne zaman, -dığı zaman, -dığında"
+  },
+  {
+    "english": "where",
+    "turkish": "nerede, -dığı yer"
+  },
+  {
+    "english": "which",
+    "turkish": "hangi, hangisi"
+  },
+  {
+    "english": "white",
+    "turkish": "beyaz, ak, solgun"
+  },
+  {
+    "english": "who",
+    "turkish": "kim, kimi, kime"
+  },
+  {
+    "english": "why",
+    "turkish": "neden, niçin, niye"
+  },
+  {
+    "english": "wife",
+    "turkish": "eş, hanım, karı"
+  },
+  {
+    "english": "will",
+    "turkish": "-ecek, -acak"
+  },
+  {
+    "english": "win",
+    "turkish": "kazanmak, galip gelmek, elde etmek"
+  },
+  {
+    "english": "window",
+    "turkish": "pencere, cam, vitrin"
+  },
+  {
+    "english": "wine",
+    "turkish": "şarap, şarap rengi"
+  },
+  {
+    "english": "winter",
+    "turkish": "kış"
+  },
+  {
+    "english": "with",
+    "turkish": "ile, birlikte, beraber"
+  },
+  {
+    "english": "without",
+    "turkish": "-sız,-siz, olmadan, dışında"
+  },
+  {
+    "english": "woman",
+    "turkish": "kadın"
+  },
+  {
+    "english": "wonderful",
+    "turkish": "harika, müthiş, şahane"
+  },
+  {
+    "english": "word",
+    "turkish": "kelime, sözcük, söz"
+  },
+  {
+    "english": "work",
+    "turkish": "çalışmak, iş, çalışma"
+  },
+  {
+    "english": "worker",
+    "turkish": "işçi, amele, emekçi"
+  },
+  {
+    "english": "world",
+    "turkish": "dünya, alem, yeryüzü"
+  },
+  {
+    "english": "would",
+    "turkish": "-cekti, -erdi"
+  },
+  {
+    "english": "write",
+    "turkish": "yazmak"
+  },
+  {
+    "english": "writer",
+    "turkish": "yazar"
+  },
+  {
+    "english": "writing",
+    "turkish": "yazı, yazma"
+  },
+  {
+    "english": "wrong",
+    "turkish": "yanlış, hatalı, ters, uygunsuz"
+  },
+  {
+    "english": "yeah",
+    "turkish": "evet!"
+  },
+  {
+    "english": "year",
+    "turkish": "sene, yıl, yaş"
+  },
+  {
+    "english": "yellow",
+    "turkish": "sarı, sararmış, sansasyon yaratan"
+  },
+  {
+    "english": "yes",
+    "turkish": "evet!"
+  },
+  {
+    "english": "yesterday",
+    "turkish": "dün"
+  },
+  {
+    "english": "you",
+    "turkish": "sen, siz"
+  },
+  {
+    "english": "young",
+    "turkish": "genç, küçük, acemi"
+  },
+  {
+    "english": "your",
+    "turkish": "senin, sizin"
+  },
+  {
+    "english": "yourself",
+    "turkish": "kendin, kendiniz"
+  },
+  {
+    "english": "ability",
+    "turkish": "yetenek, beceri, yeterlik"
+  },
+  {
+    "english": "able",
+    "turkish": "yetenekli, hünerli, beceri gerektiren"
+  },
+  {
+    "english": "abroad",
+    "turkish": "yurtdışı, yurt dışına, gurbette"
+  },
+  {
+    "english": "accept",
+    "turkish": "kabul etmek, onaylamak, almak"
+  },
+  {
+    "english": "accident",
+    "turkish": "kaza, tesadüf, beklenmedik olay"
+  },
+  {
+    "english": "according to",
+    "turkish": "-e göre, buna göre"
+  },
+  {
+    "english": "achieve",
+    "turkish": "başarmak, elde etmek"
+  },
+  {
+    "english": "act",
+    "turkish": "hareket etmek, davranmak, rol yapmak"
+  },
+  {
+    "english": "active",
+    "turkish": "aktif, hareketli"
+  },
+  {
+    "english": "actually",
+    "turkish": "aslında, gerçekten"
+  },
+  {
+    "english": "adult",
+    "turkish": "yetişkin, reşit, ergin"
+  },
+  {
+    "english": "advantage",
+    "turkish": "avantaj, üstünlük, çıkar, menfaat"
+  },
+  {
+    "english": "adventure",
+    "turkish": "macera, serüven, tehlikeli iş"
+  },
+  {
+    "english": "advertise",
+    "turkish": "reklam yapmak, ilan vermek, duyurmak"
+  },
+  {
+    "english": "advertisement",
+    "turkish": "reklam, ilan, duyuru"
+  },
+  {
+    "english": "advertising",
+    "turkish": "reklamcılık, ilan, duyurma"
+  },
+  {
+    "english": "affect",
+    "turkish": "etkilemek, etki etmek"
+  },
+  {
+    "english": "after",
+    "turkish": "sonra, sonrasında, ardından"
+  },
+  {
+    "english": "against",
+    "turkish": "aykırı, aleyhinde, karşı"
+  },
+  {
+    "english": "ah",
+    "turkish": "ah!"
+  },
+  {
+    "english": "airline",
+    "turkish": "havayolu"
+  },
+  {
+    "english": "alive",
+    "turkish": "canlı, hayatta, hayat dolu"
+  },
+  {
+    "english": "all",
+    "turkish": "hepsi, tümü, hep"
+  },
+  {
+    "english": "all right",
+    "turkish": "elbette, peki, pekala"
+  },
+  {
+    "english": "allow",
+    "turkish": "izin vermek, imkan vermek, koyvermek"
+  },
+  {
+    "english": "almost",
+    "turkish": "neredeyse, hemen hemen, adeta"
+  },
+  {
+    "english": "alone",
+    "turkish": "yalnız, tek başına, bir başına"
+  },
+  {
+    "english": "along",
+    "turkish": "boyunca, süresince; birlikte"
+  },
+  {
+    "english": "already",
+    "turkish": "zaten, çoktan, önceden, bile"
+  },
+  {
+    "english": "alternative",
+    "turkish": "alternatif, seçenek"
+  },
+  {
+    "english": "although",
+    "turkish": "olmasına rağmen, -e rağmen"
+  },
+  {
+    "english": "among",
+    "turkish": "arasında, içinde, arasına"
+  },
+  {
+    "english": "amount",
+    "turkish": "miktar, tutar, değer, toplam"
+  },
+  {
+    "english": "ancient",
+    "turkish": "antik, eski, eskiden kalma"
+  },
+  {
+    "english": "ankle",
+    "turkish": "ayak bileği, ayak bileği kemiği"
+  },
+  {
+    "english": "any",
+    "turkish": "hiç, herhangi bir"
+  },
+  {
+    "english": "any more",
+    "turkish": "artık, artık değil, bundan böyle"
+  },
+  {
+    "english": "anybody",
+    "turkish": "herkes, kimse"
+  },
+  {
+    "english": "anyway",
+    "turkish": "her neyse, zaten, nasıl olsa"
+  },
+  {
+    "english": "anywhere",
+    "turkish": "herhangi bir yer, hiçbir yer"
+  },
+  {
+    "english": "app",
+    "turkish": "uygulama"
+  },
+  {
+    "english": "appear",
+    "turkish": "görünmek, belirmek"
+  },
+  {
+    "english": "appearance",
+    "turkish": "görünüm, görünüş"
+  },
+  {
+    "english": "apply",
+    "turkish": "başvurmak, uygulamak"
+  },
+  {
+    "english": "architect",
+    "turkish": "mimar, yaratıcı"
+  },
+  {
+    "english": "architecture",
+    "turkish": "mimari, mimarlık"
+  },
+  {
+    "english": "argue",
+    "turkish": "tartışmak, iddia etmek"
+  },
+  {
+    "english": "argument",
+    "turkish": "tartışma, argüman, iddia"
+  },
+  {
+    "english": "army",
+    "turkish": "ordu, topluluk, kalabak"
+  },
+  {
+    "english": "arrange",
+    "turkish": "düzenlemek, ayarlamak"
+  },
+  {
+    "english": "arrangement",
+    "turkish": "düzenleme, ayarlama"
+  },
+  {
+    "english": "as",
+    "turkish": "olarak, gibi, -dıkça, -ken"
+  },
+  {
+    "english": "asleep",
+    "turkish": "uykuda, uyumuş, uyuya(kalmak)"
+  },
+  {
+    "english": "assistant",
+    "turkish": "asistan, yardımcı"
+  },
+  {
+    "english": "athlete",
+    "turkish": "sporcu, atlet"
+  },
+  {
+    "english": "attack",
+    "turkish": "saldırı, atak, saldırmak, hücum etmek"
+  },
+  {
+    "english": "attend",
+    "turkish": "katılmak, devam etmek, hizmet etmek"
+  },
+  {
+    "english": "attention",
+    "turkish": "ilgi, özen, dikkat!"
+  },
+  {
+    "english": "attractive",
+    "turkish": "çekici, ilginç, alımlı"
+  },
+  {
+    "english": "audience",
+    "turkish": "izleyici kitlesi, dinleyici kitlesi, seyirci"
+  },
+  {
+    "english": "author",
+    "turkish": "yazar, yaratıcı"
+  },
+  {
+    "english": "available",
+    "turkish": "müsait, ulaşılabiliir"
+  },
+  {
+    "english": "average",
+    "turkish": "ortalama, sıradan"
+  },
+  {
+    "english": "avoid",
+    "turkish": "kaçınmak, sakınmak, sakınmak"
+  },
+  {
+    "english": "award",
+    "turkish": "ödül, mükâfat"
+  },
+  {
+    "english": "awful",
+    "turkish": "korkunç, berbat, çok kötü"
+  },
+  {
+    "english": "back",
+    "turkish": "geri, arka, sırt"
+  },
+  {
+    "english": "background",
+    "turkish": "arka plan, geçmiş"
+  },
+  {
+    "english": "badly",
+    "turkish": "kötü bir şekilde, çok"
+  },
+  {
+    "english": "bar",
+    "turkish": "bar, çubuk, engel"
+  },
+  {
+    "english": "baseball",
+    "turkish": "beyzbol, beyzbol topu"
+  },
+  {
+    "english": "based",
+    "turkish": "dayalı, dayanan, kurulu"
+  },
+  {
+    "english": "basketball",
+    "turkish": "basketbol, basket topu"
+  },
+  {
+    "english": "bean",
+    "turkish": "fasulye, tane"
+  },
+  {
+    "english": "bear",
+    "turkish": "ayı"
+  },
+  {
+    "english": "beat",
+    "turkish": "vurmak, yenmek, dövmek"
+  },
+  {
+    "english": "beef",
+    "turkish": "biftek, sığır eti"
+  },
+  {
+    "english": "before",
+    "turkish": "önce, önceki, öncesinde"
+  },
+  {
+    "english": "behave",
+    "turkish": "davranmak, terbiyeli olmak"
+  },
+  {
+    "english": "behaviour",
+    "turkish": "davranış"
+  },
+  {
+    "english": "belong",
+    "turkish": "ait olmak, üyesi olmak, uygun olmak"
+  },
+  {
+    "english": "belt",
+    "turkish": "kemer, kuşak, kayış"
+  },
+  {
+    "english": "benefit",
+    "turkish": "yarar, fayda, avantaj, çıkar"
+  },
+  {
+    "english": "best",
+    "turkish": "en iyi, en çok, en"
+  },
+  {
+    "english": "better",
+    "turkish": "daha iyi, iyisimi"
+  },
+  {
+    "english": "between",
+    "turkish": "arasında, arasına, ortasında"
+  },
+  {
+    "english": "billion",
+    "turkish": "milyar"
+  },
+  {
+    "english": "bin",
+    "turkish": "çöp kutusu, çöp kovası"
+  },
+  {
+    "english": "biology",
+    "turkish": "biyoloji"
+  },
+  {
+    "english": "birth",
+    "turkish": "doğum, doğuş, yavrulama"
+  },
+  {
+    "english": "biscuit",
+    "turkish": "bisküvi, kurabiye"
+  },
+  {
+    "english": "bit",
+    "turkish": "biraz, parça, kısım"
+  },
+  {
+    "english": "blank",
+    "turkish": "boş, boşluk, anlamsız"
+  },
+  {
+    "english": "blood",
+    "turkish": "kan, kan bağı"
+  },
+  {
+    "english": "blow",
+    "turkish": "üflemek, esmek, patlamak"
+  },
+  {
+    "english": "board",
+    "turkish": "tahta, pano, kurul"
+  },
+  {
+    "english": "boil",
+    "turkish": "kaynamak, kaynatmak"
+  },
+  {
+    "english": "bone",
+    "turkish": "kemik, kılçık"
+  },
+  {
+    "english": "book",
+    "turkish": "ayırtmak, rezerve etmek"
+  },
+  {
+    "english": "borrow",
+    "turkish": "ödünç almak, borç almak"
+  },
+  {
+    "english": "boss",
+    "turkish": "patron, usta"
+  },
+  {
+    "english": "bottom",
+    "turkish": "taban, alttaki, alt"
+  },
+  {
+    "english": "bowl",
+    "turkish": "kase, çanak"
+  },
+  {
+    "english": "brain",
+    "turkish": "beyin, zeka"
+  },
+  {
+    "english": "bridge",
+    "turkish": "köprü, briç"
+  },
+  {
+    "english": "bright",
+    "turkish": "parlak, akıllı"
+  },
+  {
+    "english": "brilliant",
+    "turkish": "harika, zeki, parlak"
+  },
+  {
+    "english": "broken",
+    "turkish": "kırık, arızalı"
+  },
+  {
+    "english": "brush",
+    "turkish": "fırçalamak, fırça"
+  },
+  {
+    "english": "burn",
+    "turkish": "yanmak, yakmak"
+  },
+  {
+    "english": "businessman",
+    "turkish": "işadamı, iş insanı"
+  },
+  {
+    "english": "button",
+    "turkish": "düğme, tuş"
+  },
+  {
+    "english": "camp",
+    "turkish": "kamp, kamp yapmak"
+  },
+  {
+    "english": "camping",
+    "turkish": "kamp yapma, kampçılık"
+  },
+  {
+    "english": "can",
+    "turkish": "teneke kutu, konserve kutu"
+  },
+  {
+    "english": "care",
+    "turkish": "bakım, özen, önemsemek"
+  },
+  {
+    "english": "careful",
+    "turkish": "dikkatli, titiz"
+  },
+  {
+    "english": "carefully",
+    "turkish": "dikkatli bir şekilde, özenle"
+  },
+  {
+    "english": "carpet",
+    "turkish": "halı, örtü"
+  },
+  {
+    "english": "cartoon",
+    "turkish": "çizgi film, karikatür"
+  },
+  {
+    "english": "case",
+    "turkish": "dava, kılıf, kasa"
+  },
+  {
+    "english": "cash",
+    "turkish": "nakit para, peşin ödeme"
+  },
+  {
+    "english": "castle",
+    "turkish": "kale, şato"
+  },
+  {
+    "english": "catch",
+    "turkish": "yakalamak, tutuşmak"
+  },
+  {
+    "english": "cause",
+    "turkish": "sebep, sebep olmak, yol açmak"
+  },
+  {
+    "english": "celebrate",
+    "turkish": "kutlamak, anmak"
+  },
+  {
+    "english": "celebrity",
+    "turkish": "ünlü kişi, tanınan"
+  },
+  {
+    "english": "certain",
+    "turkish": "kesin, bazı"
+  },
+  {
+    "english": "certainly",
+    "turkish": "kesinlikle, muhakkak"
+  },
+  {
+    "english": "chance",
+    "turkish": "şans, ihtimal"
+  },
+  {
+    "english": "character",
+    "turkish": "karakter, harf"
+  },
+  {
+    "english": "charity",
+    "turkish": "hayır kurumu, bağış, hayır işi"
+  },
+  {
+    "english": "chat",
+    "turkish": "sohbet, konuşma, sohbet etmek"
+  },
+  {
+    "english": "check",
+    "turkish": "çek, kontrol, muayene"
+  },
+  {
+    "english": "chef",
+    "turkish": "aşçı, şef"
+  },
+  {
+    "english": "chemistry",
+    "turkish": "kimya, madde yapısı"
+  },
+  {
+    "english": "chip",
+    "turkish": "çatlak, patates kızartması, çip, fiş"
+  },
+  {
+    "english": "choice",
+    "turkish": "seçenek, çare"
+  },
+  {
+    "english": "church",
+    "turkish": "kilise, mezhep"
+  },
+  {
+    "english": "cigarette",
+    "turkish": "sigara, mazot"
+  },
+  {
+    "english": "circle",
+    "turkish": "halka, daire içine almak"
+  },
+  {
+    "english": "classical",
+    "turkish": "klasik, tipik, standart"
+  },
+  {
+    "english": "clear",
+    "turkish": "temiz, belirgin"
+  },
+  {
+    "english": "clearly",
+    "turkish": "açık bir biçimde, şüphesiz"
+  },
+  {
+    "english": "clever",
+    "turkish": "zeki, akıllı"
+  },
+  {
+    "english": "climate",
+    "turkish": "iklim, hava, çevre"
+  },
+  {
+    "english": "close",
+    "turkish": "yakın, kapalı, sıkı"
+  },
+  {
+    "english": "closed",
+    "turkish": "kapalı"
+  },
+  {
+    "english": "clothing",
+    "turkish": "giysi, giyecek"
+  },
+  {
+    "english": "cloud",
+    "turkish": "bulut, küme"
+  },
+  {
+    "english": "coach",
+    "turkish": "antrenör, otobüs"
+  },
+  {
+    "english": "coast",
+    "turkish": "kıyı, sahil"
+  },
+  {
+    "english": "code",
+    "turkish": "şifre, kanun"
+  },
+  {
+    "english": "colleague",
+    "turkish": "meslektaş, iş arkadaşı"
+  },
+  {
+    "english": "collect",
+    "turkish": "toplamak, biriktirmek"
+  },
+  {
+    "english": "column",
+    "turkish": "sütun, köşe yazısı"
+  },
+  {
+    "english": "comedy",
+    "turkish": "komedi, güldürü"
+  },
+  {
+    "english": "comfortable",
+    "turkish": "rahat, rahatlatıcı, müreffeh"
+  },
+  {
+    "english": "comment",
+    "turkish": "yorum, açıklama"
+  },
+  {
+    "english": "communicate",
+    "turkish": "iletişim kurmak, bulaştırmak (hastalığı)"
+  },
+  {
+    "english": "community",
+    "turkish": "topluluk, camia, cemaat, toplum"
+  },
+  {
+    "english": "compete",
+    "turkish": "yarışmak, rekabet etmek"
+  },
+  {
+    "english": "competition",
+    "turkish": "yarışma, rekabet"
+  },
+  {
+    "english": "complain",
+    "turkish": "şikayet etmek, yakınmak"
+  },
+  {
+    "english": "completely",
+    "turkish": "tamamen, tümüyle"
+  },
+  {
+    "english": "condition",
+    "turkish": "durum, hal, koşul"
+  },
+  {
+    "english": "conference",
+    "turkish": "konferans, toplantı"
+  },
+  {
+    "english": "connect",
+    "turkish": "bağlanmak, bağ kurmak"
+  },
+  {
+    "english": "connected",
+    "turkish": "bağlı, ilgili"
+  },
+  {
+    "english": "consider",
+    "turkish": "dikkate almak, durumu değerlendirmek"
+  },
+  {
+    "english": "contain",
+    "turkish": "içermek, kapsamak"
+  },
+  {
+    "english": "context",
+    "turkish": "bağlam, içerik"
+  },
+  {
+    "english": "continent",
+    "turkish": "kıta, anakara"
+  },
+  {
+    "english": "continue",
+    "turkish": "devam etmek, sürdürmek"
+  },
+  {
+    "english": "control",
+    "turkish": "kontrol etmek, kontrol, denetim"
+  },
+  {
+    "english": "cook",
+    "turkish": "yemek pişirmek, aşçı"
+  },
+  {
+    "english": "cooker",
+    "turkish": "ocak, tencere"
+  },
+  {
+    "english": "copy",
+    "turkish": "nüsha, kopyalamak"
+  },
+  {
+    "english": "corner",
+    "turkish": "köşe, ücra yer"
+  },
+  {
+    "english": "correctly",
+    "turkish": "doğru bir şekilde"
+  },
+  {
+    "english": "count",
+    "turkish": "saymak, güvenmek"
+  },
+  {
+    "english": "couple",
+    "turkish": "çift, ikili"
+  },
+  {
+    "english": "cover",
+    "turkish": "kaplamak, örtmek"
+  },
+  {
+    "english": "crazy",
+    "turkish": "çılgın, deli"
+  },
+  {
+    "english": "creative",
+    "turkish": "yaratıcı, kreatif"
+  },
+  {
+    "english": "credit",
+    "turkish": "kredi, güven, saygınlık"
+  },
+  {
+    "english": "crime",
+    "turkish": "suç, cinayet, kabahat"
+  },
+  {
+    "english": "criminal",
+    "turkish": "suçlu, sabıkalı"
+  },
+  {
+    "english": "cross",
+    "turkish": "karşıya geçmek, haç"
+  },
+  {
+    "english": "crowd",
+    "turkish": "kalabalık, topluluk, sürü"
+  },
+  {
+    "english": "crowded",
+    "turkish": "kalabalık (yer)"
+  },
+  {
+    "english": "cry",
+    "turkish": "ağlamak, bağırmak"
+  },
+  {
+    "english": "cupboard",
+    "turkish": "dolap, mutfak dolabı"
+  },
+  {
+    "english": "curly",
+    "turkish": "kıvırcık, kıvırcık saçlı kimse, bukleli"
+  },
+  {
+    "english": "cycle",
+    "turkish": "döngü, dolaşım, devir yapmak"
+  },
+  {
+    "english": "daily",
+    "turkish": "günlük, gündelik"
+  },
+  {
+    "english": "danger",
+    "turkish": "tehlike, risk"
+  },
+  {
+    "english": "dark",
+    "turkish": "karanlık, koyu"
+  },
+  {
+    "english": "data",
+    "turkish": "veriler"
+  },
+  {
+    "english": "dead",
+    "turkish": "ölü, cansız, bitik"
+  },
+  {
+    "english": "deal",
+    "turkish": "başa çıkmak, iş yapmak, ile ilgili olmak"
+  },
+  {
+    "english": "dear",
+    "turkish": "sevgili, canım, değerli"
+  },
+  {
+    "english": "death",
+    "turkish": "ölüm, vefat"
+  },
+  {
+    "english": "decision",
+    "turkish": "karar, hüküm"
+  },
+  {
+    "english": "deep",
+    "turkish": "derin, şiddetli"
+  },
+  {
+    "english": "definitely",
+    "turkish": "kesinlikle, mutlaka"
+  },
+  {
+    "english": "degree",
+    "turkish": "derece, diploma"
+  },
+  {
+    "english": "dentist",
+    "turkish": "diş hekimi"
+  },
+  {
+    "english": "department",
+    "turkish": "daire, bölüm"
+  },
+  {
+    "english": "depend",
+    "turkish": "bağlı olmak, güvenmek"
+  },
+  {
+    "english": "desert",
+    "turkish": "çöl, ıssız yer"
+  },
+  {
+    "english": "designer",
+    "turkish": "tasarımcı, stilist, dekoratör"
+  },
+  {
+    "english": "destroy",
+    "turkish": "tahrip etmek, imha etmek"
+  },
+  {
+    "english": "detective",
+    "turkish": "dedektif, hafiye, polisiye"
+  },
+  {
+    "english": "develop",
+    "turkish": "geliştirmek, gelişmek"
+  },
+  {
+    "english": "device",
+    "turkish": "cihaz, alet"
+  },
+  {
+    "english": "diary",
+    "turkish": "günce, anı defteri"
+  },
+  {
+    "english": "differently",
+    "turkish": "farklı biçimde"
+  },
+  {
+    "english": "digital",
+    "turkish": "dijital, sayısal"
+  },
+  {
+    "english": "direct",
+    "turkish": "doğrudan, direkt"
+  },
+  {
+    "english": "direction",
+    "turkish": "istikamet, gidişat, yön"
+  },
+  {
+    "english": "director",
+    "turkish": "yönetici, müdür, yönetmen"
+  },
+  {
+    "english": "disagree",
+    "turkish": "aynı fikirde olmamak, katılmamak"
+  },
+  {
+    "english": "disappear",
+    "turkish": "gözden kaybolmak, ortadan kaybolmak, yok olmak"
+  },
+  {
+    "english": "disaster",
+    "turkish": "felaket, facia"
+  },
+  {
+    "english": "discover",
+    "turkish": "keşfetmek, bulmak"
+  },
+  {
+    "english": "discovery",
+    "turkish": "keşif, buluş, bulgu"
+  },
+  {
+    "english": "discussion",
+    "turkish": "tartışma, görüşme, müzakere"
+  },
+  {
+    "english": "disease",
+    "turkish": "hastalık, rahatsızlık"
+  },
+  {
+    "english": "distance",
+    "turkish": "mesafe, menzil, uzaklık"
+  },
+  {
+    "english": "divorced",
+    "turkish": "boşanmış, ayrılmış"
+  },
+  {
+    "english": "document",
+    "turkish": "dosya, doküman"
+  },
+  {
+    "english": "double",
+    "turkish": "ikiye katlamak, çifte"
+  },
+  {
+    "english": "download",
+    "turkish": "indirmek, yüklemek"
+  },
+  {
+    "english": "downstairs",
+    "turkish": "aşağı kat, aşağı"
+  },
+  {
+    "english": "drama",
+    "turkish": "drama, tiyatro oyunu"
+  },
+  {
+    "english": "drawing",
+    "turkish": "çizim, çizme"
+  },
+  {
+    "english": "dream",
+    "turkish": "düş, rüya, hayal etmek, rüya görmek"
+  },
+  {
+    "english": "drive",
+    "turkish": "dürtü, azim, sürüş, tutku"
+  },
+  {
+    "english": "driving",
+    "turkish": "sürme, sürüş"
+  },
+  {
+    "english": "drop",
+    "turkish": "düşmek, düşürmek, damla"
+  },
+  {
+    "english": "drug",
+    "turkish": "ilaç, uyuşturucu madde"
+  },
+  {
+    "english": "dry",
+    "turkish": "kuru, kurulamak"
+  },
+  {
+    "english": "earn",
+    "turkish": "kazanmak, para kazanmak, hak etmek"
+  },
+  {
+    "english": "earth",
+    "turkish": "yeryüzü, dünya, toprak"
+  },
+  {
+    "english": "easily",
+    "turkish": "kolaylıkla, kolayca"
+  },
+  {
+    "english": "education",
+    "turkish": "eğitim, öğretim, öğrenim"
+  },
+  {
+    "english": "effect",
+    "turkish": "etki, sonuç"
+  },
+  {
+    "english": "either",
+    "turkish": "ya şu ya bu, de / da (olumsuz)"
+  },
+  {
+    "english": "electric",
+    "turkish": "elektrikli, elektrik"
+  },
+  {
+    "english": "electrical",
+    "turkish": "elektrik, elektriksel"
+  },
+  {
+    "english": "electricity",
+    "turkish": "elektrik, elektriksel"
+  },
+  {
+    "english": "electronic",
+    "turkish": "elektronik"
+  },
+  {
+    "english": "employ",
+    "turkish": "işe almak, istihdam sağlamak, uygulamak"
+  },
+  {
+    "english": "employee",
+    "turkish": "işçi, çalışan"
+  },
+  {
+    "english": "employer",
+    "turkish": "işveren, patron"
+  },
+  {
+    "english": "empty",
+    "turkish": "boş, boşaltmak"
+  },
+  {
+    "english": "ending",
+    "turkish": "son, bitiş"
+  },
+  {
+    "english": "energy",
+    "turkish": "enerji, güç"
+  },
+  {
+    "english": "engine",
+    "turkish": "motor, makine"
+  },
+  {
+    "english": "engineer",
+    "turkish": "mühendis, makinist"
+  },
+  {
+    "english": "enormous",
+    "turkish": "kocaman, muazzam, devasa"
+  },
+  {
+    "english": "enter",
+    "turkish": "giriş yapmak, girmek"
+  },
+  {
+    "english": "environment",
+    "turkish": "çevre, etraf"
+  },
+  {
+    "english": "equipment",
+    "turkish": "ekipman, teçhizat, donanım"
+  },
+  {
+    "english": "error",
+    "turkish": "hata, kusur"
+  },
+  {
+    "english": "especially",
+    "turkish": "özellikle, hele"
+  },
+  {
+    "english": "essay",
+    "turkish": "makale, deneme, girişim"
+  },
+  {
+    "english": "everyday",
+    "turkish": "günlük, gündelik"
+  },
+  {
+    "english": "everywhere",
+    "turkish": "her yer, her yerde"
+  },
+  {
+    "english": "evidence",
+    "turkish": "kanıt, delil, ifade"
+  },
+  {
+    "english": "exact",
+    "turkish": "kesin, tamı tamına, tam olarak"
+  },
+  {
+    "english": "exactly",
+    "turkish": "tamamen, aynen, kesinlikle"
+  },
+  {
+    "english": "excellent",
+    "turkish": "mükemmel, kusursuz"
+  },
+  {
+    "english": "except",
+    "turkish": "haricinde, dışında"
+  },
+  {
+    "english": "exist",
+    "turkish": "var olmak, bulunmak"
+  },
+  {
+    "english": "expect",
+    "turkish": "ummak, beklemek"
+  },
+  {
+    "english": "experience",
+    "turkish": "deneyim, tecrübe"
+  },
+  {
+    "english": "experiment",
+    "turkish": "deney, deneme"
+  },
+  {
+    "english": "expert",
+    "turkish": "uzman, eksper, bilirkişi, becerikli"
+  },
+  {
+    "english": "explanation",
+    "turkish": "açıklama, izah"
+  },
+  {
+    "english": "express",
+    "turkish": "ifade etmek, açıklamak"
+  },
+  {
+    "english": "expression",
+    "turkish": "ifade, anlatım"
+  },
+  {
+    "english": "extreme",
+    "turkish": "aşırı, uç"
+  },
+  {
+    "english": "extremely",
+    "turkish": "son derece, çok"
+  },
+  {
+    "english": "factor",
+    "turkish": "etken, unsur, çarpan"
+  },
+  {
+    "english": "factory",
+    "turkish": "fabrika, atölye, imalathane"
+  },
+  {
+    "english": "fail",
+    "turkish": "başarısız olmak, sınavda kalmak"
+  },
+  {
+    "english": "fair",
+    "turkish": "adil, açık tenli, dürüst"
+  },
+  {
+    "english": "fall",
+    "turkish": "sonbahar, güz"
+  },
+  {
+    "english": "fan",
+    "turkish": "hayran, vantilatör, yelpaze"
+  },
+  {
+    "english": "farm",
+    "turkish": "çiftlik, çiftçilik yapmak, ekmek"
+  },
+  {
+    "english": "farming",
+    "turkish": "çiftçilik, yetiştiricilik"
+  },
+  {
+    "english": "fashion",
+    "turkish": "moda, tarz"
+  },
+  {
+    "english": "fat",
+    "turkish": "yağ, en iyi üretim, en iyi kısım"
+  },
+  {
+    "english": "fear",
+    "turkish": "korku, endişe"
+  },
+  {
+    "english": "feature",
+    "turkish": "özellik, unsur"
+  },
+  {
+    "english": "feed",
+    "turkish": "beslemek, yem, besin"
+  },
+  {
+    "english": "female",
+    "turkish": "kadın, dişi"
+  },
+  {
+    "english": "fiction",
+    "turkish": "kurgu, kurmaca"
+  },
+  {
+    "english": "field",
+    "turkish": "alan, tarla"
+  },
+  {
+    "english": "fight",
+    "turkish": "kavga etmek, mücadele, dövüş"
+  },
+  {
+    "english": "figure",
+    "turkish": "rakam, şekil, figür"
+  },
+  {
+    "english": "film",
+    "turkish": "film yapmak, sahne çekmek"
+  },
+  {
+    "english": "final",
+    "turkish": "sonuncu, son"
+  },
+  {
+    "english": "finally",
+    "turkish": "sonunda, nihayet"
+  },
+  {
+    "english": "finger",
+    "turkish": "parmak, muhbir"
+  },
+  {
+    "english": "finish",
+    "turkish": "bitirmek, bitiş"
+  },
+  {
+    "english": "first",
+    "turkish": "ilk, birinci"
+  },
+  {
+    "english": "firstly",
+    "turkish": "ilk olarak, ilk önce"
+  },
+  {
+    "english": "fish",
+    "turkish": "balık tutmak, balığa çıkmak"
+  },
+  {
+    "english": "fishing",
+    "turkish": "balıkçılık, balık tutma"
+  },
+  {
+    "english": "fit",
+    "turkish": "uymak, uygun, denemek"
+  },
+  {
+    "english": "fix",
+    "turkish": "tamir etmek, düzeltmek"
+  },
+  {
+    "english": "flat",
+    "turkish": "düz, sade, yassı"
+  },
+  {
+    "english": "flu",
+    "turkish": "grip, bulanık"
+  },
+  {
+    "english": "fly",
+    "turkish": "uçuş, sinek"
+  },
+  {
+    "english": "flying",
+    "turkish": "uçma, uçuş, uçan"
+  },
+  {
+    "english": "focus",
+    "turkish": "odaklanmak, odak noktası"
+  },
+  {
+    "english": "following",
+    "turkish": "ardından gelen, müteakip, sonraki"
+  },
+  {
+    "english": "foreign",
+    "turkish": "yabancı, yurt dışı"
+  },
+  {
+    "english": "forest",
+    "turkish": "orman"
+  },
+  {
+    "english": "fork",
+    "turkish": "çatal, yol ayrımı"
+  },
+  {
+    "english": "formal",
+    "turkish": "resmi, balo"
+  },
+  {
+    "english": "fortunately",
+    "turkish": "neyse ki, çok şükür"
+  },
+  {
+    "english": "forward",
+    "turkish": "ileriye doğru, ileriye"
+  },
+  {
+    "english": "free",
+    "turkish": "özgür, serbestçe, bedava"
+  },
+  {
+    "english": "fresh",
+    "turkish": "taze, yeni"
+  },
+  {
+    "english": "fridge",
+    "turkish": "buzdolabı, dolap"
+  },
+  {
+    "english": "frog",
+    "turkish": "kurbağa, kopça"
+  },
+  {
+    "english": "fun",
+    "turkish": "zevkli, eğlenceli"
+  },
+  {
+    "english": "furniture",
+    "turkish": "mobilya, eşya"
+  },
+  {
+    "english": "further",
+    "turkish": "uzaktaki, daha fazla, başka bir"
+  },
+  {
+    "english": "future",
+    "turkish": "gelecek, ileriki"
+  },
+  {
+    "english": "gallery",
+    "turkish": "galeri, salon"
+  },
+  {
+    "english": "gap",
+    "turkish": "boşluk, açıklık, ara"
+  },
+  {
+    "english": "gas",
+    "turkish": "benzin, gaz"
+  },
+  {
+    "english": "gate",
+    "turkish": "kapı, geçit"
+  },
+  {
+    "english": "general",
+    "turkish": "genel, tahmini"
+  },
+  {
+    "english": "gift",
+    "turkish": "hediye, yetenek"
+  },
+  {
+    "english": "goal",
+    "turkish": "hedef, amaç"
+  },
+  {
+    "english": "god",
+    "turkish": "tanrı, ilah"
+  },
+  {
+    "english": "gold",
+    "turkish": "altın, yaldız"
+  },
+  {
+    "english": "golf",
+    "turkish": "golf, kan kırmızısı"
+  },
+  {
+    "english": "good",
+    "turkish": "iyilik, menfaat"
+  },
+  {
+    "english": "government",
+    "turkish": "devlet, hükümet"
+  },
+  {
+    "english": "grass",
+    "turkish": "çim, çimen"
+  },
+  {
+    "english": "greet",
+    "turkish": "selamlaşmak, karşılamak"
+  },
+  {
+    "english": "ground",
+    "turkish": "yer, zemin"
+  },
+  {
+    "english": "guest",
+    "turkish": "misafir, konuk"
+  },
+  {
+    "english": "guide",
+    "turkish": "rehber, kılavuz, rehberlik etmek"
+  },
+  {
+    "english": "gun",
+    "turkish": "silah, tabanca"
+  },
+  {
+    "english": "guy",
+    "turkish": "adam, kişi"
+  },
+  {
+    "english": "habit",
+    "turkish": "alışkanlık, huy"
+  },
+  {
+    "english": "half",
+    "turkish": "kısmen, yarısı, buçuk"
+  },
+  {
+    "english": "hall",
+    "turkish": "salon, hol"
+  },
+  {
+    "english": "happily",
+    "turkish": "mutlu bir şekilde"
+  },
+  {
+    "english": "headache",
+    "turkish": "baş ağrısı, baş belası, dert"
+  },
+  {
+    "english": "heart",
+    "turkish": "kalp, yürek, gönül"
+  },
+  {
+    "english": "heat",
+    "turkish": "sıcaklık, ısıtmak"
+  },
+  {
+    "english": "heavy",
+    "turkish": "ağır, çok"
+  },
+  {
+    "english": "height",
+    "turkish": "yükseklik, boy"
+  },
+  {
+    "english": "helpful",
+    "turkish": "yardımsever, hayırsever"
+  },
+  {
+    "english": "hero",
+    "turkish": "kahraman, er, cengaver"
+  },
+  {
+    "english": "hers",
+    "turkish": "onunki"
+  },
+  {
+    "english": "herself",
+    "turkish": "kendisi"
+  },
+  {
+    "english": "hide",
+    "turkish": "saklamak, saklanmak, gizlemek, gizlenmek"
+  },
+  {
+    "english": "high",
+    "turkish": "yüksek, yükseğe"
+  },
+  {
+    "english": "hill",
+    "turkish": "tepe, bayır"
+  },
+  {
+    "english": "himself",
+    "turkish": "kendisi"
+  },
+  {
+    "english": "his",
+    "turkish": "onunki, onun"
+  },
+  {
+    "english": "hit",
+    "turkish": "vurmak, darbe, vuruş"
+  },
+  {
+    "english": "hockey",
+    "turkish": "hokey, dışkı"
+  },
+  {
+    "english": "hold",
+    "turkish": "tutmak, yapmak, sahip olmak"
+  },
+  {
+    "english": "hole",
+    "turkish": "çukur, delik"
+  },
+  {
+    "english": "home",
+    "turkish": "ev sahibi, yerinde"
+  },
+  {
+    "english": "hope",
+    "turkish": "umut, ümit"
+  },
+  {
+    "english": "huge",
+    "turkish": "çok büyük, kocaman"
+  },
+  {
+    "english": "human",
+    "turkish": "insan, insani"
+  },
+  {
+    "english": "hurt",
+    "turkish": "incitmek, acımak"
+  },
+  {
+    "english": "ideal",
+    "turkish": "ideal, üstün"
+  },
+  {
+    "english": "identify",
+    "turkish": "teşhis etmek, belirlemek"
+  },
+  {
+    "english": "ill",
+    "turkish": "hasta, rahatsız"
+  },
+  {
+    "english": "illness",
+    "turkish": "hastalık, rahatsızlık"
+  },
+  {
+    "english": "image",
+    "turkish": "görsel, imaj, imge"
+  },
+  {
+    "english": "immediately",
+    "turkish": "çabucak, hemen"
+  },
+  {
+    "english": "impossible",
+    "turkish": "imkansız, olasılıksız, mümkün olmayan"
+  },
+  {
+    "english": "included",
+    "turkish": "dahil olan, dahil, içeren"
+  },
+  {
+    "english": "including",
+    "turkish": "dahil, kapsayan"
+  },
+  {
+    "english": "increase",
+    "turkish": "artmak, artış"
+  },
+  {
+    "english": "incredible",
+    "turkish": "inanılmaz, şaşırtıcı"
+  },
+  {
+    "english": "independent",
+    "turkish": "bağımsız, özgür"
+  },
+  {
+    "english": "individual",
+    "turkish": "birey, bireysel"
+  },
+  {
+    "english": "industry",
+    "turkish": "endüstri, sanayi"
+  },
+  {
+    "english": "informal",
+    "turkish": "resmi olmayan, gayriresmi"
+  },
+  {
+    "english": "injury",
+    "turkish": "yara, zarar, yaralanma"
+  },
+  {
+    "english": "insect",
+    "turkish": "böcek, haşere"
+  },
+  {
+    "english": "inside",
+    "turkish": "içeri, içeride"
+  },
+  {
+    "english": "instead",
+    "turkish": "yerine, aksine"
+  },
+  {
+    "english": "instruction",
+    "turkish": "talimat, yönerge"
+  },
+  {
+    "english": "instructor",
+    "turkish": "eğitmen, öğretmen"
+  },
+  {
+    "english": "instrument",
+    "turkish": "enstrüman, alet, çalgı"
+  },
+  {
+    "english": "intelligent",
+    "turkish": "zeki, dahi"
+  },
+  {
+    "english": "international",
+    "turkish": "uluslararası, milletlerarası"
+  },
+  {
+    "english": "introduction",
+    "turkish": "giriş, tanıtım"
+  },
+  {
+    "english": "invent",
+    "turkish": "icat etmek, uydurmak"
+  },
+  {
+    "english": "invention",
+    "turkish": "icat, buluş"
+  },
+  {
+    "english": "invitation",
+    "turkish": "davet, davetiye"
+  },
+  {
+    "english": "invite",
+    "turkish": "davet etmek, çağırmak, davetiye çıkarmak"
+  },
+  {
+    "english": "involve",
+    "turkish": "içermek, kapsamak, gerektirmek"
+  },
+  {
+    "english": "item",
+    "turkish": "madde, eşya, malzeme"
+  },
+  {
+    "english": "itself",
+    "turkish": "kendisi"
+  },
+  {
+    "english": "jam",
+    "turkish": "sıkışıklık, reçel"
+  },
+  {
+    "english": "jazz",
+    "turkish": "caz, palavra, ruh"
+  },
+  {
+    "english": "jewellery",
+    "turkish": "mücevher, takı"
+  },
+  {
+    "english": "joke",
+    "turkish": "şaka, şaka yapmak"
+  },
+  {
+    "english": "journalist",
+    "turkish": "gazeteci, gazeteci yazar"
+  },
+  {
+    "english": "jump",
+    "turkish": "zıplamak, zıplayış"
+  },
+  {
+    "english": "kid",
+    "turkish": "çocuk, velet"
+  },
+  {
+    "english": "kill",
+    "turkish": "öldürmek, katletmek"
+  },
+  {
+    "english": "king",
+    "turkish": "kral, şah"
+  },
+  {
+    "english": "knee",
+    "turkish": "diz, diz kısmı"
+  },
+  {
+    "english": "knife",
+    "turkish": "bıçak, çakı"
+  },
+  {
+    "english": "knock",
+    "turkish": "kapı çalmak, tıklamak"
+  },
+  {
+    "english": "knowledge",
+    "turkish": "bilgi, ilim"
+  },
+  {
+    "english": "lab",
+    "turkish": "laboratuvar"
+  },
+  {
+    "english": "lady",
+    "turkish": "bayan, hanımefendi"
+  },
+  {
+    "english": "lake",
+    "turkish": "göl, koyu kırmızı boya"
+  },
+  {
+    "english": "lamp",
+    "turkish": "lamba, ampul"
+  },
+  {
+    "english": "land",
+    "turkish": "karaya çıkmak, iniş yapmak"
+  },
+  {
+    "english": "laptop",
+    "turkish": "diz üstü bilgisayar, laptop"
+  },
+  {
+    "english": "last",
+    "turkish": "en son, sonuncu"
+  },
+  {
+    "english": "last",
+    "turkish": "sürmek, yetmek"
+  },
+  {
+    "english": "later",
+    "turkish": "sonraki, sonradan"
+  },
+  {
+    "english": "laughter",
+    "turkish": "kahkaha, gülme"
+  },
+  {
+    "english": "law",
+    "turkish": "yasa, kanun"
+  },
+  {
+    "english": "lawyer",
+    "turkish": "avukat, hukukçu"
+  },
+  {
+    "english": "lazy",
+    "turkish": "tembel, üşengeç"
+  },
+  {
+    "english": "lead",
+    "turkish": "öncülük etmek, yönlendirmek"
+  },
+  {
+    "english": "leader",
+    "turkish": "lider, öncü"
+  },
+  {
+    "english": "learning",
+    "turkish": "öğrenim, öğrenme"
+  },
+  {
+    "english": "least",
+    "turkish": "en az, en ufak, en küçük şey"
+  },
+  {
+    "english": "lecture",
+    "turkish": "ders, ders anlatmak"
+  },
+  {
+    "english": "lemon",
+    "turkish": "limon, limon rengi"
+  },
+  {
+    "english": "lend",
+    "turkish": "ödünç vermek, borç vermek"
+  },
+  {
+    "english": "less",
+    "turkish": "daha az, daha küçük şey, aşağı"
+  },
+  {
+    "english": "level",
+    "turkish": "seviye, kademe"
+  },
+  {
+    "english": "lifestyle",
+    "turkish": "yaşam biçimi, yaşam tarzı"
+  },
+  {
+    "english": "lift",
+    "turkish": "kaldırmak, asansör"
+  },
+  {
+    "english": "light",
+    "turkish": "hafif, yumuşak"
+  },
+  {
+    "english": "light",
+    "turkish": "ışın, ışık"
+  },
+  {
+    "english": "likely",
+    "turkish": "muhtemelen, büyük ihtimalle"
+  },
+  {
+    "english": "link",
+    "turkish": "bağlantı, bağlamak, bağlı olmak"
+  },
+  {
+    "english": "listener",
+    "turkish": "dinleyici, dinleyen"
+  },
+  {
+    "english": "little",
+    "turkish": "biraz, azıcık"
+  },
+  {
+    "english": "lock",
+    "turkish": "kilitlemek, kilit"
+  },
+  {
+    "english": "look",
+    "turkish": "görünüş, bakış"
+  },
+  {
+    "english": "lorry",
+    "turkish": "kamyon, alçak"
+  },
+  {
+    "english": "lost",
+    "turkish": "kayıp, eksik, kaybolan"
+  },
+  {
+    "english": "loud",
+    "turkish": "yüksek sesli, parlak, gürültülü"
+  },
+  {
+    "english": "loudly",
+    "turkish": "yüksek sesle, gürültüyle"
+  },
+  {
+    "english": "lovely",
+    "turkish": "güzel, şirin, hoş"
+  },
+  {
+    "english": "low",
+    "turkish": "düşük, ucuza"
+  },
+  {
+    "english": "luck",
+    "turkish": "şans, baht"
+  },
+  {
+    "english": "lucky",
+    "turkish": "uğurlu, şanslı"
+  },
+  {
+    "english": "mail",
+    "turkish": "posta, postalamak"
+  },
+  {
+    "english": "major",
+    "turkish": "ana, büyük, asıl, branş"
+  },
+  {
+    "english": "male",
+    "turkish": "erkek, bay"
+  },
+  {
+    "english": "manage",
+    "turkish": "yönetmek, işletmek"
+  },
+  {
+    "english": "manager",
+    "turkish": "menajer, yönetici"
+  },
+  {
+    "english": "manner",
+    "turkish": "durum, hal, davranış"
+  },
+  {
+    "english": "mark",
+    "turkish": "işaretlemek, işaret"
+  },
+  {
+    "english": "marry",
+    "turkish": "evlenmek, evlendirmek"
+  },
+  {
+    "english": "material",
+    "turkish": "madde, materyal"
+  },
+  {
+    "english": "mathematics",
+    "turkish": "matematik, matematiksel hesaplamalar"
+  },
+  {
+    "english": "maths",
+    "turkish": "matematik"
+  },
+  {
+    "english": "matter",
+    "turkish": "önemli olmak, madde, mesele"
+  },
+  {
+    "english": "may modal",
+    "turkish": "-e bilmek (ihtimal)"
+  },
+  {
+    "english": "media",
+    "turkish": "medya, basın"
+  },
+  {
+    "english": "medical",
+    "turkish": "medikal, tıbbi, tıp"
+  },
+  {
+    "english": "medicine",
+    "turkish": "ilaç, tıp"
+  },
+  {
+    "english": "memory",
+    "turkish": "hafıza, anı, bellek"
+  },
+  {
+    "english": "mention",
+    "turkish": "bahsetmek, değinmek, zikretmek"
+  },
+  {
+    "english": "metal",
+    "turkish": "metal, maden"
+  },
+  {
+    "english": "method",
+    "turkish": "yöntem, metod"
+  },
+  {
+    "english": "middle",
+    "turkish": "orta, ortalama"
+  },
+  {
+    "english": "might modal",
+    "turkish": "-e bilmek (ihtimal)"
+  },
+  {
+    "english": "mind",
+    "turkish": "zihin, kafa, önemsemek, fikir"
+  },
+  {
+    "english": "mine",
+    "turkish": "benimki"
+  },
+  {
+    "english": "mirror",
+    "turkish": "ayna, yansıtmak"
+  },
+  {
+    "english": "missing",
+    "turkish": "kayıp, eksik, kaybolan"
+  },
+  {
+    "english": "mobile",
+    "turkish": "mobil, seyyar, hareketli"
+  },
+  {
+    "english": "monkey",
+    "turkish": "maymun, yumurcak"
+  },
+  {
+    "english": "moon",
+    "turkish": "ay, uydu"
+  },
+  {
+    "english": "mostly",
+    "turkish": "çoğunlukla, genelde"
+  },
+  {
+    "english": "motorcycle",
+    "turkish": "motorsiklet"
+  },
+  {
+    "english": "movement",
+    "turkish": "hareket, devinim"
+  },
+  {
+    "english": "musical",
+    "turkish": "müzikal, müzikli, hoş"
+  },
+  {
+    "english": "musician",
+    "turkish": "müzisyen, şarkıcı"
+  },
+  {
+    "english": "myself",
+    "turkish": "kendim"
+  },
+  {
+    "english": "narrow",
+    "turkish": "dar, sınırlandırmak"
+  },
+  {
+    "english": "national",
+    "turkish": "ulusal, milli"
+  },
+  {
+    "english": "nature",
+    "turkish": "doğa, tabiat, yapı"
+  },
+  {
+    "english": "nearly",
+    "turkish": "hemen hemen, yaklaşık olarak, neredeyse"
+  },
+  {
+    "english": "necessary",
+    "turkish": "gerekli, gereken, zorunlu"
+  },
+  {
+    "english": "neck",
+    "turkish": "boyun, yaka, boğaz"
+  },
+  {
+    "english": "need",
+    "turkish": "ihtiyaç, gereksinim, ihtiyacı olmak"
+  },
+  {
+    "english": "neither",
+    "turkish": "hiçbiri, ikisi de değil"
+  },
+  {
+    "english": "nervous",
+    "turkish": "endişeli, gergin, sinirli"
+  },
+  {
+    "english": "network",
+    "turkish": "ağ, şebeke"
+  },
+  {
+    "english": "noise",
+    "turkish": "gürültü, ses, parazit"
+  },
+  {
+    "english": "noisy",
+    "turkish": "gürültülü, sesli"
+  },
+  {
+    "english": "none",
+    "turkish": "hiçbiri"
+  },
+  {
+    "english": "normal",
+    "turkish": "normal, olağan"
+  },
+  {
+    "english": "normally",
+    "turkish": "normalde, genelde"
+  },
+  {
+    "english": "notice",
+    "turkish": "fark etmek, duyuru"
+  },
+  {
+    "english": "novel",
+    "turkish": "roman, yeni"
+  },
+  {
+    "english": "nowhere",
+    "turkish": "hiçbir yer"
+  },
+  {
+    "english": "number",
+    "turkish": "numaralandırmak, saymak"
+  },
+  {
+    "english": "nut",
+    "turkish": "kabuklu yemiş, ceviz"
+  },
+  {
+    "english": "ocean",
+    "turkish": "okyanus, derya"
+  },
+  {
+    "english": "offer",
+    "turkish": "arz, öneri, teklif, teklif vermek"
+  },
+  {
+    "english": "officer",
+    "turkish": "memur, polis memuru, subay"
+  },
+  {
+    "english": "oil",
+    "turkish": "yağ, petrol, yağlıboya"
+  },
+  {
+    "english": "onto",
+    "turkish": "üzerine, üstüne"
+  },
+  {
+    "english": "opportunity",
+    "turkish": "fırsat, olanak"
+  },
+  {
+    "english": "option",
+    "turkish": "seçenek, tercih"
+  },
+  {
+    "english": "ordinary",
+    "turkish": "sıradan, normal, olağan"
+  },
+  {
+    "english": "organization",
+    "turkish": "organizasyon, kuruluş"
+  },
+  {
+    "english": "organize",
+    "turkish": "düzenlemek, kurmak"
+  },
+  {
+    "english": "original",
+    "turkish": "orijinal, özgün"
+  },
+  {
+    "english": "ourselves",
+    "turkish": "kendimiz"
+  },
+  {
+    "english": "outside",
+    "turkish": "dışarıdaki, dışında, dışarıya"
+  },
+  {
+    "english": "oven",
+    "turkish": "ocak, fırın"
+  },
+  {
+    "english": "own",
+    "turkish": "sahip olmak"
+  },
+  {
+    "english": "owner",
+    "turkish": "sahip, mal sahibi"
+  },
+  {
+    "english": "pack",
+    "turkish": "paketlemek"
+  },
+  {
+    "english": "pain",
+    "turkish": "acı, ağrı"
+  },
+  {
+    "english": "painter",
+    "turkish": "boyacı, ressam"
+  },
+  {
+    "english": "palace",
+    "turkish": "saray"
+  },
+  {
+    "english": "pants",
+    "turkish": "pantolon, paçalı don"
+  },
+  {
+    "english": "parking",
+    "turkish": "otopark, park yeri"
+  },
+  {
+    "english": "particular",
+    "turkish": "özel, titiz, belirli"
+  },
+  {
+    "english": "pass",
+    "turkish": "geçmek, geçirmek"
+  },
+  {
+    "english": "passenger",
+    "turkish": "yolcu, gezgin, işten kaytaran kimse"
+  },
+  {
+    "english": "past",
+    "turkish": "geçmiş"
+  },
+  {
+    "english": "patient",
+    "turkish": "hasta, sabırlı"
+  },
+  {
+    "english": "pattern",
+    "turkish": "desen, model, kalıp, şablon"
+  },
+  {
+    "english": "pay",
+    "turkish": "ödeme, ödenek, maaş"
+  },
+  {
+    "english": "peace",
+    "turkish": "huzur, barış"
+  },
+  {
+    "english": "penny",
+    "turkish": "kuruş, sent"
+  },
+  {
+    "english": "per",
+    "turkish": "her bir, başına"
+  },
+  {
+    "english": "per cent",
+    "turkish": "yüzde"
+  },
+  {
+    "english": "perform",
+    "turkish": "sergilemek, rol yapmak, yerine getirmek"
+  },
+  {
+    "english": "perhaps",
+    "turkish": "belki, mutemelen"
+  },
+  {
+    "english": "permission",
+    "turkish": "izin, müsaade"
+  },
+  {
+    "english": "personality",
+    "turkish": "kişilik, şahsiyet, karakter"
+  },
+  {
+    "english": "pet",
+    "turkish": "evcil hayvan, ev hayvanı"
+  },
+  {
+    "english": "petrol",
+    "turkish": "petrol, benzin"
+  },
+  {
+    "english": "photograph",
+    "turkish": "fotoğraf çekmek"
+  },
+  {
+    "english": "physical",
+    "turkish": "fiziksel, bedensel, fiziki"
+  },
+  {
+    "english": "physics",
+    "turkish": "fizik"
+  },
+  {
+    "english": "pick",
+    "turkish": "seçmek, toplamak, koparmak"
+  },
+  {
+    "english": "pilot",
+    "turkish": "pilot, kılavuz, deneme"
+  },
+  {
+    "english": "planet",
+    "turkish": "gezegen, planet"
+  },
+  {
+    "english": "plant",
+    "turkish": "bitki, ekmek"
+  },
+  {
+    "english": "plastic",
+    "turkish": "plastik, estetik, naylon"
+  },
+  {
+    "english": "plate",
+    "turkish": "tabak, plaka, levha"
+  },
+  {
+    "english": "platform",
+    "turkish": "platform, sahanlık, tartışma ortamı"
+  },
+  {
+    "english": "please",
+    "turkish": "tatmin olmak, memnun etmek"
+  },
+  {
+    "english": "pleased",
+    "turkish": "memnun, tatmin"
+  },
+  {
+    "english": "pocket",
+    "turkish": "cep, minyatür"
+  },
+  {
+    "english": "polite",
+    "turkish": "kibar, nazik"
+  },
+  {
+    "english": "pollution",
+    "turkish": "kirlilik, kirlenme, çevre kirliliği"
+  },
+  {
+    "english": "pop",
+    "turkish": "patlatma, baba, gazoz"
+  },
+  {
+    "english": "population",
+    "turkish": "nüfus, popülasyon"
+  },
+  {
+    "english": "position",
+    "turkish": "pozisyon, mevkip"
+  },
+  {
+    "english": "possession",
+    "turkish": "mülkiyet, varlık"
+  },
+  {
+    "english": "possibility",
+    "turkish": "ihtimal, olasılık"
+  },
+  {
+    "english": "poster",
+    "turkish": "poster, afiş"
+  },
+  {
+    "english": "power",
+    "turkish": "güç, enerji, iktidar"
+  },
+  {
+    "english": "predict",
+    "turkish": "tahmin etmek, önceden haber vermek"
+  },
+  {
+    "english": "present",
+    "turkish": "sunmak, bulunmak"
+  },
+  {
+    "english": "president",
+    "turkish": "başkan, devlet başkanı"
+  },
+  {
+    "english": "prevent",
+    "turkish": "engellemek, önlemek"
+  },
+  {
+    "english": "print",
+    "turkish": "basmak, yazdırmak"
+  },
+  {
+    "english": "printer",
+    "turkish": "yazıcı, matbaacı"
+  },
+  {
+    "english": "prison",
+    "turkish": "hapishane, hapis"
+  },
+  {
+    "english": "prize",
+    "turkish": "ödül, ikramiye, ganimet"
+  },
+  {
+    "english": "process",
+    "turkish": "süreç, işlem, yöntem"
+  },
+  {
+    "english": "produce",
+    "turkish": "üretmek, neden olmak"
+  },
+  {
+    "english": "professional",
+    "turkish": "profesyonel, mesleki, uzman"
+  },
+  {
+    "english": "professor",
+    "turkish": "profesör"
+  },
+  {
+    "english": "profile",
+    "turkish": "profil, özgeçmiş, biyografi"
+  },
+  {
+    "english": "program",
+    "turkish": "program, yazılım, plan"
+  },
+  {
+    "english": "progress",
+    "turkish": "ilerleme, gelişme, devlet gezisi"
+  },
+  {
+    "english": "promise",
+    "turkish": "söz vermek, söz"
+  },
+  {
+    "english": "pronounce",
+    "turkish": "telaffuz etmek, söylemek, ilan etmek"
+  },
+  {
+    "english": "protect",
+    "turkish": "korumak, savunmak, gözetmek"
+  },
+  {
+    "english": "provide",
+    "turkish": "sağlamak, donatmak"
+  },
+  {
+    "english": "pub",
+    "turkish": "yerel bar, bar, meyhane, gazino"
+  },
+  {
+    "english": "public",
+    "turkish": "halka açık, umumi, halk"
+  },
+  {
+    "english": "publish",
+    "turkish": "yayınlamak, basmak"
+  },
+  {
+    "english": "pull",
+    "turkish": "çekmek, asılmak"
+  },
+  {
+    "english": "purpose",
+    "turkish": "amaç, hedef"
+  },
+  {
+    "english": "push",
+    "turkish": "itmek, ittirmek"
+  },
+  {
+    "english": "quality",
+    "turkish": "nitelik, kalite"
+  },
+  {
+    "english": "quantity",
+    "turkish": "nicelik, miktar"
+  },
+  {
+    "english": "queen",
+    "turkish": "kraliçe, (iskambilde) kız, (satrançta) vezir"
+  },
+  {
+    "english": "question",
+    "turkish": "sorgulamak, soruşturmak"
+  },
+  {
+    "english": "quietly",
+    "turkish": "yavaşça, sessizce, usulca"
+  },
+  {
+    "english": "race",
+    "turkish": "yarışmak, yarışma"
+  },
+  {
+    "english": "railway",
+    "turkish": "demiryolu, tren"
+  },
+  {
+    "english": "raise",
+    "turkish": "kaldırmak, artırmak, yükselmek"
+  },
+  {
+    "english": "rate",
+    "turkish": "oran, kur"
+  },
+  {
+    "english": "rather",
+    "turkish": "oldukça, daha çok"
+  },
+  {
+    "english": "reach",
+    "turkish": "ulaşmak, varmak"
+  },
+  {
+    "english": "react",
+    "turkish": "tepki vermek, karşı etki yapmak"
+  },
+  {
+    "english": "realize",
+    "turkish": "fark etmek, gerçekleştirmek"
+  },
+  {
+    "english": "receive",
+    "turkish": "almak, ulaşmak, teslim almak"
+  },
+  {
+    "english": "recent",
+    "turkish": "son, en son, güncel"
+  },
+  {
+    "english": "recently",
+    "turkish": "son zamanlarda, yeni, geçenlerde"
+  },
+  {
+    "english": "reception",
+    "turkish": "resepsiyon"
+  },
+  {
+    "english": "recipe",
+    "turkish": "tarif, yemek tarifi"
+  },
+  {
+    "english": "recognize",
+    "turkish": "tanımak, fark etmek"
+  },
+  {
+    "english": "recommend",
+    "turkish": "tavsiye etmek, önermek"
+  },
+  {
+    "english": "record",
+    "turkish": "kayıt, kayıt etmek, rekor"
+  },
+  {
+    "english": "recording",
+    "turkish": "kayıt, yazıcı, zabıt"
+  },
+  {
+    "english": "recycle",
+    "turkish": "geri dönüştürmek, değerlendirmek"
+  },
+  {
+    "english": "reduce",
+    "turkish": "azaltmak, indirgemek"
+  },
+  {
+    "english": "refer",
+    "turkish": "başvurmakmak, bahsetmek"
+  },
+  {
+    "english": "refuse",
+    "turkish": "reddetmek, geri çevirmek"
+  },
+  {
+    "english": "region",
+    "turkish": "bölge, alan"
+  },
+  {
+    "english": "regular",
+    "turkish": "düzenli, düzgün, olağan"
+  },
+  {
+    "english": "relationship",
+    "turkish": "ilişki, bağ, yakınlık"
+  },
+  {
+    "english": "remove",
+    "turkish": "çıkarmak, uzaklaştırmak, sökmek"
+  },
+  {
+    "english": "repair",
+    "turkish": "tamir etmek, düzeltmek"
+  },
+  {
+    "english": "replace",
+    "turkish": "yenisi ile değiştirmek"
+  },
+  {
+    "english": "reply",
+    "turkish": "cevap vermek, yanıtlamak"
+  },
+  {
+    "english": "report",
+    "turkish": "bildirmek, rapor, rapor etmek"
+  },
+  {
+    "english": "reporter",
+    "turkish": "haberci, muhabir,"
+  },
+  {
+    "english": "request",
+    "turkish": "talep, istek"
+  },
+  {
+    "english": "research",
+    "turkish": "araştırma, araştırma yapmak"
+  },
+  {
+    "english": "researcher",
+    "turkish": "araştırmacı"
+  },
+  {
+    "english": "respond",
+    "turkish": "cevap vermek, karşılık vermek"
+  },
+  {
+    "english": "response",
+    "turkish": "cevap, tepki"
+  },
+  {
+    "english": "rest",
+    "turkish": "kalan"
+  },
+  {
+    "english": "rest",
+    "turkish": "dinlenmek"
+  },
+  {
+    "english": "review",
+    "turkish": "incelemek, gözden geçirme"
+  },
+  {
+    "english": "ride",
+    "turkish": "sürüş, gezinti"
+  },
+  {
+    "english": "ring",
+    "turkish": "yüzük, halka"
+  },
+  {
+    "english": "ring",
+    "turkish": "çalmak, zilin çalması"
+  },
+  {
+    "english": "rise",
+    "turkish": "yükselmek, artmak"
+  },
+  {
+    "english": "rock",
+    "turkish": "rock müzik"
+  },
+  {
+    "english": "rock",
+    "turkish": "kaya, taş"
+  },
+  {
+    "english": "role",
+    "turkish": "rol, görev"
+  },
+  {
+    "english": "roof",
+    "turkish": "çatı, tepe, tavan"
+  },
+  {
+    "english": "round",
+    "turkish": "yuvarlar, tur"
+  },
+  {
+    "english": "route",
+    "turkish": "rota, güzergah"
+  },
+  {
+    "english": "rubbish",
+    "turkish": "çöp, zırva, saçmalık"
+  },
+  {
+    "english": "rude",
+    "turkish": "kaba, kaba saba, nezaketsiz"
+  },
+  {
+    "english": "run",
+    "turkish": "koşu, kaçık (çorapta)"
+  },
+  {
+    "english": "runner",
+    "turkish": "koşucu, atlet, ray"
+  },
+  {
+    "english": "running",
+    "turkish": "koşma, işletme"
+  },
+  {
+    "english": "sadly",
+    "turkish": "ne yazık ki, üzülerek"
+  },
+  {
+    "english": "safe",
+    "turkish": "güvenli, tehlikesiz"
+  },
+  {
+    "english": "sail",
+    "turkish": "denize açılmak, gemi ile yol almak"
+  },
+  {
+    "english": "sailing",
+    "turkish": "yelkencilik, gemi yolculuğu"
+  },
+  {
+    "english": "salary",
+    "turkish": "maaş, ücret"
+  },
+  {
+    "english": "sale",
+    "turkish": "indirim, satış"
+  },
+  {
+    "english": "sauce",
+    "turkish": "sos"
+  },
+  {
+    "english": "save",
+    "turkish": "kurtarmak, kaydetmek, biriktirmek"
+  },
+  {
+    "english": "scared",
+    "turkish": "korkmuş, ürkmüş"
+  },
+  {
+    "english": "scary",
+    "turkish": "korkunç, ürkütücü"
+  },
+  {
+    "english": "scene",
+    "turkish": "sahne, manzara"
+  },
+  {
+    "english": "schedule",
+    "turkish": "plan, program"
+  },
+  {
+    "english": "score",
+    "turkish": "gol atmak, sayı, skor"
+  },
+  {
+    "english": "screen",
+    "turkish": "ekran, perde, elek"
+  },
+  {
+    "english": "search",
+    "turkish": "araştırma, araştırmak, aramak"
+  },
+  {
+    "english": "season",
+    "turkish": "mevsim, sezon"
+  },
+  {
+    "english": "seat",
+    "turkish": "koltuk, oturacak yer, sandalye"
+  },
+  {
+    "english": "second",
+    "turkish": "ikinci"
+  },
+  {
+    "english": "secondly",
+    "turkish": "ikinci olarak"
+  },
+  {
+    "english": "secret",
+    "turkish": "sır, gizem"
+  },
+  {
+    "english": "secretary",
+    "turkish": "sekreter, yazman, katip"
+  },
+  {
+    "english": "seem",
+    "turkish": "görünmek, gözükmek, benzemek"
+  },
+  {
+    "english": "sense",
+    "turkish": "his, duyu, anlayış"
+  },
+  {
+    "english": "separate",
+    "turkish": "ayırmak, ayrı"
+  },
+  {
+    "english": "series",
+    "turkish": "dizi, seri, silsile"
+  },
+  {
+    "english": "serious",
+    "turkish": "ciddi, ağırbaşlı"
+  },
+  {
+    "english": "serve",
+    "turkish": "hizmet etmek, servis etmek"
+  },
+  {
+    "english": "service",
+    "turkish": "hizmet, servis"
+  },
+  {
+    "english": "several",
+    "turkish": "birkaç, çeşitli"
+  },
+  {
+    "english": "shake",
+    "turkish": "çalkalamak, sarsmak"
+  },
+  {
+    "english": "shall modal",
+    "turkish": "… yapalım mı?"
+  },
+  {
+    "english": "shape",
+    "turkish": "şekil, biçim"
+  },
+  {
+    "english": "sheet",
+    "turkish": "kağıt, çarşaf"
+  },
+  {
+    "english": "ship",
+    "turkish": "gemi, tekne"
+  },
+  {
+    "english": "shoulder",
+    "turkish": "omuz, banket"
+  },
+  {
+    "english": "shout",
+    "turkish": "bağırmak, haykırış, çığlık"
+  },
+  {
+    "english": "shut",
+    "turkish": "kapatmak, kapanmış"
+  },
+  {
+    "english": "side",
+    "turkish": "taraf, yan, kısım, cephe"
+  },
+  {
+    "english": "sign",
+    "turkish": "işaret, imzalamak"
+  },
+  {
+    "english": "silver",
+    "turkish": "gümüş, gümüş eşya/para, gümüş rengi"
+  },
+  {
+    "english": "simple",
+    "turkish": "basit, sade"
+  },
+  {
+    "english": "since",
+    "turkish": "-den beri, çünkü"
+  },
+  {
+    "english": "singing",
+    "turkish": "şarkı söyleyiş"
+  },
+  {
+    "english": "single",
+    "turkish": "bekar, tek"
+  },
+  {
+    "english": "sir",
+    "turkish": "bayım, efendim"
+  },
+  {
+    "english": "site",
+    "turkish": "yer, alan"
+  },
+  {
+    "english": "size",
+    "turkish": "ebat, beden"
+  },
+  {
+    "english": "ski",
+    "turkish": "kayak yapmak"
+  },
+  {
+    "english": "skiing",
+    "turkish": "kayak yapma"
+  },
+  {
+    "english": "skin",
+    "turkish": "deri, cilt"
+  },
+  {
+    "english": "sky",
+    "turkish": "gökyüzü, gök, hava, sema"
+  },
+  {
+    "english": "sleep",
+    "turkish": "uyumak, uyuklamak"
+  },
+  {
+    "english": "slowly",
+    "turkish": "yavaş bir şekilde, yavaşça, usulca"
+  },
+  {
+    "english": "smartphone",
+    "turkish": "akıllı telefon"
+  },
+  {
+    "english": "smell",
+    "turkish": "koklamak, kokmak"
+  },
+  {
+    "english": "smile",
+    "turkish": "gülümseme, gülümsemek"
+  },
+  {
+    "english": "smoke",
+    "turkish": "duman, sigara içmek"
+  },
+  {
+    "english": "smoking",
+    "turkish": "sigara içme"
+  },
+  {
+    "english": "soap",
+    "turkish": "sabun"
+  },
+  {
+    "english": "soccer",
+    "turkish": "futbol"
+  },
+  {
+    "english": "social",
+    "turkish": "tomplumsal, sosyal"
+  },
+  {
+    "english": "society",
+    "turkish": "toplum, dernek, topluluk"
+  },
+  {
+    "english": "sock",
+    "turkish": "çorap, tokat, soket çorap"
+  },
+  {
+    "english": "soft",
+    "turkish": "yumuşak, alkolsüz, hafif"
+  },
+  {
+    "english": "soldier",
+    "turkish": "asker, er"
+  },
+  {
+    "english": "solution",
+    "turkish": "çözüm, çare"
+  },
+  {
+    "english": "solve",
+    "turkish": "çözmek, çözümlemek, halletmek"
+  },
+  {
+    "english": "somewhere",
+    "turkish": "bir yer"
+  },
+  {
+    "english": "sort",
+    "turkish": "tür, çeşit"
+  },
+  {
+    "english": "source",
+    "turkish": "kaynak, tedarikçi"
+  },
+  {
+    "english": "speaker",
+    "turkish": "hoparlör, konuşmacı"
+  },
+  {
+    "english": "specific",
+    "turkish": "belirli, özel"
+  },
+  {
+    "english": "speech",
+    "turkish": "konuşma, dil, nutuk"
+  },
+  {
+    "english": "speed",
+    "turkish": "hız, sürat"
+  },
+  {
+    "english": "spider",
+    "turkish": "örümcek"
+  },
+  {
+    "english": "spoon",
+    "turkish": "kaşık, kepçe"
+  },
+  {
+    "english": "square",
+    "turkish": "kare, meydan"
+  },
+  {
+    "english": "stage",
+    "turkish": "sahne, aşama"
+  },
+  {
+    "english": "stair",
+    "turkish": "merdiven, basamak"
+  },
+  {
+    "english": "stamp",
+    "turkish": "pul, damga"
+  },
+  {
+    "english": "star",
+    "turkish": "başrol oynamak, yıldızlamak"
+  },
+  {
+    "english": "start",
+    "turkish": "başlangıç, sıçrama"
+  },
+  {
+    "english": "state",
+    "turkish": "durum, eyalet"
+  },
+  {
+    "english": "stay",
+    "turkish": "konaklama, kalmak"
+  },
+  {
+    "english": "steal",
+    "turkish": "çalmak, hırsızlık yapmak"
+  },
+  {
+    "english": "step",
+    "turkish": "adım, basamak"
+  },
+  {
+    "english": "stomach",
+    "turkish": "karın, mide"
+  },
+  {
+    "english": "stone",
+    "turkish": "taş, kaya"
+  },
+  {
+    "english": "store",
+    "turkish": "mağaza, depolamak"
+  },
+  {
+    "english": "storm",
+    "turkish": "fırtına, hücum"
+  },
+  {
+    "english": "straight",
+    "turkish": "düz, dosdoğru, dümdüz"
+  },
+  {
+    "english": "strange",
+    "turkish": "garip, tuhaf"
+  },
+  {
+    "english": "strategy",
+    "turkish": "strateji, taktik, plan"
+  },
+  {
+    "english": "stress",
+    "turkish": "stres, vurgulamak"
+  },
+  {
+    "english": "structure",
+    "turkish": "yapı, bina"
+  },
+  {
+    "english": "stupid",
+    "turkish": "aptal, aptalca"
+  },
+  {
+    "english": "succeed",
+    "turkish": "başarmak, başarılı olmak"
+  },
+  {
+    "english": "successful",
+    "turkish": "başarılı,"
+  },
+  {
+    "english": "such",
+    "turkish": "böyle, bu tür, bu kadar"
+  },
+  {
+    "english": "suddenly",
+    "turkish": "aniden, birdenbire"
+  },
+  {
+    "english": "suggest",
+    "turkish": "önermek, öne sürmek"
+  },
+  {
+    "english": "suggestion",
+    "turkish": "öneri, tavsiye"
+  },
+  {
+    "english": "suit",
+    "turkish": "takım elbise, kostüm"
+  },
+  {
+    "english": "support",
+    "turkish": "desteklemek, destek"
+  },
+  {
+    "english": "suppose",
+    "turkish": "varsaymak, sanmak, zannetmek"
+  },
+  {
+    "english": "sure",
+    "turkish": "kesinlikle, elbette, mutlaka"
+  },
+  {
+    "english": "surprise",
+    "turkish": "sürpriz, şaşırtmak, hayrete düşmek"
+  },
+  {
+    "english": "surprised",
+    "turkish": "şaşkın, şaşırmış"
+  },
+  {
+    "english": "surprising",
+    "turkish": "şaşırtıcı"
+  },
+  {
+    "english": "survey",
+    "turkish": "anket"
+  },
+  {
+    "english": "sweet",
+    "turkish": "tatlı, şirin"
+  },
+  {
+    "english": "symbol",
+    "turkish": "sembol, simge"
+  },
+  {
+    "english": "system",
+    "turkish": "sistem, vücut, bünye"
+  },
+  {
+    "english": "tablet",
+    "turkish": "yazıt, tablet"
+  },
+  {
+    "english": "talk",
+    "turkish": "sohbet, konuşma"
+  },
+  {
+    "english": "target",
+    "turkish": "hedef, amaç"
+  },
+  {
+    "english": "task",
+    "turkish": "görev, vazife, iş"
+  },
+  {
+    "english": "taste",
+    "turkish": "tat, tadı olmak"
+  },
+  {
+    "english": "teaching",
+    "turkish": "öğretme"
+  },
+  {
+    "english": "technology",
+    "turkish": "teknoloji"
+  },
+  {
+    "english": "teenage",
+    "turkish": "ergen"
+  },
+  {
+    "english": "temperature",
+    "turkish": "sıcaklık"
+  },
+  {
+    "english": "term",
+    "turkish": "terim, dönem"
+  },
+  {
+    "english": "text",
+    "turkish": "mesaj göndermek"
+  },
+  {
+    "english": "themselves",
+    "turkish": "kendileri"
+  },
+  {
+    "english": "thick",
+    "turkish": "kalın, ağır"
+  },
+  {
+    "english": "thief",
+    "turkish": "hırsız"
+  },
+  {
+    "english": "thin",
+    "turkish": "zayıf, ince"
+  },
+  {
+    "english": "thinking",
+    "turkish": "düşünme, düşünce"
+  },
+  {
+    "english": "third",
+    "turkish": "üçüncü"
+  },
+  {
+    "english": "thought",
+    "turkish": "düşünce, fikir"
+  },
+  {
+    "english": "throw",
+    "turkish": "fırlatmak, atmak"
+  },
+  {
+    "english": "tidy",
+    "turkish": "düzenli, düzenlemek, toparlamak"
+  },
+  {
+    "english": "tie",
+    "turkish": "bağlamak, kravat"
+  },
+  {
+    "english": "tip",
+    "turkish": "bahşiş, ipucu"
+  },
+  {
+    "english": "tool",
+    "turkish": "araç, alet"
+  },
+  {
+    "english": "top",
+    "turkish": "üst, zirve"
+  },
+  {
+    "english": "touch",
+    "turkish": "dokunmak, değmek"
+  },
+  {
+    "english": "tour",
+    "turkish": "tur, gezi"
+  },
+  {
+    "english": "tourism",
+    "turkish": "turizm"
+  },
+  {
+    "english": "towards",
+    "turkish": "-e doğru"
+  },
+  {
+    "english": "towel",
+    "turkish": "havlu"
+  },
+  {
+    "english": "tower",
+    "turkish": "kale"
+  },
+  {
+    "english": "toy",
+    "turkish": "oyuncak, biblo, ufacık"
+  },
+  {
+    "english": "track",
+    "turkish": "yol, parkur"
+  },
+  {
+    "english": "tradition",
+    "turkish": "gelenek"
+  },
+  {
+    "english": "traditional",
+    "turkish": "geleneksel"
+  },
+  {
+    "english": "train",
+    "turkish": "eğitmek, eğitim almak"
+  },
+  {
+    "english": "trainer",
+    "turkish": "antrenör"
+  },
+  {
+    "english": "training",
+    "turkish": "eğitim, antrenman"
+  },
+  {
+    "english": "transport",
+    "turkish": "taşıma, ulaşım"
+  },
+  {
+    "english": "traveller",
+    "turkish": "yolcu, seyahat eden kişi"
+  },
+  {
+    "english": "trouble",
+    "turkish": "sorun, zorluk"
+  },
+  {
+    "english": "truck",
+    "turkish": "kamyon"
+  },
+  {
+    "english": "twin",
+    "turkish": "ikiz, çift"
+  },
+  {
+    "english": "typical",
+    "turkish": "tipik"
+  },
+  {
+    "english": "underground",
+    "turkish": "yeraltı, metro, yer altı tüneli"
+  },
+  {
+    "english": "understanding",
+    "turkish": "anlayış, kavrama"
+  },
+  {
+    "english": "unfortunately",
+    "turkish": "maalesef, ne yazık ki"
+  },
+  {
+    "english": "unhappy",
+    "turkish": "mutsuz, üzgün"
+  },
+  {
+    "english": "uniform",
+    "turkish": "üniforma"
+  },
+  {
+    "english": "unit",
+    "turkish": "birim, bir, ünite"
+  },
+  {
+    "english": "united",
+    "turkish": "birlikte, birleşik"
+  },
+  {
+    "english": "unusual",
+    "turkish": "olağandışı"
+  },
+  {
+    "english": "upstairs",
+    "turkish": "üst kattaki"
+  },
+  {
+    "english": "use",
+    "turkish": "kullanış, kullanım"
+  },
+  {
+    "english": "used to modal",
+    "turkish": "alışık olmak, eskiden -erdi"
+  },
+  {
+    "english": "user",
+    "turkish": "kullanıcı, kullanan"
+  },
+  {
+    "english": "usual",
+    "turkish": "her zamanki, alışıldık"
+  },
+  {
+    "english": "valley",
+    "turkish": "vadi, çukur"
+  },
+  {
+    "english": "van",
+    "turkish": "kamyonet, karavan"
+  },
+  {
+    "english": "variety",
+    "turkish": "çeşitlilik, çeşit çeşit"
+  },
+  {
+    "english": "vehicle",
+    "turkish": "araç"
+  },
+  {
+    "english": "view",
+    "turkish": "görüş, manzara"
+  },
+  {
+    "english": "virus",
+    "turkish": "virüs"
+  },
+  {
+    "english": "voice",
+    "turkish": "ses, ses tonu, ifade"
+  },
+  {
+    "english": "wait",
+    "turkish": "bekleyiş"
+  },
+  {
+    "english": "war",
+    "turkish": "savaş, harp"
+  },
+  {
+    "english": "wash",
+    "turkish": "yıkama, temizlik"
+  },
+  {
+    "english": "washing",
+    "turkish": "yıkama"
+  },
+  {
+    "english": "wave",
+    "turkish": "dalga"
+  },
+  {
+    "english": "weak",
+    "turkish": "zayıf, çelimsiz, güçsüz"
+  },
+  {
+    "english": "web",
+    "turkish": "ağ, örümcek ağı, internet"
+  },
+  {
+    "english": "wedding",
+    "turkish": "düğün"
+  },
+  {
+    "english": "weight",
+    "turkish": "ağırlık, yük"
+  },
+  {
+    "english": "welcome",
+    "turkish": "hoş geldiniz"
+  },
+  {
+    "english": "wet",
+    "turkish": "ıslak"
+  },
+  {
+    "english": "wheel",
+    "turkish": "tekerlek"
+  },
+  {
+    "english": "while",
+    "turkish": "-iken, süresince, -e rağmen"
+  },
+  {
+    "english": "whole",
+    "turkish": "bütün, tüm"
+  },
+  {
+    "english": "whose",
+    "turkish": "-nın, kimin"
+  },
+  {
+    "english": "wide",
+    "turkish": "geniş, uzak, açık. büyük"
+  },
+  {
+    "english": "wild",
+    "turkish": "vahşi"
+  },
+  {
+    "english": "wind",
+    "turkish": "rüzgar"
+  },
+  {
+    "english": "winner",
+    "turkish": "kazanan, galip"
+  },
+  {
+    "english": "wish",
+    "turkish": "dilek"
+  },
+  {
+    "english": "wish",
+    "turkish": "dilemek"
+  },
+  {
+    "english": "wood",
+    "turkish": "odun, ağaç"
+  },
+  {
+    "english": "wooden",
+    "turkish": "ahşap, tahta"
+  },
+  {
+    "english": "work",
+    "turkish": "çalışmak, iş yapmak"
+  },
+  {
+    "english": "working",
+    "turkish": "çalışan"
+  },
+  {
+    "english": "worried",
+    "turkish": "endişeli, gergin"
+  },
+  {
+    "english": "worry",
+    "turkish": "endişe etmek"
+  },
+  {
+    "english": "worse",
+    "turkish": "daha kötü"
+  },
+  {
+    "english": "worst",
+    "turkish": "en kötü"
+  },
+  {
+    "english": "wow",
+    "turkish": "vay"
+  },
+  {
+    "english": "yet",
+    "turkish": "henüz"
+  },
+  {
+    "english": "yours",
+    "turkish": "seninki"
+  },
+  {
+    "english": "zero",
+    "turkish": "sıfır"
+  },
+  {
+    "english": "absolutely",
+    "turkish": "kesinlikle"
+  },
+  {
+    "english": "academic",
+    "turkish": "akademik"
+  },
+  {
+    "english": "access",
+    "turkish": "erişim, ulaşmak"
+  },
+  {
+    "english": "accommodation",
+    "turkish": "konaklama yeri"
+  },
+  {
+    "english": "account",
+    "turkish": "hesap"
+  },
+  {
+    "english": "achievement",
+    "turkish": "başarı, başarma"
+  },
+  {
+    "english": "act",
+    "turkish": "hareket, eylem, yasa"
+  },
+  {
+    "english": "ad",
+    "turkish": "reklam"
+  },
+  {
+    "english": "addition",
+    "turkish": "ek, ilave"
+  },
+  {
+    "english": "admire",
+    "turkish": "hayran olmak, hayranlık duymak"
+  },
+  {
+    "english": "admit",
+    "turkish": "kabul etmek"
+  },
+  {
+    "english": "advanced",
+    "turkish": "gelişmiş, ileri"
+  },
+  {
+    "english": "advise",
+    "turkish": "tavsiye vermek"
+  },
+  {
+    "english": "afford",
+    "turkish": "maddi gücü yetmek"
+  },
+  {
+    "english": "age",
+    "turkish": "yaş almak, yaşlanmak"
+  },
+  {
+    "english": "aged",
+    "turkish": "yaşlı"
+  },
+  {
+    "english": "agent",
+    "turkish": "ajan, işi yapan"
+  },
+  {
+    "english": "agreement",
+    "turkish": "anlaşma"
+  },
+  {
+    "english": "ahead",
+    "turkish": "önde, ileride, ileriye"
+  },
+  {
+    "english": "aim",
+    "turkish": "amaç, amaçlamak"
+  },
+  {
+    "english": "alarm",
+    "turkish": "alarm"
+  },
+  {
+    "english": "album",
+    "turkish": "albüm, fotoğraf albümü"
+  },
+  {
+    "english": "alcohol",
+    "turkish": "alkol"
+  },
+  {
+    "english": "alcoholic",
+    "turkish": "alkolik"
+  },
+  {
+    "english": "alternative",
+    "turkish": "alternatif, seçenek"
+  },
+  {
+    "english": "amazed",
+    "turkish": "hayrete düşmüş, şaşırmış"
+  },
+  {
+    "english": "ambition",
+    "turkish": "hırs, tutku , arzu"
+  },
+  {
+    "english": "ambitious",
+    "turkish": "hırslı, tutkulu"
+  },
+  {
+    "english": "analyse",
+    "turkish": "analiz etmek"
+  },
+  {
+    "english": "analysis",
+    "turkish": "analiz"
+  },
+  {
+    "english": "announce",
+    "turkish": "duyurmak, anons etmek"
+  },
+  {
+    "english": "announcement",
+    "turkish": "duyuru, anons"
+  },
+  {
+    "english": "annoy",
+    "turkish": "sinirlenmek, kızmak"
+  },
+  {
+    "english": "annoyed",
+    "turkish": "sinirli, kızgın"
+  },
+  {
+    "english": "annoying",
+    "turkish": "sinir bozucu"
+  },
+  {
+    "english": "apart",
+    "turkish": "ayrı, ayrı olarak"
+  },
+  {
+    "english": "apologize",
+    "turkish": "özür dilemek"
+  },
+  {
+    "english": "application",
+    "turkish": "uygulama, başvuru"
+  },
+  {
+    "english": "appointment",
+    "turkish": "randevu, atama"
+  },
+  {
+    "english": "appreciate",
+    "turkish": "takdir etmek"
+  },
+  {
+    "english": "approximately",
+    "turkish": "yaklaşık olarak"
+  },
+  {
+    "english": "arrest",
+    "turkish": "tutuklamak, tutuklama"
+  },
+  {
+    "english": "arrival",
+    "turkish": "varış, geliş"
+  },
+  {
+    "english": "assignment",
+    "turkish": "görev, ödev"
+  },
+  {
+    "english": "assist",
+    "turkish": "yardımcı olmak"
+  },
+  {
+    "english": "atmosphere",
+    "turkish": "atmosfer, ortam, ambiyans"
+  },
+  {
+    "english": "attach",
+    "turkish": "eklemek, iliştirmek"
+  },
+  {
+    "english": "attitude",
+    "turkish": "tavır, tutum"
+  },
+  {
+    "english": "attract",
+    "turkish": "cezbetmek, ilgi çekmek"
+  },
+  {
+    "english": "attraction",
+    "turkish": "çekicilik, cazibe"
+  },
+  {
+    "english": "authority",
+    "turkish": "yetki, otorite"
+  },
+  {
+    "english": "average",
+    "turkish": "ortalama, vasat, sıradan"
+  },
+  {
+    "english": "award",
+    "turkish": "ödüllendirmek"
+  },
+  {
+    "english": "aware",
+    "turkish": "haberdar, farkında, uyanık"
+  },
+  {
+    "english": "backwards",
+    "turkish": "geri, geriye, tersine"
+  },
+  {
+    "english": "bake",
+    "turkish": "fırında pişirmek"
+  },
+  {
+    "english": "balance",
+    "turkish": "bakiye, denge, denge kurmak"
+  },
+  {
+    "english": "ban",
+    "turkish": "yasaklamak, yasaklama, yasak"
+  },
+  {
+    "english": "bank",
+    "turkish": "nehir kıyısı"
+  },
+  {
+    "english": "base",
+    "turkish": "taban, temel, temelini atmak"
+  },
+  {
+    "english": "basic",
+    "turkish": "temel, basit, ana"
+  },
+  {
+    "english": "basis",
+    "turkish": "temel, esas, ilke"
+  },
+  {
+    "english": "battery",
+    "turkish": "batarya, pil, akü"
+  },
+  {
+    "english": "battle",
+    "turkish": "savaş, çatışma"
+  },
+  {
+    "english": "beauty",
+    "turkish": "güzellik"
+  },
+  {
+    "english": "bee",
+    "turkish": "arı"
+  },
+  {
+    "english": "belief",
+    "turkish": "inanç, inanma, iman"
+  },
+  {
+    "english": "bell",
+    "turkish": "çan, zil"
+  },
+  {
+    "english": "bend",
+    "turkish": "bükmek, bükme"
+  },
+  {
+    "english": "benefit",
+    "turkish": "faydalanmak, yararlanmak, fayda sağlamak"
+  },
+  {
+    "english": "better",
+    "turkish": "daha iyi"
+  },
+  {
+    "english": "bite",
+    "turkish": "ısırmak, ısırık"
+  },
+  {
+    "english": "block",
+    "turkish": "blok, engellemek"
+  },
+  {
+    "english": "board",
+    "turkish": "bir araca binmek, bir yere yerleşmek"
+  },
+  {
+    "english": "bomb",
+    "turkish": "bomba, patlamak"
+  },
+  {
+    "english": "border",
+    "turkish": "sınır, kenarlık, hudut"
+  },
+  {
+    "english": "bother",
+    "turkish": "rahatsız etmek"
+  },
+  {
+    "english": "branch",
+    "turkish": "dal, disiplin, branş, şube"
+  },
+  {
+    "english": "brand",
+    "turkish": "marka, markalamak, tanıtmak"
+  },
+  {
+    "english": "brave",
+    "turkish": "cesur, yiğit"
+  },
+  {
+    "english": "breath",
+    "turkish": "nefes, soluk"
+  },
+  {
+    "english": "breathe",
+    "turkish": "nefes almak, solumak"
+  },
+  {
+    "english": "breathing",
+    "turkish": "nefes alma"
+  },
+  {
+    "english": "bride",
+    "turkish": "gelin"
+  },
+  {
+    "english": "bubble",
+    "turkish": "köpük, baloncuk"
+  },
+  {
+    "english": "bury",
+    "turkish": "gömmek, defnetmek, saklamak"
+  },
+  {
+    "english": "by",
+    "turkish": "tarafından, aracılığı ile, vasıtası ile"
+  },
+  {
+    "english": "calm",
+    "turkish": "sakinleşmek, sakin"
+  },
+  {
+    "english": "campaign",
+    "turkish": "kampanya yapmak, sefer, kampanya"
+  },
+  {
+    "english": "campus",
+    "turkish": "kampüs"
+  },
+  {
+    "english": "candidate",
+    "turkish": "aday, talip"
+  },
+  {
+    "english": "cap",
+    "turkish": "şapka, başlık, kapak, kasket"
+  },
+  {
+    "english": "captain",
+    "turkish": "kaptan"
+  },
+  {
+    "english": "careless",
+    "turkish": "dikkatsiz, özensiz"
+  },
+  {
+    "english": "category",
+    "turkish": "kategori, kesim, zümre, tabaka"
+  },
+  {
+    "english": "ceiling",
+    "turkish": "tavan"
+  },
+  {
+    "english": "celebration",
+    "turkish": "kutlama"
+  },
+  {
+    "english": "central",
+    "turkish": "merkezi, önemli"
+  },
+  {
+    "english": "centre",
+    "turkish": "merkeze yerleştirmek, odaklamak"
+  },
+  {
+    "english": "ceremony",
+    "turkish": "tören, seremoni"
+  },
+  {
+    "english": "chain",
+    "turkish": "zincir, dizi, silisle"
+  },
+  {
+    "english": "challenge",
+    "turkish": "meydan okuma"
+  },
+  {
+    "english": "champion",
+    "turkish": "şampiyon, galip"
+  },
+  {
+    "english": "channel",
+    "turkish": "kanal"
+  },
+  {
+    "english": "chapter",
+    "turkish": "bölüm, kısım"
+  },
+  {
+    "english": "charge",
+    "turkish": "ücret, şarj, suçlamak"
+  },
+  {
+    "english": "cheap",
+    "turkish": "ucuz"
+  },
+  {
+    "english": "cheat",
+    "turkish": "aldatmak, kopya çekmek, hile"
+  },
+  {
+    "english": "cheerful",
+    "turkish": "neşeli"
+  },
+  {
+    "english": "chemical",
+    "turkish": "kimyasal"
+  },
+  {
+    "english": "chest",
+    "turkish": "göğüs, sandık"
+  },
+  {
+    "english": "childhood",
+    "turkish": "çocukluk"
+  },
+  {
+    "english": "claim",
+    "turkish": "iddia etmek, dava, iddia, talep"
+  },
+  {
+    "english": "clause",
+    "turkish": "madde, cümle, hüküm"
+  },
+  {
+    "english": "clear",
+    "turkish": "temizlemek, temize çıkarmak, açmak"
+  },
+  {
+    "english": "click",
+    "turkish": "tıklamak, tıkırtı"
+  },
+  {
+    "english": "client",
+    "turkish": "müvekkil, müşteri"
+  },
+  {
+    "english": "climb",
+    "turkish": "tırmamış, tırmanmak"
+  },
+  {
+    "english": "close",
+    "turkish": "yakın, kapatmak, kapalı"
+  },
+  {
+    "english": "cloth",
+    "turkish": "kumaş, bez, örtü"
+  },
+  {
+    "english": "clue",
+    "turkish": "ipucu, fikir, işaret"
+  },
+  {
+    "english": "coach",
+    "turkish": "koçluk yapmak, çalıştırmak, rehberlik etmek"
+  },
+  {
+    "english": "coal",
+    "turkish": "kömür"
+  },
+  {
+    "english": "coin",
+    "turkish": "madeni para, bozuk para"
+  },
+  {
+    "english": "collection",
+    "turkish": "koleksiyon, toplama"
+  },
+  {
+    "english": "coloured",
+    "turkish": "renkli, siyahi"
+  },
+  {
+    "english": "combine",
+    "turkish": "birleştirmek, birleşmek"
+  },
+  {
+    "english": "comment",
+    "turkish": "yorumlamak"
+  },
+  {
+    "english": "commercial",
+    "turkish": "ticari, reklam"
+  },
+  {
+    "english": "commit",
+    "turkish": "suç işlemek, adamak"
+  },
+  {
+    "english": "communication",
+    "turkish": "iletişim, haberleşme"
+  },
+  {
+    "english": "comparison",
+    "turkish": "kıyas, karşılaştırma"
+  },
+  {
+    "english": "competitive",
+    "turkish": "rekabetçi, çekişmeli"
+  },
+  {
+    "english": "competitor",
+    "turkish": "yarışmacı, rakip"
+  },
+  {
+    "english": "complaint",
+    "turkish": "şikayet, rahatsızlık"
+  },
+  {
+    "english": "complex",
+    "turkish": "karmaşık, kompleks"
+  },
+  {
+    "english": "concentrate",
+    "turkish": "yoğunlaşmak, konsatre olmak"
+  },
+  {
+    "english": "conclude",
+    "turkish": "sonuçlandırmak, sona ermek"
+  },
+  {
+    "english": "conclusion",
+    "turkish": "sonuç, karar"
+  },
+  {
+    "english": "confident",
+    "turkish": "kendinden emin, emin"
+  },
+  {
+    "english": "confirm",
+    "turkish": "doğrulamak, onaylamak"
+  },
+  {
+    "english": "confuse",
+    "turkish": "kafası karışmak"
+  },
+  {
+    "english": "confused",
+    "turkish": "kafası karışmış"
+  },
+  {
+    "english": "connection",
+    "turkish": "bağlantı, ilişki"
+  },
+  {
+    "english": "consequence",
+    "turkish": "sonuç, netice, önem"
+  },
+  {
+    "english": "consist",
+    "turkish": "-den meydana gelmek, oluşmak"
+  },
+  {
+    "english": "consume",
+    "turkish": "tüketmek, harcamak, sarfetmek"
+  },
+  {
+    "english": "consumer",
+    "turkish": "tüketici, alıcı"
+  },
+  {
+    "english": "contact",
+    "turkish": "temas, irtibat kurmak, iletişime geçmek"
+  },
+  {
+    "english": "container",
+    "turkish": "konteynır, kap"
+  },
+  {
+    "english": "content",
+    "turkish": "içerik, kapsam, içindekiler"
+  },
+  {
+    "english": "continuous",
+    "turkish": "sürekli, devam eden"
+  },
+  {
+    "english": "contrast",
+    "turkish": "zıtlık, çelişmek, tezat oluşturmak"
+  },
+  {
+    "english": "convenient",
+    "turkish": "müsait, uygun, elverişli"
+  },
+  {
+    "english": "convince",
+    "turkish": "ikna etmek, inandırmak"
+  },
+  {
+    "english": "cool",
+    "turkish": "soğutmak, serin"
+  },
+  {
+    "english": "costume",
+    "turkish": "kostüm, kıyafet"
+  },
+  {
+    "english": "cottage",
+    "turkish": "kulübe, kır evi"
+  },
+  {
+    "english": "cotton",
+    "turkish": "pamuk"
+  },
+  {
+    "english": "count",
+    "turkish": "sayı, hesap"
+  },
+  {
+    "english": "countryside",
+    "turkish": "kırsal kesim"
+  },
+  {
+    "english": "court",
+    "turkish": "mahkeme, saha"
+  },
+  {
+    "english": "cover",
+    "turkish": "kılıf, örtü, kapak"
+  },
+  {
+    "english": "covered",
+    "turkish": "örtülü, kaplanmış, kaplı"
+  },
+  {
+    "english": "cream",
+    "turkish": "krema, krem"
+  },
+  {
+    "english": "criminal",
+    "turkish": "suçlu, sabıkalı"
+  },
+  {
+    "english": "cruel",
+    "turkish": "acımasız, zalim"
+  },
+  {
+    "english": "cultural",
+    "turkish": "kültürel"
+  },
+  {
+    "english": "currency",
+    "turkish": "döviz, para birimi"
+  },
+  {
+    "english": "current",
+    "turkish": "şu anki, cari, mevcut"
+  },
+  {
+    "english": "currently",
+    "turkish": "halen, şu anda"
+  },
+  {
+    "english": "curtain",
+    "turkish": "perde, bölme"
+  },
+  {
+    "english": "custom",
+    "turkish": "gelenek, adet, örf"
+  },
+  {
+    "english": "cut",
+    "turkish": "pay, kesik, kesmek"
+  },
+  {
+    "english": "daily",
+    "turkish": "günlük, gündelik"
+  },
+  {
+    "english": "damage",
+    "turkish": "zarar, zarar vermek"
+  },
+  {
+    "english": "deal",
+    "turkish": "anlaşma, muamele"
+  },
+  {
+    "english": "decade",
+    "turkish": "on yıl"
+  },
+  {
+    "english": "decorate",
+    "turkish": "dekore etmek"
+  },
+  {
+    "english": "deep",
+    "turkish": "derin, koyu"
+  },
+  {
+    "english": "define",
+    "turkish": "tanımlamak, belirlemek"
+  },
+  {
+    "english": "definite",
+    "turkish": "belirli, belli, kesin"
+  },
+  {
+    "english": "definition",
+    "turkish": "tanım, tarif, açıklama"
+  },
+  {
+    "english": "deliver",
+    "turkish": "teslim etmek, iletmek, dağıtmak"
+  },
+  {
+    "english": "departure",
+    "turkish": "kalkış, ayrılış, ayrılma"
+  },
+  {
+    "english": "despite",
+    "turkish": "-e rağmen"
+  },
+  {
+    "english": "destination",
+    "turkish": "varış yeri, amaç, varış noktası"
+  },
+  {
+    "english": "determine",
+    "turkish": "kararlaştırmak, belirlemek"
+  },
+  {
+    "english": "determined",
+    "turkish": "azimli,kararlı"
+  },
+  {
+    "english": "development",
+    "turkish": "gelişim, gelişme, kalkınma"
+  },
+  {
+    "english": "diagram",
+    "turkish": "şema, diyagram"
+  },
+  {
+    "english": "diamond",
+    "turkish": "elmas, pırlanta"
+  },
+  {
+    "english": "difficulty",
+    "turkish": "zorluk, güçlük"
+  },
+  {
+    "english": "direct",
+    "turkish": "yönetmek, doğrudan"
+  },
+  {
+    "english": "directly",
+    "turkish": "doğrudan, direkt olarak"
+  },
+  {
+    "english": "dirt",
+    "turkish": "pislik, kir, çamur"
+  },
+  {
+    "english": "disadvantage",
+    "turkish": "dezavantaj"
+  },
+  {
+    "english": "disappointed",
+    "turkish": "hayal kırıklığına uğramış"
+  },
+  {
+    "english": "disappointing",
+    "turkish": "hayal kırıklığına uğratan"
+  },
+  {
+    "english": "discount",
+    "turkish": "indirim"
+  },
+  {
+    "english": "dislike",
+    "turkish": "sevmemek, nefret"
+  },
+  {
+    "english": "divide",
+    "turkish": "bölmek, ayırmak"
+  },
+  {
+    "english": "documentary",
+    "turkish": "belgesel"
+  },
+  {
+    "english": "donate",
+    "turkish": "bağış yapmak, bağışlamak"
+  },
+  {
+    "english": "double",
+    "turkish": "iki katı kadar"
+  },
+  {
+    "english": "doubt",
+    "turkish": "şüphe, şüphe etmek"
+  },
+  {
+    "english": "dressed",
+    "turkish": "giyinik, giyinmiş"
+  },
+  {
+    "english": "drop",
+    "turkish": "düşüş, damla"
+  },
+  {
+    "english": "drum",
+    "turkish": "davul, davul sesi"
+  },
+  {
+    "english": "drunk",
+    "turkish": "sarhoş, içmiş"
+  },
+  {
+    "english": "due",
+    "turkish": "beklenen, gereken"
+  },
+  {
+    "english": "dust",
+    "turkish": "toz, kir"
+  },
+  {
+    "english": "duty",
+    "turkish": "görev, vazife, vergi"
+  },
+  {
+    "english": "earthquake",
+    "turkish": "deprem, zelzele"
+  },
+  {
+    "english": "eastern",
+    "turkish": "doğu, doğuya ait"
+  },
+  {
+    "english": "economic",
+    "turkish": "ekonomik, iktisadi, kârlı"
+  },
+  {
+    "english": "economy",
+    "turkish": "ekonomi, iktisat, tasarruf"
+  },
+  {
+    "english": "edge",
+    "turkish": "kenar, köşe, avantaj, üstünlük, keskinlik"
+  },
+  {
+    "english": "editor",
+    "turkish": "editör, yayıncı, yazı işleri müdürü"
+  },
+  {
+    "english": "educate",
+    "turkish": "eğitmek, öğretmek, yetiştirmek, bilgilendirmek"
+  },
+  {
+    "english": "educated",
+    "turkish": "eğitimli, kültürlü, tahsilli, bilgili"
+  },
+  {
+    "english": "educational",
+    "turkish": "eğitsel, eğitimle ilgili, öğretici"
+  },
+  {
+    "english": "effective",
+    "turkish": "etkili, verimli, geçerli, tesirli"
+  },
+  {
+    "english": "effectively",
+    "turkish": "etkili bir şekilde, verimli bir biçimde, fiilen"
+  },
+  {
+    "english": "effort",
+    "turkish": "çaba, gayret, emek, efor"
+  },
+  {
+    "english": "election",
+    "turkish": "seçim, oylama, tercih"
+  },
+  {
+    "english": "element",
+    "turkish": "element, unsur, öğe, bileşen"
+  },
+  {
+    "english": "embarrassed",
+    "turkish": "mahcup, utanmış"
+  },
+  {
+    "english": "embarrassing",
+    "turkish": "utandırıcı, sıkıntı veren"
+  },
+  {
+    "english": "emergency",
+    "turkish": "acil durum, kriz, tehlike hali"
+  },
+  {
+    "english": "emotion",
+    "turkish": "duygu, his, heyecan"
+  },
+  {
+    "english": "employment",
+    "turkish": "iş, istihdam, meslek, çalışma"
+  },
+  {
+    "english": "empty",
+    "turkish": "boşaltmak, dökmek, tahliye etmek"
+  },
+  {
+    "english": "encourage",
+    "turkish": "teşvik etmek, cesaretlendirmek, desteklemek"
+  },
+  {
+    "english": "enemy",
+    "turkish": "düşman, hasım, karşıt"
+  },
+  {
+    "english": "engaged",
+    "turkish": "nişanlı, meşgul, ilgili, görevli"
+  },
+  {
+    "english": "engineering",
+    "turkish": "mühendislik, teknik bilgi, planlama"
+  },
+  {
+    "english": "entertain",
+    "turkish": "eğlendirmek, ağırlamak, misafir etmek, dikkate almak"
+  },
+  {
+    "english": "entertainment",
+    "turkish": "eğlence, gösteri, ağırlama"
+  },
+  {
+    "english": "entrance",
+    "turkish": "giriş (bir yere girilen kapı veya alan.)"
+  },
+  {
+    "english": "entry",
+    "turkish": "giriş (bir yere veya kayda katılım.)"
+  },
+  {
+    "english": "environmental",
+    "turkish": "çevresel, çevreyle ilgili, ekolojik"
+  },
+  {
+    "english": "episode",
+    "turkish": "bölüm, olay, vaka, sahne"
+  },
+  {
+    "english": "equal",
+    "turkish": "eşit, denk, adil (adj.); eşitlemek"
+  },
+  {
+    "english": "equally",
+    "turkish": "eşit bir şekilde, aynı derecede"
+  },
+  {
+    "english": "escape",
+    "turkish": "kaçmak, kaçış"
+  },
+  {
+    "english": "essential",
+    "turkish": "gerekli, çok önemli"
+  },
+  {
+    "english": "eventually",
+    "turkish": "sonunda, nihayetinde"
+  },
+  {
+    "english": "examine",
+    "turkish": "incelemek, muayene etmek, sorgulamak, denetlemek"
+  },
+  {
+    "english": "except",
+    "turkish": "dışında, haricinde, -den başka"
+  },
+  {
+    "english": "exchange",
+    "turkish": "değiş tokuş, değiştirmek, alışveriş"
+  },
+  {
+    "english": "excitement",
+    "turkish": "heyecan, coşku, hareketlilik"
+  },
+  {
+    "english": "exhibition",
+    "turkish": "sergi, gösteri, teşhir"
+  },
+  {
+    "english": "expand",
+    "turkish": "genişletmek, büyütmek, yayılmak"
+  },
+  {
+    "english": "expected",
+    "turkish": "beklenen, umulan, tahmin edilen"
+  },
+  {
+    "english": "expedition",
+    "turkish": "keşif yolculuğu, sefer, hızlılık"
+  },
+  {
+    "english": "experience",
+    "turkish": "deneyimlemek, yaşamak, tecrübe etmek"
+  },
+  {
+    "english": "experienced",
+    "turkish": "deneyimli, tecrübeli, görmüş geçirmiş"
+  },
+  {
+    "english": "experiment",
+    "turkish": "deney yapmak, test etmek, denemek"
+  },
+  {
+    "english": "explode",
+    "turkish": "patlamak, infilak etmek, aniden öfkelenmek"
+  },
+  {
+    "english": "explore",
+    "turkish": "keşfetmek, araştırmak, incelemek"
+  },
+  {
+    "english": "explosion",
+    "turkish": "patlama, infilak, ani artış"
+  },
+  {
+    "english": "export",
+    "turkish": "ihracat, ihracat yapmak"
+  },
+  {
+    "english": "extra",
+    "turkish": "ekstra, ekstra olarak"
+  },
+  {
+    "english": "face",
+    "turkish": "yüzleşmek, karşı karşıya gelmek, yönelmek"
+  },
+  {
+    "english": "fairly",
+    "turkish": "oldukça, adil bir şekilde, dürüstçe"
+  },
+  {
+    "english": "familiar",
+    "turkish": "tanıdık, aşina, bildik"
+  },
+  {
+    "english": "fancy",
+    "turkish": "düşlemek, istemek, şık, süslü"
+  },
+  {
+    "english": "far",
+    "turkish": "uzak, ötede, ileri düzeyde"
+  },
+  {
+    "english": "fascinating",
+    "turkish": "büyüleyici, etkileyici, hayranlık uyandıran"
+  },
+  {
+    "english": "fashionable",
+    "turkish": "modaya uygun, şık, popüler"
+  },
+  {
+    "english": "fasten",
+    "turkish": "bağlamak, tutturmak, iliklemek, sabitlemek"
+  },
+  {
+    "english": "favour",
+    "turkish": "iyilik, lütuf, ayrıcalık, destek"
+  },
+  {
+    "english": "fear",
+    "turkish": "korkmak, endişelenmek, çekinmek"
+  },
+  {
+    "english": "feature",
+    "turkish": "içermek, öne çıkarmak, rol almak, göstermek"
+  },
+  {
+    "english": "fence",
+    "turkish": "çit, parmaklık, engel"
+  },
+  {
+    "english": "fighting",
+    "turkish": "kavga, dövüş, savaş, mücadele"
+  },
+  {
+    "english": "file",
+    "turkish": "dosya, klasör, belge, sıra"
+  },
+  {
+    "english": "financial",
+    "turkish": "mali, finansal, parasal"
+  },
+  {
+    "english": "fire",
+    "turkish": "ateş etmek, işten çıkarmak"
+  },
+  {
+    "english": "fitness",
+    "turkish": "form,fitnes (spor)"
+  },
+  {
+    "english": "fixed",
+    "turkish": "sabit, değişmez, belirli, durağan"
+  },
+  {
+    "english": "flag",
+    "turkish": "bayrak, sancak, işaret"
+  },
+  {
+    "english": "flood",
+    "turkish": "sel, su basmak,bolluk"
+  },
+  {
+    "english": "flour",
+    "turkish": "un"
+  },
+  {
+    "english": "flow",
+    "turkish": "akmak, akış, dolaşım"
+  },
+  {
+    "english": "fold",
+    "turkish": "katlamak, sarmak, bükmek"
+  },
+  {
+    "english": "folk",
+    "turkish": "halk, geleneksel"
+  },
+  {
+    "english": "following",
+    "turkish": "aşağıdaki,ertesi"
+  },
+  {
+    "english": "force",
+    "turkish": "kuvvet, şiddet"
+  },
+  {
+    "english": "forever",
+    "turkish": "sonsuza kadar, daima, ebediyen"
+  },
+  {
+    "english": "frame",
+    "turkish": "çerçeve, çerçevelemek"
+  },
+  {
+    "english": "freeze",
+    "turkish": "donmak, dondurmak"
+  },
+  {
+    "english": "frequently",
+    "turkish": "sık sık, çoğunlukla, devamlı"
+  },
+  {
+    "english": "friendship",
+    "turkish": "dostluk, arkadaşlık, ahbaplık"
+  },
+  {
+    "english": "frighten",
+    "turkish": "korkutmak, ürkütmek, dehşete düşürmek"
+  },
+  {
+    "english": "frightened",
+    "turkish": "korkmuş, ürkmüş, tedirgin"
+  },
+  {
+    "english": "frightening",
+    "turkish": "korkutucu, ürkütücü, dehşet verici"
+  },
+  {
+    "english": "frozen",
+    "turkish": "donmuş, dondurulmuş, buz tutmuş"
+  },
+  {
+    "english": "fry",
+    "turkish": "kızartmak, kavurmak, yağda pişirmek"
+  },
+  {
+    "english": "fuel",
+    "turkish": "yakıt, akaryakıt, enerji kaynağı"
+  },
+  {
+    "english": "function",
+    "turkish": "fonksiyon, etkinlik"
+  },
+  {
+    "english": "fur",
+    "turkish": "kürk, post, tüy"
+  },
+  {
+    "english": "further",
+    "turkish": "daha fazla, ayrıca"
+  },
+  {
+    "english": "garage",
+    "turkish": "garaj, oto tamirhane, araba park yeri"
+  },
+  {
+    "english": "gather",
+    "turkish": "toplamak,toplanmak"
+  },
+  {
+    "english": "generally",
+    "turkish": "genellikle, çoğunlukla, genel olarak"
+  },
+  {
+    "english": "generation",
+    "turkish": "nesil, kuşak, üretim"
+  },
+  {
+    "english": "generous",
+    "turkish": "cömert, eli açık, bol"
+  },
+  {
+    "english": "gentle",
+    "turkish": "nazik, kibar, yumuşak"
+  },
+  {
+    "english": "gentleman",
+    "turkish": "centilmen, beyefendi"
+  },
+  {
+    "english": "ghost",
+    "turkish": "hayalet, ruh, gölge"
+  },
+  {
+    "english": "giant",
+    "turkish": "dev, devasa, kocaman"
+  },
+  {
+    "english": "glad",
+    "turkish": "memnun, mutlu, sevinçli"
+  },
+  {
+    "english": "global",
+    "turkish": "küresel, dünya çapında, evrensel"
+  },
+  {
+    "english": "glove",
+    "turkish": "eldiven"
+  },
+  {
+    "english": "go",
+    "turkish": "sıra, deneme, yarış"
+  },
+  {
+    "english": "goods",
+    "turkish": "ürünler, mallar"
+  },
+  {
+    "english": "grade",
+    "turkish": "sınıf, not"
+  },
+  {
+    "english": "graduate",
+    "turkish": "mezun, mezun olmak, mezuniyet"
+  },
+  {
+    "english": "grain",
+    "turkish": "tahıl, tohum, zerre, granül"
+  },
+  {
+    "english": "grateful",
+    "turkish": "minnettar, müteşekkir, teşekkür borçlu"
+  },
+  {
+    "english": "growth",
+    "turkish": "büyüme, gelişme, artış"
+  },
+  {
+    "english": "guard",
+    "turkish": "muhafız, korumak"
+  },
+  {
+    "english": "guilty",
+    "turkish": "suçlu, kabahatli, suç işleyen"
+  },
+  {
+    "english": "hand",
+    "turkish": "vermek, el uzatmak, teslim etmek"
+  },
+  {
+    "english": "hang",
+    "turkish": "asmak, sallanmak, takmak"
+  },
+  {
+    "english": "happiness",
+    "turkish": "mutluluk, neşe, sevinç"
+  },
+  {
+    "english": "hardly",
+    "turkish": "zar zor, nadiren"
+  },
+  {
+    "english": "hate",
+    "turkish": "nefret, kin"
+  },
+  {
+    "english": "head",
+    "turkish": "yönetmek, gitmek"
+  },
+  {
+    "english": "headline",
+    "turkish": "manşet, başlık, önemli haber"
+  },
+  {
+    "english": "heating",
+    "turkish": "ısıtma, kalorifer"
+  },
+  {
+    "english": "heavily",
+    "turkish": "şiddetli, ağır bir şekilde"
+  },
+  {
+    "english": "helicopter",
+    "turkish": "helikopter"
+  },
+  {
+    "english": "highlight",
+    "turkish": "vurgulamak, önemli nokta"
+  },
+  {
+    "english": "highly",
+    "turkish": "son derece, şiddetle, çok"
+  },
+  {
+    "english": "hire",
+    "turkish": "işe almak, kiralamak"
+  },
+  {
+    "english": "historic",
+    "turkish": "tarihi, önemli tarihi olayla ilgili"
+  },
+  {
+    "english": "historical",
+    "turkish": "tarihsel, tarihe ait, geçmişle ilgili"
+  },
+  {
+    "english": "honest",
+    "turkish": "dürüst, samimi, doğru"
+  },
+  {
+    "english": "horrible",
+    "turkish": "korkunç, dehşet verici, berbat"
+  },
+  {
+    "english": "horror",
+    "turkish": "korku, dehşet, felaket"
+  },
+  {
+    "english": "host",
+    "turkish": "sunucu, ev sahibi, konuk eden kişi"
+  },
+  {
+    "english": "hunt",
+    "turkish": "avlamak, takip etmek, peşinden gitmek"
+  },
+  {
+    "english": "hurricane",
+    "turkish": "kasırga, fırtına"
+  },
+  {
+    "english": "hurry",
+    "turkish": "acele, acele etmek"
+  },
+  {
+    "english": "IT",
+    "turkish": "bilgi teknolojileri, bilişim teknolojisi"
+  },
+  {
+    "english": "identity",
+    "turkish": "kimlik, benlik, şahsiyet"
+  },
+  {
+    "english": "ignore",
+    "turkish": "görmezden gelmek, dikkate almamak, yok saymak"
+  },
+  {
+    "english": "illegal",
+    "turkish": "yasadışı, kanunsuz"
+  },
+  {
+    "english": "imaginary",
+    "turkish": "hayalî, hayal ürünü, uydurma"
+  },
+  {
+    "english": "immediate",
+    "turkish": "acil, hızlı, hemen, derhal"
+  },
+  {
+    "english": "immigrant",
+    "turkish": "göçmen, yabancı"
+  },
+  {
+    "english": "impact",
+    "turkish": "etki, etkilemek"
+  },
+  {
+    "english": "import",
+    "turkish": "ithal etmek, ithal"
+  },
+  {
+    "english": "importance",
+    "turkish": "önem, ehemmiyet, kıymet"
+  },
+  {
+    "english": "impression",
+    "turkish": "izlenim, etki, düşünce, intiba"
+  },
+  {
+    "english": "impressive",
+    "turkish": "etkileyici, dikkate değer, hayranlık uyandırıcı"
+  },
+  {
+    "english": "improvement",
+    "turkish": "iyileşme,ilerleme"
+  },
+  {
+    "english": "incredibly",
+    "turkish": "inanılmaz şekilde, inanılmaz derecede"
+  },
+  {
+    "english": "indeed",
+    "turkish": "gerçekten, doğrusu, gerçekten de"
+  },
+  {
+    "english": "indicate",
+    "turkish": "belirtmek, göstermek, işaret etmek"
+  },
+  {
+    "english": "indirect",
+    "turkish": "dolaylı, dolaylı yoldan, direkt olmayan"
+  },
+  {
+    "english": "indoor",
+    "turkish": "iç mekan, kapalı alanla ilgili"
+  },
+  {
+    "english": "indoors",
+    "turkish": "içeride, içeriye doğru"
+  },
+  {
+    "english": "influence",
+    "turkish": "etki, etkilemek"
+  },
+  {
+    "english": "ingredient",
+    "turkish": "malzeme, içerik, bileşen"
+  },
+  {
+    "english": "injure",
+    "turkish": "yaralamak, incitmek, zarar vermek"
+  },
+  {
+    "english": "injured",
+    "turkish": "yaralı, incinmiş, hasar görmüş"
+  },
+  {
+    "english": "innocent",
+    "turkish": "masum, suçsuz, saf"
+  },
+  {
+    "english": "intelligence",
+    "turkish": "zeka, akıl, istihbarat"
+  },
+  {
+    "english": "intend",
+    "turkish": "niyet etmek, planlamak"
+  },
+  {
+    "english": "intention",
+    "turkish": "niyet, amaç, kast"
+  },
+  {
+    "english": "invest",
+    "turkish": "yatırım yapmak, harcamak, yatırımla ilgilenmek"
+  },
+  {
+    "english": "investigate",
+    "turkish": "araştırmak, incelemek, soruşturmak"
+  },
+  {
+    "english": "involved",
+    "turkish": "karışmış, katılmış"
+  },
+  {
+    "english": "iron",
+    "turkish": "ütü yapmak, demir"
+  },
+  {
+    "english": "issue",
+    "turkish": "konu, sorun"
+  },
+  {
+    "english": "journal",
+    "turkish": "günlük, dergi"
+  },
+  {
+    "english": "judge",
+    "turkish": "değerlendirmek, hakim"
+  },
+  {
+    "english": "keen",
+    "turkish": "büyük ilgi duyan, hevesli, yoğun"
+  },
+  {
+    "english": "key",
+    "turkish": "girmek (bilgisayara), anahtar (kullanarak açmak)"
+  },
+  {
+    "english": "keyboard",
+    "turkish": "klavye"
+  },
+  {
+    "english": "kick",
+    "turkish": "tekme, tekme atmak"
+  },
+  {
+    "english": "killing",
+    "turkish": "öldürme, cinayet"
+  },
+  {
+    "english": "kind",
+    "turkish": "nazik, kibar, yardımsever"
+  },
+  {
+    "english": "kiss",
+    "turkish": "öpmek, öpücük"
+  },
+  {
+    "english": "knock",
+    "turkish": "tıklama, vurma"
+  },
+  {
+    "english": "label",
+    "turkish": "etiket, etiketlemek"
+  },
+  {
+    "english": "laboratory",
+    "turkish": "laboratuvar"
+  },
+  {
+    "english": "lack",
+    "turkish": "eksiklik, sahip olmamak"
+  },
+  {
+    "english": "latest",
+    "turkish": "en son"
+  },
+  {
+    "english": "lay",
+    "turkish": "koymak, yumurtlamak, yerleştirmek"
+  },
+  {
+    "english": "layer",
+    "turkish": "tabaka, katman, kat"
+  },
+  {
+    "english": "lead",
+    "turkish": "öncülük etmek, yol göstermek"
+  },
+  {
+    "english": "leading",
+    "turkish": "önde gelen, başlıca, önder"
+  },
+  {
+    "english": "leaf",
+    "turkish": "yaprak"
+  },
+  {
+    "english": "leather",
+    "turkish": "deri"
+  },
+  {
+    "english": "legal",
+    "turkish": "yasal, hukuki"
+  },
+  {
+    "english": "leisure",
+    "turkish": "boş zaman, eğlence, serbest zaman"
+  },
+  {
+    "english": "length",
+    "turkish": "uzunluk, boy, mesafe"
+  },
+  {
+    "english": "level",
+    "turkish": "düz,seviye"
+  },
+  {
+    "english": "lie",
+    "turkish": "yalan söylemek, yalan"
+  },
+  {
+    "english": "like",
+    "turkish": "beğeni, ilgi"
+  },
+  {
+    "english": "limit",
+    "turkish": "sınır, limit, sınırlamak"
+  },
+  {
+    "english": "lip",
+    "turkish": "dudak"
+  },
+  {
+    "english": "liquid",
+    "turkish": "sıvı, sıvı olan, akışkan"
+  },
+  {
+    "english": "literature",
+    "turkish": "edebiyat, literatür, yazın"
+  },
+  {
+    "english": "live",
+    "turkish": "canlı, hareketli"
+  },
+  {
+    "english": "living",
+    "turkish": "yaşayan, yaşam, canlı"
+  },
+  {
+    "english": "local",
+    "turkish": "yerel kişi, yerel halk"
+  },
+  {
+    "english": "locate",
+    "turkish": "konumlandırmak, yerini belirlemek, yerleştirmek"
+  },
+  {
+    "english": "located",
+    "turkish": "bulunan, yerleşmiş, konumlanmış"
+  },
+  {
+    "english": "location",
+    "turkish": "konum, yer, mekan"
+  },
+  {
+    "english": "lonely",
+    "turkish": "yalnız, terkedilmiş, ıssız"
+  },
+  {
+    "english": "loss",
+    "turkish": "kayıp, zarar, yitirme"
+  },
+  {
+    "english": "luxury",
+    "turkish": "lüks, gösteriş, pahalı şeyler"
+  },
+  {
+    "english": "mad",
+    "turkish": "kızgın, çılgın"
+  },
+  {
+    "english": "magic",
+    "turkish": "sihir, sihirli"
+  },
+  {
+    "english": "mainly",
+    "turkish": "ağırlıklı olarak, başlıca, çoğunlukla, esasen"
+  },
+  {
+    "english": "mall",
+    "turkish": "alışveriş merkezi"
+  },
+  {
+    "english": "management",
+    "turkish": "yönetim, idare, işletme"
+  },
+  {
+    "english": "market",
+    "turkish": "pazarlamak, satış yapmak"
+  },
+  {
+    "english": "marketing",
+    "turkish": "pazarlama, satış stratejisi"
+  },
+  {
+    "english": "marriage",
+    "turkish": "evlilik"
+  },
+  {
+    "english": "meanwhile",
+    "turkish": "bu arada, o esnada"
+  },
+  {
+    "english": "measure",
+    "turkish": "ölçmek, ölçü"
+  },
+  {
+    "english": "medium",
+    "turkish": "orta boy, orta"
+  },
+  {
+    "english": "mental",
+    "turkish": "zihinsel, akli"
+  },
+  {
+    "english": "mention",
+    "turkish": "bahsetme, anma, söz etme"
+  },
+  {
+    "english": "mess",
+    "turkish": "karışıklık, dağınıklık, karmaşa"
+  },
+  {
+    "english": "mild",
+    "turkish": "ılıman, yumuşak, hafif"
+  },
+  {
+    "english": "mine",
+    "turkish": "maden ocağı, madencilik sahası"
+  },
+  {
+    "english": "mix",
+    "turkish": "karıştırmak, karışım"
+  },
+  {
+    "english": "mixture",
+    "turkish": "karışım, bileşim"
+  },
+  {
+    "english": "mood",
+    "turkish": "ruh hali, duygu durumu"
+  },
+  {
+    "english": "move",
+    "turkish": "hamle, taşınma"
+  },
+  {
+    "english": "mud",
+    "turkish": "çamur, balçık"
+  },
+  {
+    "english": "murder",
+    "turkish": "öldürmek, cinayet"
+  },
+  {
+    "english": "muscle",
+    "turkish": "kas"
+  },
+  {
+    "english": "musical",
+    "turkish": "müzikal, müzikli tiyatro"
+  },
+  {
+    "english": "mystery",
+    "turkish": "gizem, sır, muamma"
+  },
+  {
+    "english": "nail",
+    "turkish": "çivi, tırnak"
+  },
+  {
+    "english": "narrative",
+    "turkish": "anlatım, hikâye, öyküleyici"
+  },
+  {
+    "english": "nation",
+    "turkish": "ulus, millet, devlet"
+  },
+  {
+    "english": "native",
+    "turkish": "anadil, yerli, doğal"
+  },
+  {
+    "english": "naturally",
+    "turkish": "doğal olarak, doğuştan, kendiliğinden"
+  },
+  {
+    "english": "necessarily",
+    "turkish": "mutlaka, zorunlu olarak, illa ki"
+  },
+  {
+    "english": "need",
+    "turkish": "gerekmek, ihtiyaç duymak, lazım olmak"
+  },
+  {
+    "english": "needle",
+    "turkish": "iğne, şırınga, ibre"
+  },
+  {
+    "english": "neighbourhood",
+    "turkish": "mahalle, çevre, komşuluk alanı"
+  },
+  {
+    "english": "neither",
+    "turkish": "hiçbiri, ne… ne de"
+  },
+  {
+    "english": "net",
+    "turkish": "ağ, file, balık ağı, internet"
+  },
+  {
+    "english": "next",
+    "turkish": "bir sonraki, sıradaki, yanında"
+  },
+  {
+    "english": "nor",
+    "turkish": "ne de, -mez, -maz (olumsuz bağlaç)"
+  },
+  {
+    "english": "normal",
+    "turkish": "normal, olağan durum"
+  },
+  {
+    "english": "northern",
+    "turkish": "kuzey ait, kuzeyde bulunan"
+  },
+  {
+    "english": "note",
+    "turkish": "not etmek, dikkat etmek"
+  },
+  {
+    "english": "now",
+    "turkish": "şimdi, madem ki"
+  },
+  {
+    "english": "nuclear",
+    "turkish": "nükleer, atomla ilgili"
+  },
+  {
+    "english": "obvious",
+    "turkish": "açık, bariz"
+  },
+  {
+    "english": "obviously",
+    "turkish": "açıkçası, belli ki, apaçık bir şekilde"
+  },
+  {
+    "english": "occasion",
+    "turkish": "vesile, durum"
+  },
+  {
+    "english": "occur",
+    "turkish": "meydana gelmek, aklına gelmek"
+  },
+  {
+    "english": "odd",
+    "turkish": "garip, farklı,tuhaf"
+  },
+  {
+    "english": "official",
+    "turkish": "resmi, yetkili"
+  },
+  {
+    "english": "old-fashioned",
+    "turkish": "eski moda, demode, modası geçmiş"
+  },
+  {
+    "english": "once",
+    "turkish": "-ince, -ir… -mez, bir kez, bir zamanlar"
+  },
+  {
+    "english": "operation",
+    "turkish": "operasyon, ameliyat"
+  },
+  {
+    "english": "organized",
+    "turkish": "düzenli, organize"
+  },
+  {
+    "english": "organizer",
+    "turkish": "organizatör, ajanda, düzenleyici"
+  },
+  {
+    "english": "original",
+    "turkish": "orijinal, özgün eser, asıl hali"
+  },
+  {
+    "english": "originally",
+    "turkish": "aslen, aslında, başlangıçta"
+  },
+  {
+    "english": "ought",
+    "turkish": "-meli/-malı(gerekli olma durumu)"
+  },
+  {
+    "english": "ours",
+    "turkish": "bizimki, bizim olan"
+  },
+  {
+    "english": "outdoor",
+    "turkish": "açık hava, dış mekanla ilgili"
+  },
+  {
+    "english": "outdoors",
+    "turkish": "dışarıda, açık havada"
+  },
+  {
+    "english": "pack",
+    "turkish": "paket, çanta, sürü"
+  },
+  {
+    "english": "package",
+    "turkish": "paket , koli, ambalaj"
+  },
+  {
+    "english": "painful",
+    "turkish": "ağrılı, acı verici, üzücü"
+  },
+  {
+    "english": "pale",
+    "turkish": "solgun, soluk"
+  },
+  {
+    "english": "pan",
+    "turkish": "tava, tencere"
+  },
+  {
+    "english": "participate",
+    "turkish": "katılmak, yer almak, iştirak etmek"
+  },
+  {
+    "english": "particularly",
+    "turkish": "özellikle, bilhassa"
+  },
+  {
+    "english": "pass",
+    "turkish": "pas, geçiş kartı, geçit"
+  },
+  {
+    "english": "passion",
+    "turkish": "tutku, ihtiras, güçlü arzu"
+  },
+  {
+    "english": "path",
+    "turkish": "patika, yol, rota"
+  },
+  {
+    "english": "payment",
+    "turkish": "ödeme, ücret, harç"
+  },
+  {
+    "english": "peaceful",
+    "turkish": "huzurlu, barışçıl"
+  },
+  {
+    "english": "percentage",
+    "turkish": "yüzde, oran"
+  },
+  {
+    "english": "perfectly",
+    "turkish": "mükemmel bir şekilde, tamamen, kusursuzca"
+  },
+  {
+    "english": "performance",
+    "turkish": "performans, gösteri, verim"
+  },
+  {
+    "english": "personally",
+    "turkish": "şahsen, bizzat, kişisel olarak"
+  },
+  {
+    "english": "persuade",
+    "turkish": "ikna etmek, inandırmak, kandırmak"
+  },
+  {
+    "english": "photographer",
+    "turkish": "fotoğrafçı"
+  },
+  {
+    "english": "photography",
+    "turkish": "fotoğrafçılık"
+  },
+  {
+    "english": "pin",
+    "turkish": "raptiye, iğnelemek"
+  },
+  {
+    "english": "pipe",
+    "turkish": "boru, pipo"
+  },
+  {
+    "english": "place",
+    "turkish": "yerleştirmek, koymak, konumlandırmak"
+  },
+  {
+    "english": "planning",
+    "turkish": "planlama, tasarlama"
+  },
+  {
+    "english": "pleasant",
+    "turkish": "hoş, keyifli, zevkli"
+  },
+  {
+    "english": "pleasure",
+    "turkish": "zevk, keyif, memnuniyet"
+  },
+  {
+    "english": "plenty",
+    "turkish": "bol miktarda, yeterince, fazlasıyla"
+  },
+  {
+    "english": "plot",
+    "turkish": "konu, arazi parçası, arsa"
+  },
+  {
+    "english": "plus",
+    "turkish": "artı, ayrıca, ek olarak"
+  },
+  {
+    "english": "poem",
+    "turkish": "şiir"
+  },
+  {
+    "english": "poet",
+    "turkish": "şair"
+  },
+  {
+    "english": "poetry",
+    "turkish": "şiir sanatı, şiirler"
+  },
+  {
+    "english": "point",
+    "turkish": "işaret etmek, göstermek"
+  },
+  {
+    "english": "poison",
+    "turkish": "zehir, zehirlemek"
+  },
+  {
+    "english": "poisonous",
+    "turkish": "zehirli, öldürücü, tehlikeli"
+  },
+  {
+    "english": "policy",
+    "turkish": "politika, ilke, kural, sigorta poliçesi"
+  },
+  {
+    "english": "political",
+    "turkish": "siyasi, politik"
+  },
+  {
+    "english": "politician",
+    "turkish": "siyasetçi, politikacı"
+  },
+  {
+    "english": "politics",
+    "turkish": "politika, siyaset"
+  },
+  {
+    "english": "port",
+    "turkish": "liman, bağlantı noktası (bilgisayar)"
+  },
+  {
+    "english": "portrait",
+    "turkish": "portre, vesikalık resim"
+  },
+  {
+    "english": "possibly",
+    "turkish": "muhtemelen, belki, ihtimal dahilinde"
+  },
+  {
+    "english": "pot",
+    "turkish": "tencere, saksı"
+  },
+  {
+    "english": "pour",
+    "turkish": "dökmek, boşaltmak, bardaktan boşanırcasına yağmak"
+  },
+  {
+    "english": "poverty",
+    "turkish": "yoksulluk, fakirlik"
+  },
+  {
+    "english": "powder",
+    "turkish": "toz, pudra, un, barut"
+  },
+  {
+    "english": "powerful",
+    "turkish": "güçlü, kuvvetli, etkili"
+  },
+  {
+    "english": "practical",
+    "turkish": "pratik, uygulamalı, kullanışlı"
+  },
+  {
+    "english": "pray",
+    "turkish": "dua etmek, yalvarmak"
+  },
+  {
+    "english": "prayer",
+    "turkish": "dua, ibadet"
+  },
+  {
+    "english": "prediction",
+    "turkish": "tahmin, öngörü"
+  },
+  {
+    "english": "prepared",
+    "turkish": "hazırlıklı, hazır"
+  },
+  {
+    "english": "presentation",
+    "turkish": "sunum, tanıtım, takdim"
+  },
+  {
+    "english": "press",
+    "turkish": "basmak, basın"
+  },
+  {
+    "english": "pressure",
+    "turkish": "basınç, baskı"
+  },
+  {
+    "english": "pretend",
+    "turkish": "numara yapmak, gibi davranmak, rol yapmak"
+  },
+  {
+    "english": "previous",
+    "turkish": "önceki, geçmiş, evvelki"
+  },
+  {
+    "english": "previously",
+    "turkish": "önceden, daha önce, evvelce"
+  },
+  {
+    "english": "priest",
+    "turkish": "rahip, papaz, din adamı"
+  },
+  {
+    "english": "primary",
+    "turkish": "temel, birincil"
+  },
+  {
+    "english": "prince",
+    "turkish": "prens"
+  },
+  {
+    "english": "princess",
+    "turkish": "prenses"
+  },
+  {
+    "english": "printing",
+    "turkish": "baskı, matbaacılık, yazdırma"
+  },
+  {
+    "english": "prisoner",
+    "turkish": "mahkum, tutuklu, esir"
+  },
+  {
+    "english": "private",
+    "turkish": "özel, kişisel, gizli"
+  },
+  {
+    "english": "producer",
+    "turkish": "yapımcı, üretici"
+  },
+  {
+    "english": "production",
+    "turkish": "üretim, yapım, imalat"
+  },
+  {
+    "english": "profession",
+    "turkish": "meslek, uzmanlık alanı"
+  },
+  {
+    "english": "profit",
+    "turkish": "kâr, kazanç, gelir"
+  },
+  {
+    "english": "program",
+    "turkish": "programlamak, planlamak, kod yazmak"
+  },
+  {
+    "english": "promote",
+    "turkish": "tanıtmak, terfi ettirmek, teşvik etmek"
+  },
+  {
+    "english": "proper",
+    "turkish": "uygun, düzgün, doğru, münasip"
+  },
+  {
+    "english": "properly",
+    "turkish": "düzgünce, düzgün bir şekilde"
+  },
+  {
+    "english": "property",
+    "turkish": "mülk, mal, özellik, taşınmaz"
+  },
+  {
+    "english": "protest",
+    "turkish": "protesto, protesto etmek"
+  },
+  {
+    "english": "proud",
+    "turkish": "gururlu, onurlu, kıvanç duyan"
+  },
+  {
+    "english": "prove",
+    "turkish": "kanıtlamak, ispat etmek, göstermek"
+  },
+  {
+    "english": "pull",
+    "turkish": "çekme, çekiş, cazibe"
+  },
+  {
+    "english": "punish",
+    "turkish": "cezalandırmak"
+  },
+  {
+    "english": "punishment",
+    "turkish": "ceza, yaptırım"
+  },
+  {
+    "english": "push",
+    "turkish": "itiş, baskı, hamle"
+  },
+  {
+    "english": "qualification",
+    "turkish": "nitelik, yeterlilik, vasıf, diploma"
+  },
+  {
+    "english": "qualified",
+    "turkish": "nitelikli, vasıflı, yetkin"
+  },
+  {
+    "english": "qualify",
+    "turkish": "hak kazanmak, nitelikli olmak"
+  },
+  {
+    "english": "queue",
+    "turkish": "sıra, sıraya girmek"
+  },
+  {
+    "english": "quit",
+    "turkish": "bırakmak, çıkmak, vazgeçmek, istifa etmek"
+  },
+  {
+    "english": "quotation",
+    "turkish": "alıntı, fiyat teklifi, tırnak işareti"
+  },
+  {
+    "english": "quote",
+    "turkish": "alıntı yapmak, alıntı"
+  },
+  {
+    "english": "race",
+    "turkish": "ırk, soy, millet"
+  },
+  {
+    "english": "racing",
+    "turkish": "yarış, koşu, yarışçılık"
+  },
+  {
+    "english": "range",
+    "turkish": "aralık, yelpaze, mesafe"
+  },
+  {
+    "english": "rare",
+    "turkish": "nadir, ender, az bulunan"
+  },
+  {
+    "english": "rarely",
+    "turkish": "nadiren, seyrek olarak"
+  },
+  {
+    "english": "reaction",
+    "turkish": "reaksiyon, tepki"
+  },
+  {
+    "english": "reality",
+    "turkish": "gerçeklik, hakikat, gerçek durum"
+  },
+  {
+    "english": "receipt",
+    "turkish": "makbuz, alındı belgesi"
+  },
+  {
+    "english": "recommendation",
+    "turkish": "tavsiye, öneri, rehberlik"
+  },
+  {
+    "english": "reference",
+    "turkish": "referans, atıf"
+  },
+  {
+    "english": "reflect",
+    "turkish": "yansıtmak, düşünmek"
+  },
+  {
+    "english": "regularly",
+    "turkish": "düzenli olarak, belli aralıklarla"
+  },
+  {
+    "english": "reject",
+    "turkish": "reddetmek, kabul etmemek"
+  },
+  {
+    "english": "relate",
+    "turkish": "ilişkilendirmek, ilişki kurmak"
+  },
+  {
+    "english": "related",
+    "turkish": "ilişkili, ilgili"
+  },
+  {
+    "english": "relation",
+    "turkish": "ilişki, bağ, akrabalık"
+  },
+  {
+    "english": "relative",
+    "turkish": "göreceli, akraba"
+  },
+  {
+    "english": "relaxed",
+    "turkish": "rahat, rahatlamış"
+  },
+  {
+    "english": "relaxing",
+    "turkish": "rahatlatıcı, dinlendirici"
+  },
+  {
+    "english": "release",
+    "turkish": "salmak, serbest bırakma, piyasaya sürmek"
+  },
+  {
+    "english": "reliable",
+    "turkish": "güvenilir, sağlam"
+  },
+  {
+    "english": "religion",
+    "turkish": "din, inanç"
+  },
+  {
+    "english": "religious",
+    "turkish": "dindar, dini"
+  },
+  {
+    "english": "remain",
+    "turkish": "kalmak, geriye kalmak, sürdürmek"
+  },
+  {
+    "english": "remind",
+    "turkish": "hatırlatmak, anımsatmak"
+  },
+  {
+    "english": "remote",
+    "turkish": "uzak, ıssız, ücra"
+  },
+  {
+    "english": "rent",
+    "turkish": "kira, kiralamak"
+  },
+  {
+    "english": "repair",
+    "turkish": "tamir, onarım"
+  },
+  {
+    "english": "repeat",
+    "turkish": "tekrar, yineleme"
+  },
+  {
+    "english": "repeated",
+    "turkish": "tekrar eden, sürekli olan"
+  },
+  {
+    "english": "represent",
+    "turkish": "temsil etmek, simgelemek"
+  },
+  {
+    "english": "request",
+    "turkish": "talep etmek, rica etmek"
+  },
+  {
+    "english": "require",
+    "turkish": "gerektirmek, gerek duymak"
+  },
+  {
+    "english": "reservation",
+    "turkish": "rezervasyon, yer ayırtma"
+  },
+  {
+    "english": "resource",
+    "turkish": "kaynak, imkan"
+  },
+  {
+    "english": "respect",
+    "turkish": "saygı duymak, saygı"
+  },
+  {
+    "english": "responsibility",
+    "turkish": "sorumluluk, yükümlülük"
+  },
+  {
+    "english": "responsible",
+    "turkish": "sorumlu, güvenilir"
+  },
+  {
+    "english": "result",
+    "turkish": "sonuçlanmak, neden olmak"
+  },
+  {
+    "english": "retire",
+    "turkish": "emekli olmak, geri çekilmek"
+  },
+  {
+    "english": "retired",
+    "turkish": "emekli, inzivaya çekilmiş"
+  },
+  {
+    "english": "revise",
+    "turkish": "gözden geçirmek, tekrar yapmak"
+  },
+  {
+    "english": "ring",
+    "turkish": "yüzük, halka, zil sesi"
+  },
+  {
+    "english": "rise",
+    "turkish": "artış, yükseliş, zam"
+  },
+  {
+    "english": "risk",
+    "turkish": "risk, riske atmak"
+  },
+  {
+    "english": "robot",
+    "turkish": "robot"
+  },
+  {
+    "english": "roll",
+    "turkish": "yuvarlamak, rulo, yuvarlanmak"
+  },
+  {
+    "english": "romantic",
+    "turkish": "romantik, duygusal"
+  },
+  {
+    "english": "rope",
+    "turkish": "ip, halat"
+  },
+  {
+    "english": "rough",
+    "turkish": "pürüzlü, zor, dalgalı"
+  },
+  {
+    "english": "row",
+    "turkish": "sıra, dizi, kürek çekme"
+  },
+  {
+    "english": "royal",
+    "turkish": "kraliyetle ilgili, asil"
+  },
+  {
+    "english": "rugby",
+    "turkish": "ragbi (bir spor dalı)"
+  },
+  {
+    "english": "rule",
+    "turkish": "yönetmek, hükmetmek, kural koymak"
+  },
+  {
+    "english": "safety",
+    "turkish": "güvenlik, emniyet"
+  },
+  {
+    "english": "sail",
+    "turkish": "yelken, deniz yolculuğu"
+  },
+  {
+    "english": "sailor",
+    "turkish": "denizci, gemici"
+  },
+  {
+    "english": "sample",
+    "turkish": "örnek, numune"
+  },
+  {
+    "english": "sand",
+    "turkish": "kum"
+  },
+  {
+    "english": "scan",
+    "turkish": "taramak, gözden geçirmek"
+  },
+  {
+    "english": "scientific",
+    "turkish": "bilimsel"
+  },
+  {
+    "english": "script",
+    "turkish": "senaryo, el yazısı, metin"
+  },
+  {
+    "english": "sculpture",
+    "turkish": "heykel, yontu"
+  },
+  {
+    "english": "secondary",
+    "turkish": "ikinci, ikincil, ortaokul"
+  },
+  {
+    "english": "security",
+    "turkish": "güvenlik, emniyet"
+  },
+  {
+    "english": "seed",
+    "turkish": "tohum, çekirdek"
+  },
+  {
+    "english": "sensible",
+    "turkish": "mantıklı, akıllıca, duyarlı"
+  },
+  {
+    "english": "separate",
+    "turkish": "ayırmak, bölmek, ayrılmak"
+  },
+  {
+    "english": "seriously",
+    "turkish": "ciddiyetle, ciddi şekilde"
+  },
+  {
+    "english": "servant",
+    "turkish": "hizmetçi, uşak"
+  },
+  {
+    "english": "set",
+    "turkish": "takım, grup"
+  },
+  {
+    "english": "set",
+    "turkish": "koymak, hazırlamak, kurmak"
+  },
+  {
+    "english": "setting",
+    "turkish": "ortam, yer"
+  },
+  {
+    "english": "sex",
+    "turkish": "cinsiyet, cinsel ilişki"
+  },
+  {
+    "english": "sexual",
+    "turkish": "cinsel, cinsiyetle ilgili"
+  },
+  {
+    "english": "shake",
+    "turkish": "el sıkışma, sarsıntı, karışım"
+  },
+  {
+    "english": "share",
+    "turkish": "pay, paylaşım"
+  },
+  {
+    "english": "sharp",
+    "turkish": "keskin, zeki"
+  },
+  {
+    "english": "shelf",
+    "turkish": "raf"
+  },
+  {
+    "english": "shell",
+    "turkish": "kabuk, deniz kabuğu, mermi kovanı"
+  },
+  {
+    "english": "shift",
+    "turkish": "vardiya, değişiklik, değişim"
+  },
+  {
+    "english": "shine",
+    "turkish": "parlamak, ışıldamak"
+  },
+  {
+    "english": "shiny",
+    "turkish": "parlak, ışıldayan"
+  },
+  {
+    "english": "shoot",
+    "turkish": "ateş etmek, atmak, çekmek, şut çekmek"
+  },
+  {
+    "english": "shy",
+    "turkish": "utangaç, çekingen"
+  },
+  {
+    "english": "sight",
+    "turkish": "manzara, görünüm, görme, turistik yer"
+  },
+  {
+    "english": "signal",
+    "turkish": "sinyal, işaret vermek"
+  },
+  {
+    "english": "silent",
+    "turkish": "sessiz, suskun"
+  },
+  {
+    "english": "silly",
+    "turkish": "aptalca, saçma"
+  },
+  {
+    "english": "similarity",
+    "turkish": "benzerlik"
+  },
+  {
+    "english": "similarly",
+    "turkish": "benzer şekilde"
+  },
+  {
+    "english": "simply",
+    "turkish": "basitçe, sadece, gerçekten"
+  },
+  {
+    "english": "since",
+    "turkish": "-den beri, çünkü"
+  },
+  {
+    "english": "sink",
+    "turkish": "batmak, çökmek"
+  },
+  {
+    "english": "slice",
+    "turkish": "dilim, dilimlemek"
+  },
+  {
+    "english": "slightly",
+    "turkish": "biraz hafifçe, azıcık"
+  },
+  {
+    "english": "slow",
+    "turkish": "yavaşlamak, yavaşlatmak"
+  },
+  {
+    "english": "smart",
+    "turkish": "akıllı, şık, akıllıca"
+  },
+  {
+    "english": "smooth",
+    "turkish": "pürüzsüz, düzgün, sorunsuz"
+  },
+  {
+    "english": "software",
+    "turkish": "yazılım"
+  },
+  {
+    "english": "soil",
+    "turkish": "toprak, arazi"
+  },
+  {
+    "english": "solid",
+    "turkish": "katı, sağlam, katı madde"
+  },
+  {
+    "english": "sort",
+    "turkish": "ayırmak, sıralamak"
+  },
+  {
+    "english": "southern",
+    "turkish": "güney, güneyle ilgili"
+  },
+  {
+    "english": "specifically",
+    "turkish": "özellikle, belirli bir şekilde"
+  },
+  {
+    "english": "spending",
+    "turkish": "harcama, masraf"
+  },
+  {
+    "english": "spicy",
+    "turkish": "baharatlı, acılı"
+  },
+  {
+    "english": "spirit",
+    "turkish": "ruh, moral, ruh hali"
+  },
+  {
+    "english": "spoken",
+    "turkish": "konuşulan, sözlü"
+  },
+  {
+    "english": "spot",
+    "turkish": "leke, yer, nokta"
+  },
+  {
+    "english": "spread",
+    "turkish": "yayılmak, sürmek"
+  },
+  {
+    "english": "spring v.",
+    "turkish": "sıçramak, filizlenmek, fırlamak"
+  },
+  {
+    "english": "stadium",
+    "turkish": "stadyum"
+  },
+  {
+    "english": "staff",
+    "turkish": "personel, kadro"
+  },
+  {
+    "english": "standard",
+    "turkish": "standart, ölçüt, standart, alışılmış"
+  },
+  {
+    "english": "state",
+    "turkish": "ifade etmek, devlet, belirtmek"
+  },
+  {
+    "english": "statistic",
+    "turkish": "istatistik"
+  },
+  {
+    "english": "statue",
+    "turkish": "heykel"
+  },
+  {
+    "english": "stick",
+    "turkish": "çubuk, sopa, değnek"
+  },
+  {
+    "english": "stick",
+    "turkish": "yapıştırmak, sokmak"
+  },
+  {
+    "english": "still",
+    "turkish": "durgun, hareketsiz, hala"
+  },
+  {
+    "english": "store",
+    "turkish": "saklamak, depolamak"
+  },
+  {
+    "english": "stranger",
+    "turkish": "yabancı, tanımadık kişi, bilinmeyen kimse"
+  },
+  {
+    "english": "strength",
+    "turkish": "güç, kuvvet, dayanıklılık"
+  },
+  {
+    "english": "string",
+    "turkish": "ip, tel, sicim"
+  },
+  {
+    "english": "strongly",
+    "turkish": "sağlam bir şekilde, güçlü bir şekilde, şiddetle"
+  },
+  {
+    "english": "studio",
+    "turkish": "stüdyo, çalışma odası, kayıt odası, atölye"
+  },
+  {
+    "english": "stuff",
+    "turkish": "şey, eşya, madde, malzeme, içerik"
+  },
+  {
+    "english": "substance",
+    "turkish": "madde, öz, içerik, anlam"
+  },
+  {
+    "english": "successfully",
+    "turkish": "başarıyla, başarılı bir şekilde, muvaffakiyetle"
+  },
+  {
+    "english": "sudden",
+    "turkish": "ani, beklenmedik, hızlı, ansızın"
+  },
+  {
+    "english": "suffer",
+    "turkish": "acı çekmek, zarar görmek"
+  },
+  {
+    "english": "suit",
+    "turkish": "uygun olmak, yakışmak"
+  },
+  {
+    "english": "suitable",
+    "turkish": "uygun, elverişli, yerinde, münasip"
+  },
+  {
+    "english": "summarize",
+    "turkish": "özetlemek, kısaltmak, toparlamak"
+  },
+  {
+    "english": "summary",
+    "turkish": "özet, kısa açıklama, hulâsa"
+  },
+  {
+    "english": "supply",
+    "turkish": "tedarik etmek, stok sağlamak"
+  },
+  {
+    "english": "supporter",
+    "turkish": "destekçi, taraftar, yardımcı, yandaş"
+  },
+  {
+    "english": "surely",
+    "turkish": "elbette, kesinlikle"
+  },
+  {
+    "english": "surface",
+    "turkish": "yüzey, dış yüzey, zemin"
+  },
+  {
+    "english": "survive",
+    "turkish": "hayatta kalmak, sağ kalmak, üstesinden gelmek"
+  },
+  {
+    "english": "swim",
+    "turkish": "yüzme"
+  },
+  {
+    "english": "switch",
+    "turkish": "değiştirmek, geçmek"
+  },
+  {
+    "english": "symptom",
+    "turkish": "belirti, semptom, hastalık belirtisi"
+  },
+  {
+    "english": "tail",
+    "turkish": "kuyruk, arka kısım, iz"
+  },
+  {
+    "english": "talent",
+    "turkish": "yetenek, kabiliyet, maharet"
+  },
+  {
+    "english": "talented",
+    "turkish": "yetenekli, kabiliyetli, maharetli"
+  },
+  {
+    "english": "tape",
+    "turkish": "bant, kaset, kaydettirme bandı"
+  },
+  {
+    "english": "tax",
+    "turkish": "vergi, vergi almak, vergi yükü getirmek"
+  },
+  {
+    "english": "technical",
+    "turkish": "teknik, uzmanlık gerektiren, endüstriyel"
+  },
+  {
+    "english": "technique",
+    "turkish": "teknik, yöntem, beceri"
+  },
+  {
+    "english": "tend",
+    "turkish": "eğilimli olmak, eğiliminde olmak"
+  },
+  {
+    "english": "tent",
+    "turkish": "çadır"
+  },
+  {
+    "english": "that",
+    "turkish": "o kadar, bu kadar"
+  },
+  {
+    "english": "theirs",
+    "turkish": "onlarınki"
+  },
+  {
+    "english": "theme",
+    "turkish": "tema, konu, ana fikir"
+  },
+  {
+    "english": "theory",
+    "turkish": "teori, görüş, düşünce"
+  },
+  {
+    "english": "therefore",
+    "turkish": "bu yüzden, bu nedenle"
+  },
+  {
+    "english": "this",
+    "turkish": "bu kadar, buna, işte bu"
+  },
+  {
+    "english": "though",
+    "turkish": "rağmen, ama"
+  },
+  {
+    "english": "throat",
+    "turkish": "boğaz, gırtlak"
+  },
+  {
+    "english": "throughout",
+    "turkish": "boyunca, genelinde"
+  },
+  {
+    "english": "tight",
+    "turkish": "sıkı, dar"
+  },
+  {
+    "english": "till",
+    "turkish": "-e kadar, kadar, …ya kadar"
+  },
+  {
+    "english": "tin",
+    "turkish": "kutu, teneke"
+  },
+  {
+    "english": "tiny",
+    "turkish": "minik, küçük"
+  },
+  {
+    "english": "tip",
+    "turkish": "bahşiş vermek, devrilmek, eğmek"
+  },
+  {
+    "english": "toe",
+    "turkish": "ayak parmağı"
+  },
+  {
+    "english": "tongue",
+    "turkish": "dil"
+  },
+  {
+    "english": "total",
+    "turkish": "toplam, tam"
+  },
+  {
+    "english": "totally",
+    "turkish": "tamamen, bütünüyle"
+  },
+  {
+    "english": "touch",
+    "turkish": "dokunuş, temas, dokunma"
+  },
+  {
+    "english": "tour",
+    "turkish": "gezmek, dolaşmak"
+  },
+  {
+    "english": "trade",
+    "turkish": "takas yapmak, ticaret, ticaret yapmak"
+  },
+  {
+    "english": "translate",
+    "turkish": "çevirmek, tercüme etmek"
+  },
+  {
+    "english": "translation",
+    "turkish": "çeviri, tercüme"
+  },
+  {
+    "english": "transport",
+    "turkish": "taşımak, nakletmek"
+  },
+  {
+    "english": "treat",
+    "turkish": "davranmak, ağırlamak, tedavi etmek"
+  },
+  {
+    "english": "treatment",
+    "turkish": "muamele, tedavi"
+  },
+  {
+    "english": "trend",
+    "turkish": "trend, eğilim"
+  },
+  {
+    "english": "trick",
+    "turkish": "oyun, numara, kandırmak"
+  },
+  {
+    "english": "truth",
+    "turkish": "gerçek, doğruluk"
+  },
+  {
+    "english": "tube",
+    "turkish": "tüp, boru"
+  },
+  {
+    "english": "type",
+    "turkish": "yazmak, türünü belirlemek, sınıflandırmak"
+  },
+  {
+    "english": "typically",
+    "turkish": "genellikle, genelde"
+  },
+  {
+    "english": "tyre",
+    "turkish": "lastik"
+  },
+  {
+    "english": "ugly",
+    "turkish": "çirkin, kötü görünümlü"
+  },
+  {
+    "english": "unable",
+    "turkish": "yapamayan, beceriksiz, güçsüz"
+  },
+  {
+    "english": "uncomfortable",
+    "turkish": "rahatsız edici, huzursuz, konforsuz"
+  },
+  {
+    "english": "underwear",
+    "turkish": "iç çamaşırı"
+  },
+  {
+    "english": "unemployed",
+    "turkish": "işsiz"
+  },
+  {
+    "english": "unemployment",
+    "turkish": "işsizlik"
+  },
+  {
+    "english": "unfair",
+    "turkish": "adil olmayan, haksız, eşitsiz"
+  },
+  {
+    "english": "union",
+    "turkish": "sendika, birlik"
+  },
+  {
+    "english": "unless",
+    "turkish": "-medikçe / -mazsa"
+  },
+  {
+    "english": "unlike",
+    "turkish": "aksine, farklı olarak"
+  },
+  {
+    "english": "unlikely",
+    "turkish": "olası olmayan, ihtimal dışı, beklenmeyen"
+  },
+  {
+    "english": "unnecessary",
+    "turkish": "gereksiz, lüzumsuz"
+  },
+  {
+    "english": "unpleasant",
+    "turkish": "rahatsız edici, hoş olmayan, tatsız"
+  },
+  {
+    "english": "update",
+    "turkish": "güncellemek, yenilemek"
+  },
+  {
+    "english": "upon",
+    "turkish": "-dığında / -de , üzerine, -e dair"
+  },
+  {
+    "english": "upset",
+    "turkish": "üzgün, üzmek"
+  },
+  {
+    "english": "used",
+    "turkish": "kullanılmış, eski, ikinci el"
+  },
+  {
+    "english": "used to",
+    "turkish": "alışkın, alışmış"
+  },
+  {
+    "english": "valuable",
+    "turkish": "değerli, kıymetli, önemli"
+  },
+  {
+    "english": "value",
+    "turkish": "değer, kıymet, anlam"
+  },
+  {
+    "english": "various",
+    "turkish": "çeşitli, farklı, türlü"
+  },
+  {
+    "english": "version",
+    "turkish": "sürüm, versiyon, yorum"
+  },
+  {
+    "english": "victim",
+    "turkish": "kurban, mağdur, zarar gören kişi"
+  },
+  {
+    "english": "view",
+    "turkish": "izlemek, görmek"
+  },
+  {
+    "english": "viewer",
+    "turkish": "izleyici, gözlemci"
+  },
+  {
+    "english": "violent",
+    "turkish": "şiddet içerikli, şiddetli"
+  },
+  {
+    "english": "volunteer",
+    "turkish": "gönüllü olmak, gönüllü"
+  },
+  {
+    "english": "vote",
+    "turkish": "oy vermek, oy"
+  },
+  {
+    "english": "warm",
+    "turkish": "ısıtmak, ısınmak"
+  },
+  {
+    "english": "warn",
+    "turkish": "uyarmak, ikaz etmek"
+  },
+  {
+    "english": "warning",
+    "turkish": "uyarı, ikaz, dikkat edilmesi gereken şey"
+  },
+  {
+    "english": "waste",
+    "turkish": "boşa harcamak, israf atık"
+  },
+  {
+    "english": "water",
+    "turkish": "sulamak, su vermek"
+  },
+  {
+    "english": "wave",
+    "turkish": "el sallamak, dalgalanmak"
+  },
+  {
+    "english": "weapon",
+    "turkish": "silah, alet"
+  },
+  {
+    "english": "weigh",
+    "turkish": "tartmak, ağırlığında olmak"
+  },
+  {
+    "english": "western",
+    "turkish": "batıya ait"
+  },
+  {
+    "english": "whatever",
+    "turkish": "ne olursa olsun, ne isterse"
+  },
+  {
+    "english": "whenever",
+    "turkish": "ne zaman olursa"
+  },
+  {
+    "english": "whether",
+    "turkish": "-ıp/-ıpmadığını, olup olmadığı"
+  },
+  {
+    "english": "while",
+    "turkish": "süre, zaman"
+  },
+  {
+    "english": "whole",
+    "turkish": "tamamı, tümü, tüm"
+  },
+  {
+    "english": "will",
+    "turkish": "irade, vasiyet"
+  },
+  {
+    "english": "win",
+    "turkish": "zafer, galibiyet"
+  },
+  {
+    "english": "wing",
+    "turkish": "kanat, ek bina"
+  },
+  {
+    "english": "within",
+    "turkish": "içinde, dahilinde, içinde"
+  },
+  {
+    "english": "wonder",
+    "turkish": "merak etmek, harika, hayranlık"
+  },
+  {
+    "english": "wool",
+    "turkish": "yün"
+  },
+  {
+    "english": "worldwide",
+    "turkish": "dünya çapında, tüm dünyada"
+  },
+  {
+    "english": "worry",
+    "turkish": "endişe, kaygı, üzüntü"
+  },
+  {
+    "english": "worse",
+    "turkish": "daha kötü, kötü bir şekilde"
+  },
+  {
+    "english": "worst",
+    "turkish": "en kötü, en kötü şekilde"
+  },
+  {
+    "english": "worth",
+    "turkish": "değer, kıymetli, değerli"
+  },
+  {
+    "english": "written",
+    "turkish": "yazılı, yazılmış"
+  },
+  {
+    "english": "wrong",
+    "turkish": "yanlış, hatalı"
+  },
+  {
+    "english": "yard",
+    "turkish": "bahçe, alan"
+  },
+  {
+    "english": "young",
+    "turkish": "genç, genç birey"
+  },
+  {
+    "english": "youth",
+    "turkish": "gençlik, gençler, genç dönem"
+  }
+]

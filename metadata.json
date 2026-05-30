@@ -1,0 +1,6 @@
+{
+  "name": "Voca",
+  "description": "Premium, minimal ve çevrimdışı İngilizce öğrenme uygulaması. Eğlenceli çizgi film estetiği, sessiz hatırlatıcılar, özel yazı ve tema ayarları.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
